@@ -1,0 +1,892 @@
+{
+ "level": "hard",
+ "note": "Poziom trudny: 7 książek + teksty J.K. Rowling z Wizarding World (dawniej Pottermore) + różnice książka/film.",
+ "questions": [
+  {
+   "id": "h001",
+   "type": "single",
+   "category": "objects",
+   "book": 7,
+   "pl": {
+    "question": "Co Harry dostał na 17. urodziny od Molly i Artura Weasleyów?",
+    "answer": "Zegarek, który należał do Fabiana Prewetta, brata Molly",
+    "accept": [
+     "zegarek",
+     "zegarek Fabiana"
+    ],
+    "hint": "Tradycyjny prezent dla czarodzieja, który staje się pełnoletni.",
+    "explanation": "Pełnoletni czarodziej tradycyjnie dostaje zegarek. Molly dała Harry'emu stary zegarek po swoim bracie Fabianie, który zginął w pierwszej wojnie z Voldemortem.",
+    "source": "Insygnia Śmierci, rozdz. 7"
+   },
+   "en": {
+    "question": "What did Harry get from Molly and Arthur Weasley for his 17th birthday?",
+    "answer": "A watch that had belonged to Molly's brother Fabian Prewett",
+    "accept": [
+     "watch",
+     "Fabian's watch"
+    ],
+    "hint": "The traditional gift for a wizard coming of age.",
+    "explanation": "It's traditional to give a wizard a watch when he comes of age. Molly gave Harry the old watch of her brother Fabian, who died in the first war against Voldemort.",
+    "source": "Deathly Hallows, ch. 7"
+   }
+  },
+  {
+   "id": "h002",
+   "type": "single",
+   "category": "objects",
+   "book": 7,
+   "pl": {
+    "question": "Który goblin wykuł miecz Gryffindora według goblinów?",
+    "answer": "Ragnuk Pierwszy",
+    "accept": [
+     "Ragnuk"
+    ],
+    "hint": "Gryfek uważał, że Gryffindor ukradł mu ten miecz. Imię zaczyna się na R.",
+    "explanation": "Gobliny uważają, że miecz należy do ich twórcy, Ragnuka Pierwszego, a Gryffindor go sobie przywłaszczył. Rowling opisała tę historię także w tekście o mieczu Gryffindora na Wizarding World.",
+    "source": "Insygnia Śmierci, rozdz. 24–25; Wizarding World: tekst o mieczu Gryffindora"
+   },
+   "en": {
+    "question": "According to the goblins, which goblin made the Sword of Gryffindor?",
+    "answer": "Ragnuk the First",
+    "accept": [
+     "Ragnuk"
+    ],
+    "hint": "Griphook believed Gryffindor stole it. The name starts with R.",
+    "explanation": "Goblins believe the sword belongs to its maker, Ragnuk the First, and that Gryffindor took it. Rowling also told this story in her Wizarding World piece on the Sword of Gryffindor.",
+    "source": "Deathly Hallows, ch. 24–25; Wizarding World: the Sword of Gryffindor"
+   }
+  },
+  {
+   "id": "h003",
+   "type": "multi",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Tiara Przydziału czasem waha się ponad pięć minut. Które dwie znane postacie były takimi przypadkami?",
+    "answer": "Minerwa McGonagall i Peter Pettigrew",
+    "items": [
+     {
+      "label": "Minerwa McGonagall",
+      "accept": [
+       "mcgonagall",
+       "minerwa",
+       "minerva"
+      ]
+     },
+     {
+      "label": "Peter Pettigrew",
+      "accept": [
+       "pettigrew",
+       "glizdogon",
+       "peter"
+      ]
+     }
+    ],
+    "hint": "Jedna to nauczycielka, drugi – zdrajca Potterów.",
+    "explanation": "Rowling nazwała takie przypadki „Hatstall”. McGonagall wahała się między Ravenclawem a Gryffindorem, Pettigrew – między Gryffindorem a Slytherinem. Oboje trafili do Gryffindoru.",
+    "source": "Wizarding World (J.K. Rowling): tekst o Tiarze Przydziału / Hatstall"
+   },
+   "en": {
+    "question": "The Sorting Hat sometimes deliberates for over five minutes. Which two well-known characters were such cases?",
+    "answer": "Minerva McGonagall and Peter Pettigrew",
+    "items": [
+     {
+      "label": "Minerva McGonagall",
+      "accept": [
+       "mcgonagall",
+       "minerva"
+      ]
+     },
+     {
+      "label": "Peter Pettigrew",
+      "accept": [
+       "pettigrew",
+       "wormtail",
+       "peter"
+      ]
+     }
+    ],
+    "hint": "One is a teacher, the other betrayed the Potters.",
+    "explanation": "Rowling calls this a Hatstall. McGonagall was torn between Ravenclaw and Gryffindor, Pettigrew between Gryffindor and Slytherin. Both ended up in Gryffindor.",
+    "source": "Wizarding World (J.K. Rowling): the Sorting Hat / Hatstall"
+   }
+  },
+  {
+   "id": "h004",
+   "type": "single",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Jak nazywał się mugol, w którym zakochała się młoda Minerwa McGonagall?",
+    "answer": "Dougal McGregor",
+    "accept": [
+     "McGregor",
+     "Dougal"
+    ],
+    "hint": "Syn farmera ze Szkocji. Nazwisko podobne do jej własnego.",
+    "explanation": "Minerwa przyjęła jego oświadczyny, ale następnego dnia je zerwała – nie chciała ukrywać przed mężem, że jest czarownicą. Po latach wyszła za Elphinstone'a Urquarta.",
+    "source": "Wizarding World (J.K. Rowling): „Professor McGonagall”"
+   },
+   "en": {
+    "question": "What was the name of the Muggle young Minerva McGonagall fell in love with?",
+    "answer": "Dougal McGregor",
+    "accept": [
+     "McGregor",
+     "Dougal"
+    ],
+    "hint": "A Scottish farmer's son. His surname sounds a bit like hers.",
+    "explanation": "Minerva accepted his proposal but broke it off the next day – she couldn't bear to hide her magic from a husband. Years later she married Elphinstone Urquart.",
+    "source": "Wizarding World (J.K. Rowling): \"Professor McGonagall\""
+   }
+  },
+  {
+   "id": "h005",
+   "type": "single",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Na jakim wynalazku dorobił się majątku dziadek Harry'ego, Fleamont Potter?",
+    "answer": "Na eliksirze do układania włosów Sleekeazy's",
+    "accept": [
+     "eliksir do włosów",
+     "Sleekeazy",
+     "płyn do włosów",
+     "eliksir na włosy"
+    ],
+    "hint": "Ma związek z rodzinnym problemem Potterów – niesfornymi włosami.",
+    "explanation": "Fleamont Potter wynalazł eliksir wygładzający włosy (Sleekeazy's) i pomnożył rodzinny majątek. Tego samego środka Hermiona użyła przed Balem Bożonarodzeniowym.",
+    "source": "Wizarding World (J.K. Rowling): „The Potter Family”"
+   },
+   "en": {
+    "question": "What invention made Harry's grandfather, Fleamont Potter, rich?",
+    "answer": "Sleekeazy's Hair Potion",
+    "accept": [
+     "Sleekeazy",
+     "hair potion"
+    ],
+    "hint": "It relates to a Potter family trait – unruly hair.",
+    "explanation": "Fleamont Potter invented Sleekeazy's Hair Potion and multiplied the family fortune. Hermione used it before the Yule Ball.",
+    "source": "Wizarding World (J.K. Rowling): \"The Potter Family\""
+   }
+  },
+  {
+   "id": "h006",
+   "type": "single",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Od przezwiska jakiego średniowiecznego czarodzieja wzięło się nazwisko Potter?",
+    "answer": "Linfred ze Stinchcombe",
+    "accept": [
+     "Linfred",
+     "Stinchcombe"
+    ],
+    "hint": "Zachodnia Anglia, XII wiek. Mówiono na niego „Potterer” – majsterkowicz.",
+    "explanation": "Linfred ze Stinchcombe był ekscentrycznym wynalazcą leczniczych mikstur. Jego przydomek „the Potterer” przeszedł w nazwisko Potter.",
+    "source": "Wizarding World (J.K. Rowling): „The Potter Family”"
+   },
+   "en": {
+    "question": "Which medieval wizard's nickname gave the Potter family its surname?",
+    "answer": "Linfred of Stinchcombe",
+    "accept": [
+     "Linfred",
+     "Stinchcombe"
+    ],
+    "hint": "West of England, 12th century. Locals called him \"the Potterer\".",
+    "explanation": "Linfred of Stinchcombe was an eccentric inventor of remedies. His nickname, \"the Potterer\", became the surname Potter.",
+    "source": "Wizarding World (J.K. Rowling): \"The Potter Family\""
+   }
+  },
+  {
+   "id": "h007",
+   "type": "multi",
+   "category": "characters",
+   "book": 6,
+   "pl": {
+    "question": "Kto ugryzł Remusa Lupina w dzieciństwie i dlaczego?",
+    "answer": "Fenrir Greyback – z zemsty na ojcu Remusa, Lyallu, który obraził wilkołaki",
+    "items": [
+     {
+      "label": "Fenrir Greyback",
+      "accept": [
+       "greyback",
+       "fenrir"
+      ]
+     },
+     {
+      "label": "Zemsta na ojcu (Lyallu Lupinie)",
+      "accept": [
+       "zemsta",
+       "ojciec",
+       "ojca",
+       "lyall",
+       "obraził"
+      ]
+     }
+    ],
+    "hint": "Sprawcą był najgroźniejszy wilkołak sprzymierzony z Voldemortem. Pomyśl, czym podpadł mu ktoś z rodziny Lupina.",
+    "explanation": "Lyall Lupin publicznie nazwał wilkołaki bezdusznymi istotami. Greyback zemścił się, gryząc jego kilkuletniego syna. Lupin sam opowiada to Harry'emu, a szczegóły Rowling dopisała na Wizarding World.",
+    "source": "Książę Półkrwi, rozdz. 16; Wizarding World: „Remus Lupin”"
+   },
+   "en": {
+    "question": "Who bit Remus Lupin as a child, and why?",
+    "answer": "Fenrir Greyback – revenge on Remus's father Lyall, who had insulted werewolves",
+    "items": [
+     {
+      "label": "Fenrir Greyback",
+      "accept": [
+       "greyback",
+       "fenrir"
+      ]
+     },
+     {
+      "label": "Revenge on his father (Lyall Lupin)",
+      "accept": [
+       "revenge",
+       "father",
+       "lyall",
+       "insult"
+      ]
+     }
+    ],
+    "hint": "The most vicious werewolf on Voldemort's side. Think what someone in Lupin's family did to offend him.",
+    "explanation": "Lyall Lupin publicly called werewolves soulless. Greyback took revenge by biting his young son. Lupin tells Harry this himself; Rowling added details on Wizarding World.",
+    "source": "Half-Blood Prince, ch. 16; Wizarding World: \"Remus Lupin\""
+   }
+  },
+  {
+   "id": "h008",
+   "type": "single",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Jak wchodzi się do pokoju wspólnego Hufflepuffu?",
+    "answer": "Stuka się w odpowiednią beczkę w stosie beczek w rytmie „Helga Hufflepuff”",
+    "accept": [
+     "beczka",
+     "stukanie w beczkę",
+     "beczki",
+     "rytm Helga Hufflepuff"
+    ],
+    "hint": "Wejście jest niedaleko kuchni, w stosie dużych drewnianych przedmiotów.",
+    "explanation": "Trzeba wystukać rytm imienia „Helga Hufflepuff” na właściwej beczce. Kto pomyli beczkę lub rytm, zostaje oblany octem.",
+    "source": "Wizarding World (J.K. Rowling): pokój wspólny Hufflepuffu"
+   },
+   "en": {
+    "question": "How do you get into the Hufflepuff common room?",
+    "answer": "Tap the right barrel in a stack of barrels in the rhythm of \"Helga Hufflepuff\"",
+    "accept": [
+     "barrel",
+     "tap the barrel",
+     "barrels",
+     "rhythm Helga Hufflepuff"
+    ],
+    "hint": "The entrance is near the kitchens, in a stack of big wooden objects.",
+    "explanation": "You tap out the rhythm of \"Helga Hufflepuff\" on the correct barrel. Get the barrel or the rhythm wrong and you're doused in vinegar.",
+    "source": "Wizarding World (J.K. Rowling): the Hufflepuff common room"
+   }
+  },
+  {
+   "id": "h009",
+   "type": "single",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Który Minister Magii wprowadził pociąg do Hogwartu jako sposób dojazdu uczniów?",
+    "answer": "Ottaline Gambol",
+    "accept": [
+     "Gambol",
+     "Ottaline"
+    ],
+    "hint": "Kobieta, która zachwyciła się mugolskimi wynalazkami.",
+    "explanation": "Po wprowadzeniu Kodeksu Tajności masowe podróże uczniów magicznymi sposobami stały się zbyt ryzykowne. Minister Ottaline Gambol postawiła na mugolski parowóz.",
+    "source": "Wizarding World (J.K. Rowling): „The Hogwarts Express”"
+   },
+   "en": {
+    "question": "Which Minister for Magic introduced the Hogwarts Express as the way students travel to school?",
+    "answer": "Ottaline Gambol",
+    "accept": [
+     "Gambol",
+     "Ottaline"
+    ],
+    "hint": "A woman fascinated by Muggle inventions.",
+    "explanation": "After the Statute of Secrecy, moving hundreds of students by magical means became too risky. Minister Ottaline Gambol turned to a Muggle steam train.",
+    "source": "Wizarding World (J.K. Rowling): \"The Hogwarts Express\""
+   }
+  },
+  {
+   "id": "h010",
+   "type": "single",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Czego uczył Quirinus Quirrell, zanim objął obronę przed czarną magią?",
+    "answer": "Mugoloznawstwa",
+    "accept": [
+     "mugoloznawstwo",
+     "wiedza o mugolach",
+     "muggle studies"
+    ],
+    "hint": "Przedmiot, który na trzecim roku wybrała też Hermiona.",
+    "explanation": "Quirrell był nauczycielem mugoloznawstwa. Wziął urlop na podróże, by poznać czarną magię z pierwszej ręki – i w Albanii spotkał Voldemorta.",
+    "source": "Wizarding World (J.K. Rowling): „Quirinus Quirrell”"
+   },
+   "en": {
+    "question": "What did Quirinus Quirrell teach before Defence Against the Dark Arts?",
+    "answer": "Muggle Studies",
+    "accept": [
+     "muggle studies"
+    ],
+    "hint": "A subject Hermione also took in third year.",
+    "explanation": "Quirrell taught Muggle Studies. He took a year off to gain first-hand experience of the Dark Arts – and met Voldemort in Albania.",
+    "source": "Wizarding World (J.K. Rowling): \"Quirinus Quirrell\""
+   }
+  },
+  {
+   "id": "h011",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 7,
+   "pl": {
+    "question": "Co Harry robi z Czarną Różdżką na końcu książki, a co w filmie?",
+    "answer": "Książka: naprawia nią swoją różdżkę i postanawia odłożyć ją do grobowca Dumbledore'a. Film: łamie ją i wyrzuca.",
+    "items": [
+     {
+      "label": "Książka: odkłada ją z powrotem do grobowca Dumbledore'a",
+      "accept": [
+       "grób",
+       "grobowiec",
+       "grobowca",
+       "odkłada",
+       "oddaje dumbledore"
+      ]
+     },
+     {
+      "label": "Książka: najpierw naprawia nią własną różdżkę",
+      "accept": [
+       "naprawia",
+       "naprawił",
+       "swoją różdżkę"
+      ]
+     },
+     {
+      "label": "Film: łamie ją i wyrzuca",
+      "accept": [
+       "łamie",
+       "złamał",
+       "przełamuje",
+       "wyrzuca"
+      ]
+     }
+    ],
+    "hint": "W książce różdżka wraca tam, skąd Voldemort ją zabrał. W filmie spotyka ją los gwałtowniejszy.",
+    "explanation": "W książce Harry naprawia Czarną Różdżką swoją ostrokrzewową różdżkę i mówi, że odłoży ją do grobowca Dumbledore'a, by jej moc zgasła razem z nim. W filmie przełamuje ją na pół i wrzuca w przepaść.",
+    "source": "Insygnia Śmierci, rozdz. 36; film „Insygnia Śmierci: Część II”"
+   },
+   "en": {
+    "question": "What does Harry do with the Elder Wand at the end of the book, and what does he do in the film?",
+    "answer": "Book: he repairs his own wand with it and decides to return it to Dumbledore's tomb. Film: he snaps it and throws it away.",
+    "items": [
+     {
+      "label": "Book: returns it to Dumbledore's tomb",
+      "accept": [
+       "tomb",
+       "grave",
+       "put it back",
+       "return dumbledore"
+      ]
+     },
+     {
+      "label": "Book: first repairs his own wand with it",
+      "accept": [
+       "repair",
+       "mend",
+       "fix",
+       "own wand"
+      ]
+     },
+     {
+      "label": "Film: snaps it and throws it away",
+      "accept": [
+       "snap",
+       "break",
+       "broke",
+       "throw"
+      ]
+     }
+    ],
+    "hint": "In the book it goes back to where Voldemort took it from. The film is more dramatic.",
+    "explanation": "In the book Harry repairs his holly wand with the Elder Wand and says he'll put it back in Dumbledore's tomb so its power ends with him. In the film he snaps it in two and throws it into the ravine.",
+    "source": "Deathly Hallows, ch. 36; film \"Deathly Hallows – Part 2\""
+   }
+  },
+  {
+   "id": "h012",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": null,
+   "pl": {
+    "question": "Który psotny mieszkaniec Hogwartu, obecny we wszystkich książkach, nie pojawia się w żadnym filmie?",
+    "answer": "Irytek",
+    "accept": [
+     "Peeves",
+     "poltergeist"
+    ],
+    "hint": "To nie duch, tylko poltergeist.",
+    "explanation": "Irytek, który w książkach nieustannie dokucza uczniom i Filchowi, został całkowicie pominięty w filmach.",
+    "source": "Wszystkie książki (np. Kamień Filozoficzny, rozdz. 7); filmy 1–8"
+   },
+   "en": {
+    "question": "Which mischievous Hogwarts resident, present in all the books, never appears in any of the films?",
+    "answer": "Peeves",
+    "accept": [
+     "poltergeist"
+    ],
+    "hint": "Not a ghost – a poltergeist.",
+    "explanation": "Peeves, who constantly torments students and Filch in the books, was left out of the films entirely.",
+    "source": "All books (e.g. Philosopher's Stone, ch. 7); films 1–8"
+   }
+  },
+  {
+   "id": "h013",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 4,
+   "pl": {
+    "question": "Kto daje Harry'emu skrzeloziele przed drugim zadaniem – w książce, a kto w filmie?",
+    "answer": "W książce Zgredek, w filmie Neville",
+    "items": [
+     {
+      "label": "Książka: Zgredek",
+      "accept": [
+       "zgredek",
+       "dobby"
+      ]
+     },
+     {
+      "label": "Film: Neville Longbottom",
+      "accept": [
+       "neville",
+       "longbottom"
+      ]
+     }
+    ],
+    "hint": "W książce pomaga skrzat, w filmie – kolega z dormitorium, który zna się na roślinach.",
+    "explanation": "W książce skrzeloziele przynosi Zgredek (podsłuchał rozmowę nauczycieli, którą zaaranżował fałszywy Moody). W filmie rolę tę przejął Neville, znawca zielarstwa.",
+    "source": "Czara Ognia, rozdz. 26; film „Czara Ognia”"
+   },
+   "en": {
+    "question": "Who gives Harry the gillyweed before the second task – in the book, and in the film?",
+    "answer": "Book: Dobby. Film: Neville",
+    "items": [
+     {
+      "label": "Book: Dobby",
+      "accept": [
+       "dobby"
+      ]
+     },
+     {
+      "label": "Film: Neville Longbottom",
+      "accept": [
+       "neville",
+       "longbottom"
+      ]
+     }
+    ],
+    "hint": "In the book an elf helps; in the film a dormitory mate who knows his plants.",
+    "explanation": "In the book Dobby brings the gillyweed after overhearing a conversation set up by the fake Moody. In the film Neville, the Herbology expert, takes this role.",
+    "source": "Goblet of Fire, ch. 26; film \"Goblet of Fire\""
+   }
+  },
+  {
+   "id": "h014",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 1,
+   "pl": {
+    "question": "Które dwie przeszkody chroniące Kamień Filozoficzny pominięto w filmie?",
+    "answer": "Trolla (przygotowanego przez Quirrella) i zagadkę z eliksirami (przygotowaną przez Snape'a)",
+    "items": [
+     {
+      "label": "Troll (Quirrella)",
+      "accept": [
+       "troll",
+       "trolla",
+       "quirrell"
+      ]
+     },
+     {
+      "label": "Zagadka logiczna z eliksirami (Snape'a)",
+      "accept": [
+       "eliksir",
+       "eliksiry",
+       "zagadka",
+       "snape",
+       "butelki",
+       "fiolki"
+      ]
+     }
+    ],
+    "hint": "W książce każdy nauczyciel dołożył jedną przeszkodę. Dwie z nich – od Quirrella i Snape'a – nie trafiły na ekran.",
+    "explanation": "W książce po szachach jest nieprzytomny troll, a potem zagadka z siedmioma butelkami, którą rozwiązuje Hermiona. W filmie po szachach Harry od razu trafia do Zwierciadła.",
+    "source": "Kamień Filozoficzny, rozdz. 16; film „Kamień Filozoficzny”"
+   },
+   "en": {
+    "question": "Which two of the obstacles protecting the Philosopher's Stone were cut from the film?",
+    "answer": "The troll (Quirrell's) and the potion logic puzzle (Snape's)",
+    "items": [
+     {
+      "label": "The troll (Quirrell's)",
+      "accept": [
+       "troll",
+       "quirrell"
+      ]
+     },
+     {
+      "label": "The potions logic puzzle (Snape's)",
+      "accept": [
+       "potion",
+       "potions",
+       "puzzle",
+       "riddle",
+       "snape",
+       "bottles"
+      ]
+     }
+    ],
+    "hint": "Each teacher added one obstacle. Two of them – Quirrell's and Snape's – didn't make it on screen.",
+    "explanation": "In the book, after the chessboard comes an unconscious troll and then a riddle with seven bottles, solved by Hermione. In the film Harry goes straight from the chess to the Mirror.",
+    "source": "Philosopher's Stone, ch. 16; film \"Philosopher's Stone\""
+   }
+  },
+  {
+   "id": "h015",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 7,
+   "pl": {
+    "question": "Jak wygląda śmierć Voldemorta w książce, a jak w filmie?",
+    "answer": "Książka: pada martwy jak zwykły człowiek i jego ciało zostaje. Film: rozpada się na płatki i znika.",
+    "items": [
+     {
+      "label": "Książka: pada martwy, ciało zostaje (zwykła śmierć)",
+      "accept": [
+       "pada",
+       "upada",
+       "ciało zostaje",
+       "zwykły człowiek",
+       "zwykła śmierć"
+      ]
+     },
+     {
+      "label": "Film: rozpada się w płatki / popiół",
+      "accept": [
+       "rozpada",
+       "płatki",
+       "popiół",
+       "proch",
+       "rozsypuje",
+       "znika"
+      ]
+     }
+    ],
+    "hint": "Książka podkreśla, że to był po prostu śmiertelnik. Film postawił na efekt specjalny.",
+    "explanation": "W książce Voldemort pada na posadzkę Wielkiej Sali jak każdy śmiertelnik, a jego ciało zostaje złożone w osobnej komnacie. W filmie jego ciało rozsypuje się w płatki i odlatuje.",
+    "source": "Insygnia Śmierci, rozdz. 36; film „Insygnia Śmierci: Część II”"
+   },
+   "en": {
+    "question": "How does Voldemort die in the book, and how in the film?",
+    "answer": "Book: he falls dead like an ordinary man and his body remains. Film: he disintegrates into flakes.",
+    "items": [
+     {
+      "label": "Book: falls dead, his body remains (an ordinary death)",
+      "accept": [
+       "falls",
+       "body remains",
+       "ordinary",
+       "mundane",
+       "corpse"
+      ]
+     },
+     {
+      "label": "Film: disintegrates into flakes / ash",
+      "accept": [
+       "disintegrate",
+       "flakes",
+       "ash",
+       "dust",
+       "crumbles"
+      ]
+     }
+    ],
+    "hint": "The book stresses he was simply mortal. The film went for a special effect.",
+    "explanation": "In the book Voldemort hits the Great Hall floor like any mortal and his body is laid in a separate chamber. In the film his body breaks apart into flakes and drifts away.",
+    "source": "Deathly Hallows, ch. 36; film \"Deathly Hallows – Part 2\""
+   }
+  },
+  {
+   "id": "h016",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 7,
+   "pl": {
+    "question": "Gdzie odbywa się ostatni pojedynek Harry'ego z Voldemortem w książce, a gdzie w filmie?",
+    "answer": "Książka: w Wielkiej Sali, na oczach wszystkich. Film: na dziedzińcu zamku, sam na sam.",
+    "items": [
+     {
+      "label": "Książka: Wielka Sala, przy świadkach",
+      "accept": [
+       "wielka sala",
+       "wielkiej sali",
+       "sala"
+      ]
+     },
+     {
+      "label": "Film: dziedziniec, bez świadków",
+      "accept": [
+       "dziedziniec",
+       "dziedzińcu",
+       "na zewnątrz",
+       "sam na sam"
+      ]
+     }
+    ],
+    "hint": "W książce wszyscy obrońcy zamku słyszą, co Harry mówi Voldemortowi.",
+    "explanation": "W książce Harry i Voldemort krążą wokół siebie w Wielkiej Sali, a Harry na oczach wszystkich tłumaczy, kto naprawdę jest panem Czarnej Różdżki. W filmie walczą na dziedzińcu, z dala od innych.",
+    "source": "Insygnia Śmierci, rozdz. 36; film „Insygnia Śmierci: Część II”"
+   },
+   "en": {
+    "question": "Where does Harry's final duel with Voldemort take place in the book, and where in the film?",
+    "answer": "Book: in the Great Hall, in front of everyone. Film: in a castle courtyard, alone.",
+    "items": [
+     {
+      "label": "Book: the Great Hall, with witnesses",
+      "accept": [
+       "great hall",
+       "hall"
+      ]
+     },
+     {
+      "label": "Film: a courtyard, alone",
+      "accept": [
+       "courtyard",
+       "outside",
+       "alone"
+      ]
+     }
+    ],
+    "hint": "In the book every defender of the castle hears what Harry tells Voldemort.",
+    "explanation": "In the book they circle each other in the Great Hall while Harry explains to everyone who truly masters the Elder Wand. In the film they fight in a courtyard, away from others.",
+    "source": "Deathly Hallows, ch. 36; film \"Deathly Hallows – Part 2\""
+   }
+  },
+  {
+   "id": "h017",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 6,
+   "pl": {
+    "question": "Dlaczego w książce Harry nie mógł pomóc Dumbledore'owi na Wieży Astronomicznej, gdy zjawił się Draco?",
+    "answer": "Dumbledore unieruchomił go zaklęciem pod Peleryną-Niewidką",
+    "accept": [
+     "unieruchomił",
+     "sparaliżował",
+     "zaklęcie unieruchamiające",
+     "petrificus",
+     "zamrożony",
+     "znieruchomiał"
+    ],
+    "hint": "To nie był strach ani wybór Harry'ego. W filmie Harry po prostu chowa się piętro niżej.",
+    "explanation": "Dumbledore bezgłośnie rzucił na Harry'ego zaklęcie unieruchamiające, zanim sam został rozbrojony. Zaklęcie prysło dopiero w chwili jego śmierci. W filmie Harry może się ruszać i ukrywa się poniżej.",
+    "source": "Książę Półkrwi, rozdz. 27; film „Książę Półkrwi”"
+   },
+   "en": {
+    "question": "In the book, why couldn't Harry help Dumbledore on the Astronomy Tower when Draco arrived?",
+    "answer": "Dumbledore had immobilised him under the Invisibility Cloak",
+    "accept": [
+     "immobilised",
+     "immobilized",
+     "frozen",
+     "petrified",
+     "body bind",
+     "petrificus",
+     "paralysed"
+    ],
+    "hint": "It wasn't fear or Harry's choice. In the film Harry just hides one level below.",
+    "explanation": "Dumbledore silently immobilised Harry before being disarmed himself; the spell broke only at the moment of his death. In the film Harry can move and hides below.",
+    "source": "Half-Blood Prince, ch. 27; film \"Half-Blood Prince\""
+   }
+  },
+  {
+   "id": "h018",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 6,
+   "pl": {
+    "question": "Jaką scenę z okresu świąt dodano w filmie „Książę Półkrwi”, choć w książce jej nie ma?",
+    "answer": "Atak Śmierciożerców na Norę i jej spalenie",
+    "accept": [
+     "spalenie Nory",
+     "atak na Norę",
+     "Nora spłonęła",
+     "pożar Nory",
+     "podpalenie Nory"
+    ],
+    "hint": "Dotyczy domu Weasleyów i Bellatriks.",
+    "explanation": "W filmie Bellatriks i Greyback atakują Norę w czasie świąt i ją podpalają. W książce Harry spędza spokojne święta u Weasleyów, a Nora stoi cała.",
+    "source": "Książę Półkrwi, rozdz. 16; film „Książę Półkrwi”"
+   },
+   "en": {
+    "question": "Which Christmas-time scene was added in the Half-Blood Prince film but isn't in the book?",
+    "answer": "The Death Eaters' attack on the Burrow, which is burned down",
+    "accept": [
+     "burning of the Burrow",
+     "attack on the Burrow",
+     "Burrow burns",
+     "Burrow on fire"
+    ],
+    "hint": "It involves the Weasleys' home and Bellatrix.",
+    "explanation": "In the film Bellatrix and Greyback attack the Burrow at Christmas and set it on fire. In the book Harry has a quiet Christmas with the Weasleys and the house is unharmed.",
+    "source": "Half-Blood Prince, ch. 16; film \"Half-Blood Prince\""
+   }
+  },
+  {
+   "id": "h019",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 7,
+   "pl": {
+    "question": "Co Dudley mówi Harry'emu, gdy żegnają się na Privet Drive w Insygniach Śmierci (scena nieobecna w kinowej wersji filmu)?",
+    "answer": "Że nie uważa go za bezużytecznego i że Harry uratował mu życie",
+    "accept": [
+     "uratował mu życie",
+     "uratowałeś mi życie",
+     "nie jest bezużyteczny",
+     "nie jest zbędny",
+     "dziękuje"
+    ],
+    "hint": "Pierwszy raz Dudley okazuje mu coś w rodzaju wdzięczności. Chodzi o dementorów z piątego tomu.",
+    "explanation": "Dudley niezręcznie przyznaje, że nie uważa Harry'ego za bezużytecznego, i wspomina, że Harry uratował mu życie przed dementorami. Scenę nakręcono, ale wycięto z filmu.",
+    "source": "Insygnia Śmierci, rozdz. 3; film „Insygnia Śmierci: Część I”"
+   },
+   "en": {
+    "question": "What does Dudley tell Harry when they part on Privet Drive in Deathly Hallows (a scene missing from the theatrical film)?",
+    "answer": "That he doesn't think Harry is a waste of space, and that Harry saved his life",
+    "accept": [
+     "saved my life",
+     "saved his life",
+     "not a waste of space",
+     "waste of space",
+     "thanks"
+    ],
+    "hint": "The first time Dudley shows something like gratitude. Think of the Dementors in book five.",
+    "explanation": "Dudley awkwardly says he doesn't think Harry is a waste of space and mentions Harry saved his life from the Dementors. The scene was filmed but cut.",
+    "source": "Deathly Hallows, ch. 3; film \"Deathly Hallows – Part 1\""
+   }
+  },
+  {
+   "id": "h020",
+   "type": "single",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Do którego domu należał w szkole Gilderoy Lockhart?",
+    "answer": "Ravenclaw",
+    "accept": [
+     "Ravenclawu",
+     "Ravenclawa",
+     "Krukoni"
+    ],
+    "hint": "Dom ceniący bystrość umysłu – co nie przeszkadzało mu być oszustem.",
+    "explanation": "Według Rowling Lockhart był w Ravenclawie: zdolny, ale zakochany w sławie. Jego talent do zaklęć zapomnienia pozwalał mu przypisywać sobie cudze czyny.",
+    "source": "Wizarding World (J.K. Rowling): „Gilderoy Lockhart”"
+   },
+   "en": {
+    "question": "Which Hogwarts house was Gilderoy Lockhart in?",
+    "answer": "Ravenclaw",
+    "accept": [],
+    "hint": "The house that prizes cleverness – which didn't stop him being a fraud.",
+    "explanation": "According to Rowling, Lockhart was a Ravenclaw: talented, but in love with fame. His skill with Memory Charms let him claim other people's deeds.",
+    "source": "Wizarding World (J.K. Rowling): \"Gilderoy Lockhart\""
+   }
+  },
+  {
+   "id": "h021",
+   "type": "single",
+   "category": "spells",
+   "book": 7,
+   "pl": {
+    "question": "Jaką postać ma Patronus Minerwy McGonagall?",
+    "answer": "Kota",
+    "accept": [
+     "kot",
+     "koty"
+    ],
+    "hint": "To samo zwierzę, w które zmienia się jako animag.",
+    "explanation": "Podczas przygotowań do bitwy o Hogwart McGonagall wysyła trzy srebrne koty z obwódkami wokół oczu, przypominającymi jej okulary, by zawiadomić opiekunów domów.",
+    "source": "Insygnia Śmierci, rozdz. 30"
+   },
+   "en": {
+    "question": "What form does Minerva McGonagall's Patronus take?",
+    "answer": "A cat",
+    "accept": [
+     "cat",
+     "cats"
+    ],
+    "hint": "The same animal she becomes as an Animagus.",
+    "explanation": "Preparing for the Battle of Hogwarts, McGonagall sends three silver cats with spectacle-like markings round their eyes to alert the other Heads of House.",
+    "source": "Deathly Hallows, ch. 30"
+   }
+  },
+  {
+   "id": "h022",
+   "type": "multi",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Jak mieli na imię i nazwisko rodzice Remusa Lupina?",
+    "answer": "Lyall Lupin i Hope Howell",
+    "items": [
+     {
+      "label": "Lyall Lupin (ojciec)",
+      "accept": [
+       "lyall"
+      ]
+     },
+     {
+      "label": "Hope Howell (matka)",
+      "accept": [
+       "hope",
+       "howell"
+      ]
+     }
+    ],
+    "hint": "Ojciec był czarodziejem znawcą zjaw, matka – mugolką z Walii. Jej imię znaczy po angielsku „nadzieja”.",
+    "explanation": "Lyall Lupin, specjalista od nie-ludzkich istot, poznał mugolkę Hope Howell, gdy uratował ją przed boginem w walijskim lesie.",
+    "source": "Wizarding World (J.K. Rowling): „Remus Lupin”"
+   },
+   "en": {
+    "question": "What were the names of Remus Lupin's parents?",
+    "answer": "Lyall Lupin and Hope Howell",
+    "items": [
+     {
+      "label": "Lyall Lupin (father)",
+      "accept": [
+       "lyall"
+      ]
+     },
+     {
+      "label": "Hope Howell (mother)",
+      "accept": [
+       "hope",
+       "howell"
+      ]
+     }
+    ],
+    "hint": "His father was a wizard expert on spectral beings; his mother a Welsh Muggle. Her first name is a virtue.",
+    "explanation": "Lyall Lupin, an expert on non-human spirits, met the Muggle Hope Howell when he rescued her from a Boggart in a Welsh forest.",
+    "source": "Wizarding World (J.K. Rowling): \"Remus Lupin\""
+   }
+  }
+ ]
+}

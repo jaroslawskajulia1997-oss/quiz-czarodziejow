@@ -1,0 +1,36 @@
+rules_version = '2';
+
+// Reguły bazy Firestore dla Wielkiego Quizu Czarodziejów.
+// Gracze nie logują się, więc każdy z linkiem może czytać i zapisywać wyniki,
+// ale tylko w poprawnym kształcie. Rankingów nie da się usunąć ani wyzerować.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function validHouse(h) {
+      return h in ['gryffindor', 'slytherin', 'hufflepuff', 'ravenclaw'];
+    }
+
+    // Gracze: sumy punktów, punkty domów, widziane pytania.
+    match /players/{playerId} {
+      allow read: if true;
+      allow create, update: if request.resource.data.nick is string
+        && request.resource.data.nick.size() >= 2
+        && request.resource.data.nick.size() <= 20
+        && validHouse(request.resource.data.house);
+      allow delete: if false;
+    }
+
+    // Gry (w toku i zakończone). Niedokończoną grę można usunąć.
+    match /games/{gameId} {
+      allow read: if true;
+      allow create, update: if request.resource.data.ownerId is string
+        && request.resource.data.mode in ['solo', 'multi'];
+      allow delete: if true;
+    }
+
+    // Wszystko inne zablokowane.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,295 @@
+/* ===== Nocny Hogwart: granat, czerń, złoto ===== */
+:root {
+  color-scheme: dark;
+  --bg: #0a0f1f;
+  --bg-2: #10182f;
+  --card: #151f3b;
+  --card-2: #1b274a;
+  --line: #2a3a66;
+  --ink: #f1ebdc;
+  --muted: #aab3cc;
+  --gold: #d9b45f;
+  --gold-soft: rgba(217, 180, 95, 0.14);
+  --ok: #5fbf8a;
+  --mid: #e0b54a;
+  --bad: #e06a6a;
+  --house: var(--gold);
+  --radius: 16px;
+  --font-title: 'Cinzel', Georgia, serif;
+  --font-body: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+/* kolor domu gracza – ustawiany na <body data-house="…"> */
+body[data-house=gryffindor] { --house: #c8343a; }
+body[data-house=slytherin]  { --house: #2a9a63; }
+body[data-house=hufflepuff] { --house: #e6b83f; }
+body[data-house=ravenclaw]  { --house: #3f74d1; }
+
+* { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.5 var(--font-body);
+  overflow-x: clip;
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* gwiazdy – statyczne, rysowane gradientami */
+.sky {
+  position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(1.5px 1.5px at 12% 18%, #fff8 50%, transparent 51%),
+    radial-gradient(1px 1px at 28% 8%, #fff7 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 47% 22%, #ffe9b0aa 50%, transparent 51%),
+    radial-gradient(1px 1px at 66% 12%, #fff6 50%, transparent 51%),
+    radial-gradient(2px 2px at 84% 26%, #fff9 50%, transparent 51%),
+    radial-gradient(1px 1px at 92% 6%, #fff5 50%, transparent 51%),
+    radial-gradient(1px 1px at 6% 44%, #fff5 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 74% 48%, #fff6 50%, transparent 51%),
+    radial-gradient(1px 1px at 38% 58%, #fff4 50%, transparent 51%),
+    radial-gradient(ellipse at 50% -10%, #1d2a55 0%, transparent 60%),
+    linear-gradient(180deg, #0c1328 0%, #070b17 100%);
+}
+
+#app {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: max(16px, env(safe-area-inset-top)) 18px max(28px, env(safe-area-inset-bottom));
+}
+.loading, .error { padding: 40vh 0 0; text-align: center; color: var(--muted); }
+.error p { margin-bottom: 20px; }
+
+/* ===== Typografia ===== */
+h1, h2, h3 { font-family: var(--font-title); font-weight: 700; line-height: 1.12; margin: 0; letter-spacing: 0.01em; }
+h1 { font-size: clamp(30px, 8vw, 40px); color: var(--gold); }
+h2 { font-size: 24px; }
+h3 { font-size: 15px; font-family: var(--font-body); font-weight: 700; color: var(--gold); margin-bottom: 6px; }
+p { margin: 0; }
+.muted { color: var(--muted); }
+.small { font-size: 14px; }
+
+/* ===== Pasek górny ===== */
+.top {
+  display: flex; align-items: center; gap: 10px;
+  min-height: 48px; margin-bottom: 18px;
+}
+.top .title { flex: 1; font-family: var(--font-title); font-size: 18px; color: var(--gold); text-align: center; }
+.top .spacer { width: 48px; }
+.icon-btn {
+  width: 48px; height: 48px; flex: none;
+  display: grid; place-items: center;
+  background: transparent; color: var(--ink);
+  border: 1px solid var(--line); border-radius: 12px;
+  font-size: 22px; cursor: pointer;
+}
+.icon-btn svg { width: 22px; height: 22px; }
+
+/* ===== Przyciski ===== */
+.btn {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%; min-height: 58px; padding: 14px 20px;
+  border-radius: var(--radius); border: 1px solid var(--line);
+  background: var(--card); color: var(--ink);
+  font: 600 18px/1.2 var(--font-body);
+  cursor: pointer; text-align: center; text-decoration: none;
+}
+.btn:active { transform: translateY(1px); }
+.btn.primary { background: var(--gold); border-color: var(--gold); color: #17120a; }
+.btn.ghost { background: transparent; }
+.btn[disabled] { opacity: 0.45; cursor: default; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.stack { display: grid; gap: 12px; }
+
+/* ===== Ekran powitalny ===== */
+.hero { text-align: center; padding: 6vh 0 24px; }
+.hero .castle { width: min(320px, 82%); margin: 0 auto 18px; display: block; }
+.hero p { margin-top: 10px; color: var(--muted); }
+.lang-btn { flex-direction: column; gap: 2px; min-height: 76px; }
+.lang-btn small { font-weight: 400; font-size: 14px; color: var(--muted); }
+
+/* ===== Formularz profilu ===== */
+label.field { display: grid; gap: 8px; font-weight: 600; }
+input[type=text], textarea {
+  width: 100%; font: 18px/1.4 var(--font-body);
+  color: var(--ink); background: var(--bg-2);
+  border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px;
+}
+textarea { min-height: 120px; resize: vertical; }
+input::placeholder, textarea::placeholder { color: #7f88a3; }
+.help { font-weight: 400; font-size: 14px; color: var(--muted); }
+.form-error { color: var(--bad); font-weight: 600; min-height: 1.5em; }
+
+.houses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.house-card {
+  --c: var(--gold);
+  display: grid; justify-items: center; gap: 6px;
+  padding: 16px 8px 14px; border-radius: var(--radius);
+  background: var(--card); border: 2px solid var(--line);
+  color: var(--ink); font: 700 17px var(--font-body); cursor: pointer;
+}
+.house-card small { font-weight: 400; color: var(--muted); font-size: 14px; }
+.house-card[aria-pressed=true] { border-color: var(--c); background: color-mix(in srgb, var(--c) 18%, var(--card)); }
+.house-card .crest { width: 52px; height: 60px; }
+.c-gryffindor { --c: #c8343a; } .c-slytherin { --c: #2a9a63; }
+.c-hufflepuff { --c: #e6b83f; } .c-ravenclaw { --c: #3f74d1; }
+
+/* ===== Menu ===== */
+.player {
+  display: flex; align-items: center; gap: 14px;
+  padding: 16px; margin-bottom: 20px;
+  background: linear-gradient(120deg, color-mix(in srgb, var(--house) 30%, var(--card)), var(--card) 70%);
+  border: 1px solid color-mix(in srgb, var(--house) 55%, var(--line));
+  border-radius: var(--radius);
+}
+.player .crest { width: 46px; height: 54px; flex: none; }
+.player h2 { font-size: 22px; }
+.menu-main { min-height: 84px; flex-direction: column; gap: 2px; font-size: 20px; }
+.menu-main small { font-weight: 400; font-size: 15px; opacity: 0.8; }
+.soon { justify-content: space-between; }
+.soon small { font-size: 13px; color: var(--muted); font-weight: 400; }
+.footer-note { margin-top: 26px; text-align: center; font-size: 13px; color: var(--muted); }
+
+/* ===== Poziomy ===== */
+.level-btn { flex-direction: column; align-items: flex-start; text-align: left; gap: 4px; min-height: 96px; }
+.level-btn .row { display: flex; width: 100%; justify-content: space-between; align-items: baseline; gap: 8px; }
+.level-btn b { font-family: var(--font-title); font-size: 21px; }
+.level-btn .pts { color: var(--gold); font-size: 15px; white-space: nowrap; }
+.level-btn small { font-weight: 400; font-size: 15px; color: var(--muted); }
+
+/* ===== Gra ===== */
+.hud { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.hud .progress { flex: 1; font-size: 15px; color: var(--muted); }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 12px; border-radius: 999px;
+  background: var(--gold-soft); color: var(--gold); font-weight: 700; font-size: 15px; white-space: nowrap;
+}
+.chip.house { background: color-mix(in srgb, var(--house) 22%, transparent); color: var(--ink); border: 1px solid var(--house); }
+.bar { height: 6px; background: var(--bg-2); border-radius: 6px; overflow: hidden; margin-bottom: 18px; }
+.bar i { display: block; height: 100%; background: var(--house); border-radius: 6px; }
+
+.parchment {
+  position: relative;
+  padding: 22px 20px;
+  background: linear-gradient(180deg, #f4ead2, #e8dab7);
+  color: #2a2013;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px #0008;
+  margin-bottom: 18px;
+}
+.parchment .meta { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 14px; color: #6b5a3b; margin-bottom: 10px; }
+.parchment .q { font-family: var(--font-title); font-weight: 700; font-size: clamp(21px, 5.6vw, 26px); line-height: 1.25; }
+.parchment .note { margin-top: 12px; font-size: 15px; color: #5f4e30; }
+
+.actions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 10px; margin-top: 12px; }
+
+.confirm {
+  margin-top: 16px; padding: 16px; border-radius: var(--radius);
+  background: var(--card-2); border: 1px solid var(--bad);
+}
+.confirm p { margin-bottom: 12px; }
+.confirm .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+
+/* ===== Wynik pytania ===== */
+.panel {
+  padding: 16px 18px; border-radius: var(--radius);
+  background: var(--card); border: 1px solid var(--line);
+  margin-bottom: 14px;
+}
+.panel.answer p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.panel.model { border-color: var(--gold); background: color-mix(in srgb, var(--gold) 9%, var(--card)); }
+.panel.model .big { font-size: 19px; font-weight: 600; }
+
+.verdict { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+.verdict button {
+  min-height: 54px; border-radius: 12px; cursor: pointer;
+  border: 2px solid var(--line); background: var(--bg-2); color: var(--ink);
+  font: 700 16px var(--font-body);
+}
+.verdict button[aria-pressed=true][data-v=correct] { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 22%, var(--bg-2)); }
+.verdict button[aria-pressed=true][data-v=partial] { border-color: var(--mid); background: color-mix(in srgb, var(--mid) 22%, var(--bg-2)); }
+.verdict button[aria-pressed=true][data-v=wrong] { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 22%, var(--bg-2)); }
+
+.items { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
+.items label {
+  display: flex; align-items: center; gap: 12px;
+  min-height: 52px; padding: 10px 14px; border-radius: 12px;
+  background: var(--bg-2); border: 2px solid var(--line); cursor: pointer;
+}
+.items input { width: 24px; height: 24px; accent-color: var(--ok); flex: none; }
+.items label:has(input:checked) { border-color: var(--ok); }
+
+.points-line { display: flex; align-items: baseline; justify-content: space-between; margin-top: 14px; }
+.points-line .p { font-family: var(--font-title); font-size: 28px; color: var(--gold); }
+.source { font-size: 15px; color: var(--muted); }
+.source b { color: var(--ink); }
+
+/* ===== Podsumowanie ===== */
+.score-hero { text-align: center; padding: 10px 0 22px; }
+.score-hero .big { font-family: var(--font-title); font-size: clamp(44px, 14vw, 64px); color: var(--gold); line-height: 1; margin: 10px 0 6px; }
+.score-hero .grade { font-size: 20px; font-weight: 700; }
+.house-gain { display: flex; align-items: center; gap: 12px; }
+.house-gain .crest { width: 36px; height: 42px; flex: none; }
+.recap { list-style: none; margin: 0; padding: 0; }
+.recap li { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+.recap li:first-child { border-top: 0; }
+.recap .dot { width: 12px; height: 12px; border-radius: 50%; flex: none; margin-top: 7px; }
+.dot.correct { background: var(--ok); } .dot.partial { background: var(--mid); } .dot.wrong { background: var(--bad); }
+.recap .txt { flex: 1; font-size: 15px; }
+.recap .pts { font-weight: 700; color: var(--gold); white-space: nowrap; }
+
+/* ===== Ustawienia ===== */
+.seg { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.seg .btn[aria-pressed=true] { border-color: var(--gold); background: var(--gold-soft); color: var(--gold); }
+section + section { margin-top: 24px; }
+
+/* ===== Etap 2: komunikaty, menu, listy ===== */
+.notice {
+  margin: 0 0 16px; padding: 12px 14px; border-radius: 12px;
+  background: color-mix(in srgb, var(--mid) 14%, var(--card)); border: 1px solid color-mix(in srgb, var(--mid) 50%, var(--line));
+  font-size: 15px;
+}
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+.tile { flex-direction: column; gap: 2px; min-height: 84px; }
+.tile small { font-weight: 400; font-size: 14px; color: var(--muted); }
+.resume { border-color: var(--house); background: color-mix(in srgb, var(--house) 16%, var(--card)); }
+.small-btn { width: auto; min-height: 44px; padding: 8px 14px; font-size: 15px; }
+.btn.danger { border-color: var(--bad); color: #ffd9d9; }
+ul.plain { list-style: none; margin: 0; padding: 0; }
+.game-item .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+
+/* ===== Rankingi ===== */
+.tabs { display: flex; gap: 8px; padding-bottom: 6px; margin-bottom: 8px; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  flex: none; min-height: 44px; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 600 15px var(--font-body);
+}
+.tab[aria-selected=true] { background: var(--gold); border-color: var(--gold); color: #17120a; }
+.board { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.board li {
+  display: flex; align-items: center; gap: 12px;
+  padding: 10px 14px; border-radius: 14px; background: var(--card); border: 1px solid var(--line);
+}
+.board li.me { border-color: var(--house); background: color-mix(in srgb, var(--house) 14%, var(--card)); }
+.board .rank { width: 26px; text-align: center; font-family: var(--font-title); font-size: 20px; color: var(--gold); flex: none; }
+.board .crest { width: 28px; height: 33px; flex: none; }
+.board .who { flex: 1; display: grid; }
+.board .who b { overflow-wrap: anywhere; }
+.board .who small { color: var(--muted); font-size: 13px; }
+.board .you { display: inline-block; font-size: 12px; padding: 1px 7px; border-radius: 999px; background: var(--house); color: #fff; vertical-align: 2px; }
+.board .score { font-weight: 700; color: var(--gold); white-space: nowrap; }
+.board li:nth-child(1) .rank { font-size: 24px; }
+.empty { text-align: center; color: var(--muted); padding: 30px 10px; }
+
+/* ===== Puchar Domów ===== */
+.cup-head { text-align: center; font-family: var(--font-title); font-size: 22px; color: var(--gold); margin: 4px 0 18px; }
+.glasses { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.glass { display: grid; justify-items: center; gap: 4px; text-align: center; padding: 10px 2px 12px; border-radius: 14px; border: 1px solid transparent; }
+.glass.lead { border-color: var(--gold); background: var(--gold-soft); }
+.glass .hourglass { width: 100%; max-width: 92px; height: auto; }
+.glass b { font-size: 14px; overflow-wrap: anywhere; }
+.glass span { font-size: 15px; color: var(--gold); font-weight: 700; }

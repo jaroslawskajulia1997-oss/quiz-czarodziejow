@@ -1,0 +1,24 @@
+{
+  "topics": {
+    "characters":      { "pl": "Postacie",                 "en": "Characters" },
+    "spells":          { "pl": "Zaklęcia",                 "en": "Spells" },
+    "creatures":       { "pl": "Stworzenia",               "en": "Creatures" },
+    "quidditch":       { "pl": "Quidditch",                "en": "Quidditch" },
+    "potions":         { "pl": "Eliksiry",                 "en": "Potions" },
+    "places":          { "pl": "Miejsca",                  "en": "Places" },
+    "objects":         { "pl": "Magiczne przedmioty",      "en": "Magical objects" },
+    "hogwarts":        { "pl": "Hogwart",                  "en": "Hogwarts" },
+    "dark_magic":      { "pl": "Czarna magia",             "en": "Dark magic" },
+    "film_vs_book":    { "pl": "Film a książka",           "en": "Film vs book" },
+    "wizarding_world": { "pl": "Teksty z Wizarding World", "en": "Wizarding World writing" }
+  },
+  "books": {
+    "1": { "pl": "Kamień Filozoficzny", "en": "Philosopher's Stone" },
+    "2": { "pl": "Komnata Tajemnic",    "en": "Chamber of Secrets" },
+    "3": { "pl": "Więzień Azkabanu",    "en": "Prisoner of Azkaban" },
+    "4": { "pl": "Czara Ognia",         "en": "Goblet of Fire" },
+    "5": { "pl": "Zakon Feniksa",       "en": "Order of the Phoenix" },
+    "6": { "pl": "Książę Półkrwi",      "en": "Half-Blood Prince" },
+    "7": { "pl": "Insygnia Śmierci",    "en": "Deathly Hallows" }
+  }
+}

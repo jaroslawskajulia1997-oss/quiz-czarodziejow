@@ -1,0 +1,159 @@
+{
+  "app": {
+    "name": "Wielki Quiz Czarodziejów",
+    "tagline": "Dla tych, którzy znają siedem tomów na pamięć",
+    "version": "Wersja testowa · etap 2",
+    "loading": "Wczytywanie…",
+    "loadError": "Nie udało się wczytać danych. Sprawdź połączenie z internetem i spróbuj ponownie.",
+    "retry": "Spróbuj ponownie",
+    "connecting": "Łączenie ze wspólną bazą wyników…"
+  },
+  "lang": {
+    "choose": "Wybierz język",
+    "pl": "Polski",
+    "en": "English",
+    "plNote": "Nazwy z przekładu Andrzeja Polkowskiego",
+    "enNote": "Original English names"
+  },
+  "profile": {
+    "title": "Kim jesteś?",
+    "nickLabel": "Twój nick",
+    "nickPlaceholder": "np. Lunatyk",
+    "nickHelp": "Zapamiętamy go na stałe. Na jego podstawie pytania nie będą się powtarzać.",
+    "houseLabel": "Twój dom",
+    "save": "Zapisz i dalej",
+    "errNick": "Nick musi mieć co najmniej 2 znaki.",
+    "errHouse": "Wybierz swój dom.",
+    "nickTaken": "Nick „{nick}” jest już w rankingu (dom: {house}). Jeśli to Ty – zapisz jeszcze raz. Jeśli nie – wybierz inny nick."
+  },
+  "houses": {
+    "gryffindor": "Gryffindor",
+    "slytherin": "Slytherin",
+    "hufflepuff": "Hufflepuff",
+    "ravenclaw": "Ravenclaw"
+  },
+  "houseTraits": {
+    "gryffindor": "odwaga",
+    "slytherin": "ambicja",
+    "hufflepuff": "lojalność",
+    "ravenclaw": "mądrość"
+  },
+  "menu": {
+    "hello": "Witaj, {nick}",
+    "solo": "Graj solo",
+    "soloDesc": "10 pytań, Ty kontra wiedza",
+    "multi": "Gra dla 2–3 osób",
+    "rankings": "Rankingi",
+    "houseCup": "Puchar Domów",
+    "propose": "Zaproponuj pytanie",
+    "settings": "Ustawienia",
+    "soon": "Wkrótce · etap {n}",
+    "unfinished": "Niedokończone gry ({n})",
+    "rankingsDesc": "Solo, 2 i 3 graczy",
+    "houseCupDesc": "Który dom prowadzi?",
+    "localMode": "Tryb lokalny: wyniki zapisują się tylko na tym urządzeniu.",
+    "readOnly": "Masz dostęp tylko do podglądu – Twoje wyniki nie trafią do rankingu. Poproś właściciela aplikacji o uprawnienia edytora."
+  },
+  "level": {
+    "title": "Wybierz poziom",
+    "easy": "Łatwy",
+    "medium": "Średni",
+    "hard": "Trudny",
+    "easyDesc": "Siedem książek, podstawowe fakty",
+    "mediumDesc": "Siedem książek, szczegóły dla wytrawnych",
+    "hardDesc": "Książki, teksty Rowling z Wizarding World i różnice książka–film",
+    "pts": "{n} pkt za pytanie",
+    "count": "{n} pytań w bazie"
+  },
+  "game": {
+    "progress": "Pytanie {n} z {total}",
+    "score": "{score} pkt",
+    "multi": "Wymień jak najwięcej – każdy element się liczy, komplet daje bonus",
+    "answerLabel": "Twoja odpowiedź",
+    "placeholder": "Wpisz odpowiedź…",
+    "check": "Sprawdź",
+    "dontKnow": "Nie wiem",
+    "quit": "Przerwij",
+    "quitAsk": "Przerwać grę? Wynik tej rundy nie zostanie zapisany.",
+    "quitYes": "Tak, wróć do menu",
+    "quitNo": "Graj dalej",
+    "maxPts": "do {n} pkt",
+    "pause": "Pauza",
+    "pauseNote": "Gra jest zapisywana po każdej odpowiedzi. Wznowisz ją z listy „Niedokończone gry”."
+  },
+  "result": {
+    "yourAnswer": "Twoja odpowiedź",
+    "noAnswer": "(brak odpowiedzi)",
+    "grade": "Ocena",
+    "autoNote": "Aplikacja oceniła odpowiedź automatycznie. Jeśli się pomyliła – popraw ocenę.",
+    "itemsNote": "Zaznacz elementy, które padły w Twojej odpowiedzi. Aplikacja zaznaczyła te, które rozpoznała.",
+    "correct": "Dobrze",
+    "partial": "Częściowo",
+    "wrong": "Źle",
+    "model": "Odpowiedź wzorcowa",
+    "explanation": "Wyjaśnienie",
+    "source": "Źródło",
+    "points": "+{p} pkt",
+    "of": "maks. {max} pkt",
+    "next": "Następne pytanie",
+    "finish": "Zobacz wynik"
+  },
+  "summary": {
+    "title": "Koniec rundy",
+    "total": "{score} z {max} pkt",
+    "house": "{house} zyskuje {score} pkt",
+    "houseNote": "Punkty trafiły do Pucharu Domów.",
+    "list": "Twoje odpowiedzi",
+    "again": "Zagraj jeszcze raz",
+    "menu": "Menu główne",
+    "great": "Wybitny!",
+    "good": "Powyżej oczekiwań",
+    "ok": "Zadowalający",
+    "low": "Okropny… ale to dopiero początek",
+    "saveError": "Nie udało się zapisać wyniku we wspólnej bazie – sprawdź połączenie lub uprawnienia.",
+    "rankings": "Zobacz rankingi"
+  },
+  "settings": {
+    "title": "Ustawienia",
+    "language": "Język",
+    "profile": "Profil gracza",
+    "change": "Zmień nick lub dom",
+    "about": "O aplikacji",
+    "aboutText": "Fanowski quiz niezwiązany z wydawcami ani twórcami filmów. Brak oficjalnych grafik i logotypów."
+  },
+  "common": {
+    "back": "Wstecz",
+    "menu": "Menu"
+  },
+  "unfinished": {
+    "title": "Niedokończone gry",
+    "empty": "Nie masz wstrzymanych gier.",
+    "resume": "Wznów",
+    "delete": "Usuń",
+    "deleteAsk": "Usunąć tę grę? Punkty z niej nie trafią do rankingu. Tego nie da się cofnąć.",
+    "cancel": "Anuluj",
+    "progress": "Odpowiedzi: {n} z {total} · {score} pkt",
+    "solo": "Solo"
+  },
+  "rankings": {
+    "title": "Rankingi",
+    "two": "2 graczy",
+    "three": "3 graczy",
+    "empty": "Nikt jeszcze tu nie zagrał. Bądź pierwszy!",
+    "multiSoon": "Gry wieloosobowe pojawią się w etapie 3 – wtedy zapełni się ten ranking.",
+    "played": "rozegrane: {n}",
+    "wins": "wygrane: {n}",
+    "pts": "{n} pkt",
+    "you": "Ty",
+    "soloNote": "Suma punktów ze wszystkich gier solo na tym poziomie.",
+    "multiNote": "Kolejność: liczba wygranych, potem suma punktów."
+  },
+  "cup": {
+    "title": "Puchar Domów",
+    "leader": "Prowadzi {house}",
+    "tie": "Remis na prowadzeniu",
+    "none": "Klepsydry są puste – zdobądź pierwsze punkty dla swojego domu!",
+    "note": "Każdy punkt zdobyty przez gracza – solo i w grach wieloosobowych – trafia też do puli jego domu.",
+    "pts": "{n} pkt"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "app": {
+    "name": "The Great Wizarding Quiz",
+    "tagline": "For those who know all seven books by heart",
+    "version": "Test version · stage 2",
+    "loading": "Loading…",
+    "loadError": "Couldn't load the data. Check your internet connection and try again.",
+    "retry": "Try again",
+    "connecting": "Connecting to the shared score database…"
+  },
+  "lang": {
+    "choose": "Choose language",
+    "pl": "Polski",
+    "en": "English",
+    "plNote": "Nazwy z przekładu Andrzeja Polkowskiego",
+    "enNote": "Original English names"
+  },
+  "profile": {
+    "title": "Who are you?",
+    "nickLabel": "Your nickname",
+    "nickPlaceholder": "e.g. Moony",
+    "nickHelp": "We'll remember it. It's also how we avoid repeating questions for you.",
+    "houseLabel": "Your house",
+    "save": "Save and continue",
+    "errNick": "Your nickname needs at least 2 characters.",
+    "errHouse": "Choose your house.",
+    "nickTaken": "The nickname \"{nick}\" is already on the leaderboards (house: {house}). If that's you, save again. If not, pick another nickname."
+  },
+  "houses": {
+    "gryffindor": "Gryffindor",
+    "slytherin": "Slytherin",
+    "hufflepuff": "Hufflepuff",
+    "ravenclaw": "Ravenclaw"
+  },
+  "houseTraits": {
+    "gryffindor": "courage",
+    "slytherin": "ambition",
+    "hufflepuff": "loyalty",
+    "ravenclaw": "wisdom"
+  },
+  "menu": {
+    "hello": "Welcome, {nick}",
+    "solo": "Play solo",
+    "soloDesc": "10 questions, you against the books",
+    "multi": "2–3 players",
+    "rankings": "Leaderboards",
+    "houseCup": "House Cup",
+    "propose": "Suggest a question",
+    "settings": "Settings",
+    "soon": "Coming · stage {n}",
+    "unfinished": "Unfinished games ({n})",
+    "rankingsDesc": "Solo, 2 and 3 players",
+    "houseCupDesc": "Which house is ahead?",
+    "localMode": "Local mode: scores are saved on this device only.",
+    "readOnly": "You have view-only access – your scores won't reach the leaderboards. Ask the app's owner for editor access."
+  },
+  "level": {
+    "title": "Choose a level",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "easyDesc": "The seven books, core facts",
+    "mediumDesc": "The seven books, details for true fans",
+    "hardDesc": "Books, Rowling's Wizarding World writing and book vs film",
+    "pts": "{n} pt per question",
+    "count": "{n} questions in the bank"
+  },
+  "game": {
+    "progress": "Question {n} of {total}",
+    "score": "{score} pts",
+    "multi": "Name as many as you can – each one counts, a full answer earns a bonus",
+    "answerLabel": "Your answer",
+    "placeholder": "Type your answer…",
+    "check": "Check",
+    "dontKnow": "I don't know",
+    "quit": "Quit",
+    "quitAsk": "Quit this game? This round's score won't be saved.",
+    "quitYes": "Yes, back to menu",
+    "quitNo": "Keep playing",
+    "maxPts": "up to {n} pts",
+    "pause": "Pause",
+    "pauseNote": "The game is saved after every answer. Resume it from \"Unfinished games\"."
+  },
+  "result": {
+    "yourAnswer": "Your answer",
+    "noAnswer": "(no answer)",
+    "grade": "Grade",
+    "autoNote": "The app graded your answer automatically. If it got it wrong, change the grade.",
+    "itemsNote": "Tick the ones you named. The app has ticked the ones it recognised.",
+    "correct": "Correct",
+    "partial": "Partly",
+    "wrong": "Wrong",
+    "model": "Model answer",
+    "explanation": "Explanation",
+    "source": "Source",
+    "points": "+{p} pts",
+    "of": "max {max} pts",
+    "next": "Next question",
+    "finish": "See your score"
+  },
+  "summary": {
+    "title": "Round over",
+    "total": "{score} of {max} pts",
+    "house": "{house} gains {score} pts",
+    "houseNote": "Points added to the House Cup.",
+    "list": "Your answers",
+    "again": "Play again",
+    "menu": "Main menu",
+    "great": "Outstanding!",
+    "good": "Exceeds Expectations",
+    "ok": "Acceptable",
+    "low": "Troll… but it's only the beginning",
+    "saveError": "Couldn't save your score to the shared database – check your connection or permissions.",
+    "rankings": "See leaderboards"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "profile": "Player profile",
+    "change": "Change nickname or house",
+    "about": "About",
+    "aboutText": "A fan-made quiz, not affiliated with the publishers or film-makers. No official artwork or logos."
+  },
+  "common": {
+    "back": "Back",
+    "menu": "Menu"
+  },
+  "unfinished": {
+    "title": "Unfinished games",
+    "empty": "You have no paused games.",
+    "resume": "Resume",
+    "delete": "Delete",
+    "deleteAsk": "Delete this game? Its points won't reach the leaderboards. This can't be undone.",
+    "cancel": "Cancel",
+    "progress": "Answered: {n} of {total} · {score} pts",
+    "solo": "Solo"
+  },
+  "rankings": {
+    "title": "Leaderboards",
+    "two": "2 players",
+    "three": "3 players",
+    "empty": "Nobody has played here yet. Be the first!",
+    "multiSoon": "Multiplayer games arrive in stage 3 – this leaderboard will fill up then.",
+    "played": "played: {n}",
+    "wins": "wins: {n}",
+    "pts": "{n} pts",
+    "you": "You",
+    "soloNote": "Total points from all solo games at this level.",
+    "multiNote": "Ranked by wins, then total points."
+  },
+  "cup": {
+    "title": "House Cup",
+    "leader": "{house} is in the lead",
+    "tie": "A tie for the lead",
+    "none": "The hourglasses are empty – win the first points for your house!",
+    "note": "Every point a player wins – solo or in multiplayer – also goes to their house.",
+    "pts": "{n} pts"
+  }
+}

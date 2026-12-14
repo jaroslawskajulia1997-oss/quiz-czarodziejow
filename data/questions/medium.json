@@ -1,0 +1,1017 @@
+{
+ "level": "medium",
+ "note": "Poziom średni: tylko 7 głównych książek, szczegóły wymagające dobrej znajomości. Pytania typu multi mają listę elementów (items) – punkty liczone proporcjonalnie, komplet z bonusem.",
+ "questions": [
+  {
+   "id": "m001",
+   "type": "multi",
+   "category": "dark_magic",
+   "book": 7,
+   "pl": {
+    "question": "Wymień sześć horkruksów, które Voldemort stworzył celowo.",
+    "answer": "Dziennik Toma Riddle'a, pierścień Marvola Gaunta, medalion Slytherina, puchar Helgi Hufflepuff, diadem Roweny Ravenclaw, wąż Nagini",
+    "items": [
+     {
+      "label": "Dziennik Toma Riddle'a",
+      "accept": [
+       "dziennik",
+       "pamiętnik",
+       "diary"
+      ]
+     },
+     {
+      "label": "Pierścień Marvola Gaunta",
+      "accept": [
+       "pierścień",
+       "sygnet",
+       "ring"
+      ]
+     },
+     {
+      "label": "Medalion Salazara Slytherina",
+      "accept": [
+       "medalion",
+       "locket"
+      ]
+     },
+     {
+      "label": "Puchar Helgi Hufflepuff",
+      "accept": [
+       "puchar",
+       "czara",
+       "kielich",
+       "cup"
+      ]
+     },
+     {
+      "label": "Diadem Roweny Ravenclaw",
+      "accept": [
+       "diadem",
+       "korona",
+       "tiara Ravenclaw"
+      ]
+     },
+     {
+      "label": "Nagini",
+      "accept": [
+       "wąż",
+       "węża",
+       "nagini"
+      ]
+     }
+    ],
+    "hint": "Większość z nich to pamiątki po założycielach Hogwartu albo po rodzinie Voldemorta.",
+    "explanation": "Pięć przedmiotów i jedna żywa istota. Zniszczyli je kolejno: Harry (dziennik), Dumbledore (pierścień), Ron (medalion), Hermiona (puchar), Crabbe swoją Szatańską Pożogą (diadem) i Neville (Nagini). Harry był siódmym, przypadkowym horkruksem.",
+    "source": "Książę Półkrwi, rozdz. 23; Insygnia Śmierci, rozdz. 19, 31, 36"
+   },
+   "en": {
+    "question": "Name the six Horcruxes Voldemort made on purpose.",
+    "answer": "Tom Riddle's diary, Marvolo Gaunt's ring, Slytherin's locket, Hufflepuff's cup, Ravenclaw's diadem, Nagini the snake",
+    "items": [
+     {
+      "label": "Tom Riddle's diary",
+      "accept": [
+       "diary"
+      ]
+     },
+     {
+      "label": "Marvolo Gaunt's ring",
+      "accept": [
+       "ring"
+      ]
+     },
+     {
+      "label": "Salazar Slytherin's locket",
+      "accept": [
+       "locket"
+      ]
+     },
+     {
+      "label": "Helga Hufflepuff's cup",
+      "accept": [
+       "cup",
+       "goblet"
+      ]
+     },
+     {
+      "label": "Rowena Ravenclaw's diadem",
+      "accept": [
+       "diadem",
+       "tiara",
+       "crown"
+      ]
+     },
+     {
+      "label": "Nagini",
+      "accept": [
+       "snake",
+       "nagini"
+      ]
+     }
+    ],
+    "hint": "Most of them are heirlooms of the Hogwarts founders or of Voldemort's family.",
+    "explanation": "Five objects and one living creature. They were destroyed by Harry (diary), Dumbledore (ring), Ron (locket), Hermione (cup), Crabbe's Fiendfyre (diadem) and Neville (Nagini). Harry was the accidental seventh.",
+    "source": "Half-Blood Prince, ch. 23; Deathly Hallows, ch. 19, 31, 36"
+   }
+  },
+  {
+   "id": "m002",
+   "type": "multi",
+   "category": "objects",
+   "book": 7,
+   "pl": {
+    "question": "Wymień trzy Insygnia Śmierci.",
+    "answer": "Czarna Różdżka, Kamień Wskrzeszenia, Peleryna-Niewidka",
+    "items": [
+     {
+      "label": "Czarna Różdżka",
+      "accept": [
+       "różdżka",
+       "bzowa różdżka",
+       "elder wand"
+      ]
+     },
+     {
+      "label": "Kamień Wskrzeszenia",
+      "accept": [
+       "kamień"
+      ]
+     },
+     {
+      "label": "Peleryna-Niewidka",
+      "accept": [
+       "peleryna",
+       "niewidka",
+       "płaszcz"
+      ]
+     }
+    ],
+    "hint": "Każde z trzech braci z baśni poprosiło Śmierć o inny dar.",
+    "explanation": "W „Opowieści o trzech braciach” Śmierć daje najstarszemu niepokonaną różdżkę, średniemu kamień przywołujący zmarłych, a najmłodszemu pelerynę, która ukrywa przed samą Śmiercią.",
+    "source": "Insygnia Śmierci, rozdz. 21"
+   },
+   "en": {
+    "question": "Name the three Deathly Hallows.",
+    "answer": "The Elder Wand, the Resurrection Stone, the Cloak of Invisibility",
+    "items": [
+     {
+      "label": "The Elder Wand",
+      "accept": [
+       "wand",
+       "elder"
+      ]
+     },
+     {
+      "label": "The Resurrection Stone",
+      "accept": [
+       "stone"
+      ]
+     },
+     {
+      "label": "The Cloak of Invisibility",
+      "accept": [
+       "cloak",
+       "invisibility"
+      ]
+     }
+    ],
+    "hint": "Each of the three brothers in the tale asked Death for a different gift.",
+    "explanation": "In The Tale of the Three Brothers, Death gives the eldest an unbeatable wand, the middle one a stone that calls back the dead, and the youngest a cloak that hides him from Death itself.",
+    "source": "Deathly Hallows, ch. 21"
+   }
+  },
+  {
+   "id": "m003",
+   "type": "multi",
+   "category": "characters",
+   "book": 3,
+   "pl": {
+    "question": "Podaj przezwiska czterech twórców Mapy Huncwotów.",
+    "answer": "Lunatyk, Glizdogon, Łapa i Rogacz",
+    "items": [
+     {
+      "label": "Lunatyk (Remus Lupin)",
+      "accept": [
+       "lunatyk",
+       "lupin",
+       "remus"
+      ]
+     },
+     {
+      "label": "Glizdogon (Peter Pettigrew)",
+      "accept": [
+       "glizdogon",
+       "pettigrew",
+       "peter"
+      ]
+     },
+     {
+      "label": "Łapa (Syriusz Black)",
+      "accept": [
+       "łapa",
+       "syriusz",
+       "black"
+      ]
+     },
+     {
+      "label": "Rogacz (James Potter)",
+      "accept": [
+       "rogacz",
+       "james"
+      ]
+     }
+    ],
+    "hint": "Przezwiska wiążą się z tym, w co się zmieniali przy pełni księżyca.",
+    "explanation": "Lunatyk był wilkołakiem, a pozostali zostali animagami, by mu towarzyszyć: Glizdogon – szczurem, Łapa – czarnym psem, Rogacz – jeleniem.",
+    "source": "Więzień Azkabanu, rozdz. 10 i 18"
+   },
+   "en": {
+    "question": "Give the nicknames of the four makers of the Marauder's Map.",
+    "answer": "Moony, Wormtail, Padfoot and Prongs",
+    "items": [
+     {
+      "label": "Moony (Remus Lupin)",
+      "accept": [
+       "moony",
+       "lupin",
+       "remus"
+      ]
+     },
+     {
+      "label": "Wormtail (Peter Pettigrew)",
+      "accept": [
+       "wormtail",
+       "pettigrew",
+       "peter"
+      ]
+     },
+     {
+      "label": "Padfoot (Sirius Black)",
+      "accept": [
+       "padfoot",
+       "sirius",
+       "black"
+      ]
+     },
+     {
+      "label": "Prongs (James Potter)",
+      "accept": [
+       "prongs",
+       "james"
+      ]
+     }
+    ],
+    "hint": "The names come from what they turned into at the full moon.",
+    "explanation": "Moony was a werewolf, and the others became Animagi to keep him company: Wormtail a rat, Padfoot a big black dog, Prongs a stag.",
+    "source": "Prisoner of Azkaban, ch. 10 and 18"
+   }
+  },
+  {
+   "id": "m004",
+   "type": "multi",
+   "category": "objects",
+   "book": 1,
+   "pl": {
+    "question": "Opisz różdżkę Harry'ego: z jakiego drewna jest, jaki ma rdzeń i jaką długość?",
+    "answer": "Ostrokrzew, pióro feniksa, 11 cali",
+    "items": [
+     {
+      "label": "Ostrokrzew",
+      "accept": [
+       "ostrokrzewu",
+       "ostrokrzewiu",
+       "holly"
+      ]
+     },
+     {
+      "label": "Pióro feniksa",
+      "accept": [
+       "feniks",
+       "feniksa",
+       "pióro"
+      ]
+     },
+     {
+      "label": "11 cali",
+      "accept": [
+       "11",
+       "jedenaście cali"
+      ]
+     }
+    ],
+    "hint": "Rdzeń pochodzi od ptaka, który dał też pióro do różdżki Voldemorta.",
+    "explanation": "Ollivander sprzedał Harry'emu różdżkę z ostrokrzewu z piórem feniksa, długą na jedenaście cali. Ten sam feniks – Fawkes – dał drugie pióro do różdżki Voldemorta.",
+    "source": "Kamień Filozoficzny, rozdz. 5"
+   },
+   "en": {
+    "question": "Describe Harry's wand: its wood, its core and its length.",
+    "answer": "Holly, phoenix feather, 11 inches",
+    "items": [
+     {
+      "label": "Holly",
+      "accept": [
+       "holly"
+      ]
+     },
+     {
+      "label": "Phoenix feather",
+      "accept": [
+       "phoenix",
+       "feather"
+      ]
+     },
+     {
+      "label": "11 inches",
+      "accept": [
+       "11",
+       "eleven inches"
+      ]
+     }
+    ],
+    "hint": "The core comes from the bird that also gave a feather for Voldemort's wand.",
+    "explanation": "Ollivander sold Harry an eleven-inch holly wand with a phoenix feather core. The same phoenix – Fawkes – gave the only other feather, for Voldemort's wand.",
+    "source": "Philosopher's Stone, ch. 5"
+   }
+  },
+  {
+   "id": "m005",
+   "type": "single",
+   "category": "objects",
+   "book": 3,
+   "pl": {
+    "question": "Jakie zdanie trzeba wypowiedzieć, dotykając różdżką Mapy Huncwotów, żeby pokazała zamek?",
+    "answer": "Przysięgam uroczyście, że knuję coś niedobrego",
+    "accept": [
+     "Uroczyście przysięgam, że knuję coś niedobrego",
+     "knuję coś niedobrego"
+    ],
+    "hint": "To przysięga, że nie masz dobrych zamiarów.",
+    "explanation": "Fred i George przekazali Harry'emu mapę razem z tą formułą. Mapa ma też drugą formułę, która z powrotem zamienia ją w pusty pergamin.",
+    "source": "Więzień Azkabanu, rozdz. 10"
+   },
+   "en": {
+    "question": "What must you say, tapping the Marauder's Map with your wand, to make it show the castle?",
+    "answer": "I solemnly swear that I am up to no good",
+    "accept": [
+     "up to no good"
+    ],
+    "hint": "It's a vow that your intentions are not good.",
+    "explanation": "Fred and George gave Harry the map along with the phrase. To wipe it blank again you say \"Mischief managed\".",
+    "source": "Prisoner of Azkaban, ch. 10"
+   }
+  },
+  {
+   "id": "m006",
+   "type": "single",
+   "category": "creatures",
+   "book": 4,
+   "pl": {
+    "question": "Jakiego smoka wylosował Harry w pierwszym zadaniu Turnieju Trójmagicznego?",
+    "answer": "Rogogon węgierski",
+    "accept": [
+     "rogogona węgierskiego",
+     "rogogon",
+     "horntail"
+    ],
+    "hint": "Najgroźniejszy z czterech smoków, z kolcami na ogonie.",
+    "explanation": "Harry wyciągnął z worka miniaturę rogogona węgierskiego z numerem cztery. Ominął go dzięki miotle przywołanej zaklęciem Accio.",
+    "source": "Czara Ognia, rozdz. 20"
+   },
+   "en": {
+    "question": "Which dragon did Harry draw for the first task of the Triwizard Tournament?",
+    "answer": "Hungarian Horntail",
+    "accept": [
+     "horntail"
+    ],
+    "hint": "The most dangerous of the four, with spikes on its tail.",
+    "explanation": "Harry pulled out a model Hungarian Horntail with the number four. He outflew it on his Firebolt, summoned with Accio.",
+    "source": "Goblet of Fire, ch. 20"
+   }
+  },
+  {
+   "id": "m007",
+   "type": "multi",
+   "category": "characters",
+   "book": 4,
+   "pl": {
+    "question": "Wymień wszystkich czworo reprezentantów w Turnieju Trójmagicznym.",
+    "answer": "Harry Potter, Cedrik Diggory, Fleur Delacour, Wiktor Krum",
+    "items": [
+     {
+      "label": "Harry Potter",
+      "accept": [
+       "harry",
+       "potter"
+      ]
+     },
+     {
+      "label": "Cedrik Diggory",
+      "accept": [
+       "cedrik",
+       "cedric",
+       "diggory"
+      ]
+     },
+     {
+      "label": "Fleur Delacour",
+      "accept": [
+       "fleur",
+       "delacour"
+      ]
+     },
+     {
+      "label": "Wiktor Krum",
+      "accept": [
+       "wiktor",
+       "viktor",
+       "krum"
+      ]
+     }
+    ],
+    "hint": "Po jednym z Hogwartu, Beauxbatons i Durmstrangu – plus jeden nadprogramowy.",
+    "explanation": "Czara Ognia wybrała Cedrika (Hogwart), Fleur (Beauxbatons) i Kruma (Durmstrang). Imię Harry'ego wrzucił podstępem fałszywy Moody, czyli Barty Crouch junior.",
+    "source": "Czara Ognia, rozdz. 16–17"
+   },
+   "en": {
+    "question": "Name all four champions of the Triwizard Tournament.",
+    "answer": "Harry Potter, Cedric Diggory, Fleur Delacour, Viktor Krum",
+    "items": [
+     {
+      "label": "Harry Potter",
+      "accept": [
+       "harry",
+       "potter"
+      ]
+     },
+     {
+      "label": "Cedric Diggory",
+      "accept": [
+       "cedric",
+       "diggory"
+      ]
+     },
+     {
+      "label": "Fleur Delacour",
+      "accept": [
+       "fleur",
+       "delacour"
+      ]
+     },
+     {
+      "label": "Viktor Krum",
+      "accept": [
+       "viktor",
+       "victor",
+       "krum"
+      ]
+     }
+    ],
+    "hint": "One each from Hogwarts, Beauxbatons and Durmstrang – plus one extra.",
+    "explanation": "The Goblet chose Cedric (Hogwarts), Fleur (Beauxbatons) and Krum (Durmstrang). Harry's name was slipped in by the fake Moody, Barty Crouch Junior.",
+    "source": "Goblet of Fire, ch. 16–17"
+   }
+  },
+  {
+   "id": "m008",
+   "type": "single",
+   "category": "characters",
+   "book": 3,
+   "pl": {
+    "question": "Kto naprawdę był Strażnikiem Tajemnicy Potterów?",
+    "answer": "Peter Pettigrew",
+    "accept": [
+     "Pettigrew",
+     "Glizdogon"
+    ],
+    "hint": "Wszyscy myśleli, że to Syriusz – i właśnie o to chodziło.",
+    "explanation": "W ostatniej chwili Syriusz namówił Potterów, by Strażnikiem został Pettigrew, bo nikt by go nie podejrzewał. Pettigrew zdradził ich Voldemortowi.",
+    "source": "Więzień Azkabanu, rozdz. 10 i 19"
+   },
+   "en": {
+    "question": "Who was really the Potters' Secret-Keeper?",
+    "answer": "Peter Pettigrew",
+    "accept": [
+     "Pettigrew",
+     "Wormtail"
+    ],
+    "hint": "Everyone thought it was Sirius – which was the whole point.",
+    "explanation": "At the last moment Sirius persuaded the Potters to use Pettigrew, as nobody would suspect him. Pettigrew betrayed them to Voldemort.",
+    "source": "Prisoner of Azkaban, ch. 10 and 19"
+   }
+  },
+  {
+   "id": "m009",
+   "type": "single",
+   "category": "spells",
+   "book": 5,
+   "pl": {
+    "question": "Jaką postać przybiera Patronus Hermiony?",
+    "answer": "Wydry",
+    "accept": [
+     "wydra"
+    ],
+    "hint": "Zwinne zwierzę, które pływa w rzekach.",
+    "explanation": "Hermiona wyczarowała srebrną wydrę podczas zajęć Gwardii Dumbledore'a, gdy Harry uczył przyjaciół zaklęcia Patronusa.",
+    "source": "Zakon Feniksa, rozdz. 27"
+   },
+   "en": {
+    "question": "What form does Hermione's Patronus take?",
+    "answer": "An otter",
+    "accept": [
+     "otter"
+    ],
+    "hint": "A nimble animal that swims in rivers.",
+    "explanation": "Hermione conjured a silver otter during a Dumbledore's Army meeting, when Harry was teaching the Patronus Charm.",
+    "source": "Order of the Phoenix, ch. 27"
+   }
+  },
+  {
+   "id": "m010",
+   "type": "single",
+   "category": "places",
+   "book": 2,
+   "pl": {
+    "question": "Jak nazywa się dom rodziny Weasleyów?",
+    "answer": "Nora",
+    "accept": [
+     "norą"
+    ],
+    "hint": "Krzywy, kilkupiętrowy budynek, który wygląda, jakby trzymała go magia.",
+    "explanation": "Harry trafia do Nory po raz pierwszy, gdy Ron, Fred i George wyciągają go z Privet Drive latającym fordem anglią.",
+    "source": "Komnata Tajemnic, rozdz. 3"
+   },
+   "en": {
+    "question": "What is the Weasley family home called?",
+    "answer": "The Burrow",
+    "accept": [
+     "burrow"
+    ],
+    "hint": "A crooked, many-storeyed house that looks held up by magic.",
+    "explanation": "Harry first visits the Burrow when Ron, Fred and George rescue him from Privet Drive in the flying Ford Anglia.",
+    "source": "Chamber of Secrets, ch. 3"
+   }
+  },
+  {
+   "id": "m011",
+   "type": "single",
+   "category": "objects",
+   "book": 1,
+   "pl": {
+    "question": "Co Harry zobaczył, gdy pierwszy raz spojrzał w Zwierciadło Ain Eingarp?",
+    "answer": "Swoją rodzinę – rodziców i krewnych",
+    "accept": [
+     "rodzinę",
+     "rodziców",
+     "rodzice",
+     "mamę i tatę"
+    ],
+    "hint": "Lustro pokazuje najgłębsze pragnienie patrzącego.",
+    "explanation": "Harry, sierota, zobaczył siebie otoczonego rodzicami i innymi Potterami. Ron zobaczył siebie jako prefekta naczelnego i kapitana drużyny.",
+    "source": "Kamień Filozoficzny, rozdz. 12"
+   },
+   "en": {
+    "question": "What did Harry see the first time he looked into the Mirror of Erised?",
+    "answer": "His family – his parents and relatives",
+    "accept": [
+     "family",
+     "parents",
+     "mum and dad"
+    ],
+    "hint": "The mirror shows your deepest desire.",
+    "explanation": "Harry, an orphan, saw himself surrounded by his parents and other Potters. Ron saw himself as Head Boy and Quidditch captain.",
+    "source": "Philosopher's Stone, ch. 12"
+   }
+  },
+  {
+   "id": "m012",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Ile lat miał Nicolas Flamel według książki, którą znalazła Hermiona?",
+    "answer": "665",
+    "accept": [
+     "sześćset sześćdziesiąt pięć"
+    ],
+    "hint": "Ponad sześćset.",
+    "explanation": "Według książki Flamel obchodził w poprzednim roku sześćset sześćdziesiąte piąte urodziny – zawdzięczał je Kamieniowi Filozoficznemu.",
+    "source": "Kamień Filozoficzny, rozdz. 13"
+   },
+   "en": {
+    "question": "How old was Nicolas Flamel according to the book Hermione found?",
+    "answer": "665",
+    "accept": [
+     "six hundred and sixty-five"
+    ],
+    "hint": "Over six hundred.",
+    "explanation": "The book said Flamel had celebrated his six hundred and sixty-fifth birthday the previous year – thanks to the Philosopher's Stone.",
+    "source": "Philosopher's Stone, ch. 13"
+   }
+  },
+  {
+   "id": "m013",
+   "type": "single",
+   "category": "characters",
+   "book": 6,
+   "pl": {
+    "question": "Kto okazał się Księciem Półkrwi?",
+    "answer": "Severus Snape",
+    "accept": [
+     "Snape"
+    ],
+    "hint": "Przydomek pochodzi od nazwiska panieńskiego matki: Prince.",
+    "explanation": "Snape podpisywał się tak w szkolnym podręczniku eliksirów. Jego matka nazywała się Eileen Prince, a ojciec był mugolem – stąd „półkrwi”.",
+    "source": "Książę Półkrwi, rozdz. 25 i 28"
+   },
+   "en": {
+    "question": "Who turned out to be the Half-Blood Prince?",
+    "answer": "Severus Snape",
+    "accept": [
+     "Snape"
+    ],
+    "hint": "The title comes from his mother's maiden name: Prince.",
+    "explanation": "Snape used the name in his old Potions textbook. His mother was Eileen Prince and his father a Muggle – hence \"half-blood\".",
+    "source": "Half-Blood Prince, ch. 25 and 28"
+   }
+  },
+  {
+   "id": "m014",
+   "type": "single",
+   "category": "characters",
+   "book": 2,
+   "pl": {
+    "question": "Jak brzmi pełne prawdziwe imię i nazwisko Voldemorta?",
+    "answer": "Tom Marvolo Riddle",
+    "accept": [
+     "Tom Marvolo Riddle"
+    ],
+    "hint": "Drugie imię odziedziczył po dziadku od strony matki.",
+    "explanation": "Riddle w Komnacie Tajemnic układa ze swojego imienia nowe. W oryginale angielskim litery „Tom Marvolo Riddle” tworzą anagram zdania „I am Lord Voldemort”.",
+    "source": "Komnata Tajemnic, rozdz. 17"
+   },
+   "en": {
+    "question": "What is Voldemort's full real name?",
+    "answer": "Tom Marvolo Riddle",
+    "accept": [],
+    "hint": "His middle name came from his maternal grandfather.",
+    "explanation": "In the Chamber, Riddle rearranges the letters of his name to spell \"I am Lord Voldemort\".",
+    "source": "Chamber of Secrets, ch. 17"
+   }
+  },
+  {
+   "id": "m015",
+   "type": "single",
+   "category": "potions",
+   "book": 6,
+   "pl": {
+    "question": "Czym jest bezoar i do czego służy?",
+    "answer": "Kamień z żołądka kozy, który chroni przed większością trucizn",
+    "accept": [
+     "chroni przed truciznami",
+     "odtrutka",
+     "kamień z żołądka kozy",
+     "na trucizny"
+    ],
+    "hint": "Snape pytał o to Harry'ego na pierwszej lekcji – a Harry przydał się z tym Ronowi lata później.",
+    "explanation": "Bezoar to kamień z żołądka kozy, odtrutka na większość trucizn. Harry wcisnął go Ronowi do gardła, gdy ten wypił zatruty miód pitny u Slughorna.",
+    "source": "Kamień Filozoficzny, rozdz. 8; Książę Półkrwi, rozdz. 18"
+   },
+   "en": {
+    "question": "What is a bezoar and what is it for?",
+    "answer": "A stone from a goat's stomach that protects against most poisons",
+    "accept": [
+     "protects against poisons",
+     "antidote",
+     "stone from a goat",
+     "poison"
+    ],
+    "hint": "Snape asked Harry about it in his first lesson – and it saved Ron years later.",
+    "explanation": "A bezoar is a stone taken from a goat's stomach that works against most poisons. Harry forced one down Ron's throat when he drank poisoned mead in Slughorn's office.",
+    "source": "Philosopher's Stone, ch. 8; Half-Blood Prince, ch. 18"
+   }
+  },
+  {
+   "id": "m016",
+   "type": "single",
+   "category": "quidditch",
+   "book": 1,
+   "pl": {
+    "question": "Ile punktów dostaje drużyna za złapanie złotego znicza?",
+    "answer": "150",
+    "accept": [
+     "sto pięćdziesiąt"
+    ],
+    "hint": "Tyle, co piętnaście goli.",
+    "explanation": "Złapanie znicza daje 150 punktów i kończy mecz. Gol kaflem jest wart 10 punktów.",
+    "source": "Kamień Filozoficzny, rozdz. 10"
+   },
+   "en": {
+    "question": "How many points does a team get for catching the Golden Snitch?",
+    "answer": "150",
+    "accept": [
+     "one hundred and fifty",
+     "hundred and fifty"
+    ],
+    "hint": "As much as fifteen goals.",
+    "explanation": "Catching the Snitch earns 150 points and ends the match. A goal with the Quaffle is worth 10.",
+    "source": "Philosopher's Stone, ch. 10"
+   }
+  },
+  {
+   "id": "m017",
+   "type": "single",
+   "category": "spells",
+   "book": 6,
+   "pl": {
+    "question": "Jakim zaklęciem, wynalezionym przez Księcia Półkrwi, Harry poważnie zranił Dracona w łazience?",
+    "answer": "Sectumsempra",
+    "accept": [
+     "Sektumsempra"
+    ],
+    "hint": "Przy formule w podręczniku dopisano: „na wrogów”.",
+    "explanation": "Harry nie wiedział, co robi zaklęcie – zadało Draconowi głębokie rany. Snape zjawił się na czas i go uleczył.",
+    "source": "Książę Półkrwi, rozdz. 24"
+   },
+   "en": {
+    "question": "Which spell, invented by the Half-Blood Prince, did Harry use to badly wound Draco in the bathroom?",
+    "answer": "Sectumsempra",
+    "accept": [],
+    "hint": "In the textbook it was marked \"for enemies\".",
+    "explanation": "Harry had no idea what it did – it slashed Draco deeply. Snape arrived in time to heal him.",
+    "source": "Half-Blood Prince, ch. 24"
+   }
+  },
+  {
+   "id": "m018",
+   "type": "multi",
+   "category": "dark_magic",
+   "book": 4,
+   "pl": {
+    "question": "Wymień trzy Zaklęcia Niewybaczalne.",
+    "answer": "Avada Kedavra, Cruciatus, Imperius",
+    "items": [
+     {
+      "label": "Avada Kedavra (zaklęcie uśmiercające)",
+      "accept": [
+       "avada",
+       "kedavra",
+       "zabijające",
+       "uśmiercające"
+      ]
+     },
+     {
+      "label": "Cruciatus (Crucio)",
+      "accept": [
+       "cruciatus",
+       "crucio",
+       "torturujące"
+      ]
+     },
+     {
+      "label": "Imperius (Imperio)",
+      "accept": [
+       "imperius",
+       "imperio",
+       "kontrolujące"
+      ]
+     }
+    ],
+    "hint": "Jedno zabija, drugie zadaje ból, trzecie przejmuje kontrolę nad wolą.",
+    "explanation": "Fałszywy Moody zademonstrował je na pająkach podczas lekcji. Użycie któregokolwiek wobec człowieka grozi dożywociem w Azkabanie.",
+    "source": "Czara Ognia, rozdz. 14"
+   },
+   "en": {
+    "question": "Name the three Unforgivable Curses.",
+    "answer": "Avada Kedavra, the Cruciatus Curse, the Imperius Curse",
+    "items": [
+     {
+      "label": "Avada Kedavra (Killing Curse)",
+      "accept": [
+       "avada",
+       "kedavra",
+       "killing"
+      ]
+     },
+     {
+      "label": "Cruciatus Curse (Crucio)",
+      "accept": [
+       "cruciatus",
+       "crucio",
+       "torture"
+      ]
+     },
+     {
+      "label": "Imperius Curse (Imperio)",
+      "accept": [
+       "imperius",
+       "imperio"
+      ]
+     }
+    ],
+    "hint": "One kills, one causes pain, one controls the will.",
+    "explanation": "The fake Moody demonstrated all three on spiders in class. Using any of them on a person earns a life sentence in Azkaban.",
+    "source": "Goblet of Fire, ch. 14"
+   }
+  },
+  {
+   "id": "m019",
+   "type": "single",
+   "category": "characters",
+   "book": 5,
+   "pl": {
+    "question": "Kto wygłosił przepowiednię o chłopcu, który ma moc pokonania Czarnego Pana?",
+    "answer": "Sybilla Trelawney",
+    "accept": [
+     "Trelawney",
+     "profesor Trelawney"
+    ],
+    "hint": "Nauczycielka wróżbiarstwa, która zwykle się myliła.",
+    "explanation": "Trelawney wygłosiła ją w transie podczas rozmowy o pracę z Dumbledore'em w gospodzie Pod Świńskim Łbem. Fragment podsłuchał Snape i przekazał Voldemortowi.",
+    "source": "Zakon Feniksa, rozdz. 37"
+   },
+   "en": {
+    "question": "Who made the prophecy about the one with the power to vanquish the Dark Lord?",
+    "answer": "Sybill Trelawney",
+    "accept": [
+     "Trelawney",
+     "Professor Trelawney"
+    ],
+    "hint": "The Divination teacher, usually wrong.",
+    "explanation": "Trelawney spoke it in a trance during her job interview with Dumbledore at the Hog's Head. Snape overheard part of it and told Voldemort.",
+    "source": "Order of the Phoenix, ch. 37"
+   }
+  },
+  {
+   "id": "m020",
+   "type": "single",
+   "category": "places",
+   "book": 5,
+   "pl": {
+    "question": "W której gospodzie w Hogsmeade odbyło się pierwsze spotkanie przyszłej Gwardii Dumbledore'a?",
+    "answer": "Pod Świńskim Łbem",
+    "accept": [
+     "Świński Łeb",
+     "świńskim łbem"
+    ],
+    "hint": "Ponura, brudna gospoda – nie Trzy Miotły.",
+    "explanation": "Hermiona wybrała tę gospodę, licząc, że nikt ich tam nie podsłucha. Myliła się: przy barze siedział przebrany Mundungus Fletcher, a jeden z gości doniósł o spotkaniu Umbridge. Barman okazał się później bratem Dumbledore'a, Aberforthem.",
+    "source": "Zakon Feniksa, rozdz. 16"
+   },
+   "en": {
+    "question": "In which Hogsmeade pub was the first meeting of the future Dumbledore's Army held?",
+    "answer": "The Hog's Head",
+    "accept": [
+     "Hogs Head"
+    ],
+    "hint": "A grim, grubby pub – not the Three Broomsticks.",
+    "explanation": "Hermione picked it hoping nobody would overhear. She was wrong: Mundungus Fletcher sat there in disguise and another customer reported the meeting to Umbridge. The barman later turned out to be Dumbledore's brother, Aberforth.",
+    "source": "Order of the Phoenix, ch. 16"
+   }
+  },
+  {
+   "id": "m021",
+   "type": "single",
+   "category": "potions",
+   "book": 6,
+   "pl": {
+    "question": "Jak nazywa się eliksir szczęścia, który Harry wygrał na pierwszej lekcji u Slughorna?",
+    "answer": "Felix Felicis",
+    "accept": [
+     "Feliks Felicis",
+     "płynne szczęście",
+     "felix"
+    ],
+    "hint": "Nazywany też płynnym szczęściem.",
+    "explanation": "Harry wygrał fiolkę, warząc Wywar Żywej Śmierci według notatek Księcia. Użył jej, żeby zdobyć od Slughorna wspomnienie o horkruksach.",
+    "source": "Książę Półkrwi, rozdz. 9 i 22"
+   },
+   "en": {
+    "question": "What is the luck potion Harry won in his first lesson with Slughorn?",
+    "answer": "Felix Felicis",
+    "accept": [
+     "liquid luck",
+     "felix"
+    ],
+    "hint": "Also known as liquid luck.",
+    "explanation": "Harry won the vial by brewing the Draught of Living Death using the Prince's notes. He later drank it to get Slughorn's Horcrux memory.",
+    "source": "Half-Blood Prince, ch. 9 and 22"
+   }
+  },
+  {
+   "id": "m022",
+   "type": "multi",
+   "category": "characters",
+   "book": null,
+   "pl": {
+    "question": "Wymień wszystkie dzieci Molly i Artura Weasleyów.",
+    "answer": "Bill, Charlie, Percy, Fred, George, Ron, Ginny",
+    "items": [
+     {
+      "label": "Bill",
+      "accept": [
+       "bill",
+       "william"
+      ]
+     },
+     {
+      "label": "Charlie",
+      "accept": [
+       "charlie",
+       "charles"
+      ]
+     },
+     {
+      "label": "Percy",
+      "accept": [
+       "percy"
+      ]
+     },
+     {
+      "label": "Fred",
+      "accept": [
+       "fred"
+      ]
+     },
+     {
+      "label": "George",
+      "accept": [
+       "george"
+      ]
+     },
+     {
+      "label": "Ron",
+      "accept": [
+       "ron",
+       "ronald"
+      ]
+     },
+     {
+      "label": "Ginny",
+      "accept": [
+       "ginny",
+       "ginewra"
+      ]
+     }
+    ],
+    "hint": "Sześciu synów i jedna córka.",
+    "explanation": "Od najstarszego: Bill (łamacz zaklęć w banku Gringotta), Charlie (smoki w Rumunii), Percy, bliźniacy Fred i George, Ron i najmłodsza Ginny – pierwsza dziewczynka w rodzinie Weasleyów od pokoleń.",
+    "source": "Kamień Filozoficzny, rozdz. 6; Komnata Tajemnic, rozdz. 3"
+   },
+   "en": {
+    "question": "Name all the children of Molly and Arthur Weasley.",
+    "answer": "Bill, Charlie, Percy, Fred, George, Ron, Ginny",
+    "items": [
+     {
+      "label": "Bill",
+      "accept": [
+       "bill",
+       "william"
+      ]
+     },
+     {
+      "label": "Charlie",
+      "accept": [
+       "charlie",
+       "charles"
+      ]
+     },
+     {
+      "label": "Percy",
+      "accept": [
+       "percy"
+      ]
+     },
+     {
+      "label": "Fred",
+      "accept": [
+       "fred"
+      ]
+     },
+     {
+      "label": "George",
+      "accept": [
+       "george"
+      ]
+     },
+     {
+      "label": "Ron",
+      "accept": [
+       "ron",
+       "ronald"
+      ]
+     },
+     {
+      "label": "Ginny",
+      "accept": [
+       "ginny",
+       "ginevra"
+      ]
+     }
+    ],
+    "hint": "Six sons and one daughter.",
+    "explanation": "Oldest first: Bill (curse-breaker for Gringotts), Charlie (dragons in Romania), Percy, twins Fred and George, Ron and the youngest, Ginny – the first Weasley girl in generations.",
+    "source": "Philosopher's Stone, ch. 6; Chamber of Secrets, ch. 3"
+   }
+  }
+ ]
+}
