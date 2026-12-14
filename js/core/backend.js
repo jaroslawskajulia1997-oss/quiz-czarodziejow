@@ -27,6 +27,7 @@ async function tryClaude() {
 export async function initBackend() {
   if (backend) return backend;
   const inClaude = typeof window !== 'undefined' && window.claude;
+  let error = null;
   try {
     if (inClaude) backend = await tryClaude();
     else if (firebaseConfig) {
@@ -36,13 +37,17 @@ export async function initBackend() {
     }
   } catch (e) {
     console.warn('Wspólna baza niedostępna, tryb lokalny', e);
+    error = { code: (e && e.code) || 'unknown', message: String((e && e.message) || e) };
     backend = null;
   }
   if (!backend) {
     backend = createLocalBackend();
     backend.userId = null;
     backend.canWrite = true;
+    backend.label = 'lokalna (to urządzenie)';
+    backend.error = error; // powód, dla którego nie ma wspólnej bazy (pokazywany w menu)
   }
+  if (inClaude && backend.kind === 'shared') backend.label = 'Claude';
   return backend;
 }
 

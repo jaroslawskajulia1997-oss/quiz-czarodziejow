@@ -24,7 +24,8 @@
     "save": "Save and continue",
     "errNick": "Your nickname needs at least 2 characters.",
     "errHouse": "Choose your house.",
-    "nickTaken": "The nickname \"{nick}\" is already on the leaderboards (house: {house}). If that's you, save again. If not, pick another nickname."
+    "nickTaken": "The nickname \"{nick}\" is already on the leaderboards (house: {house}). If that's you, save again. If not, pick another nickname.",
+    "saving": "Saving…"
   },
   "houses": {
     "gryffindor": "Gryffindor",
@@ -52,7 +53,9 @@
     "rankingsDesc": "Solo, 2 and 3 players",
     "houseCupDesc": "Which house is ahead?",
     "localMode": "Local mode: scores are saved on this device only.",
-    "readOnly": "You have view-only access – your scores won't reach the leaderboards. Ask the app's owner for editor access."
+    "readOnly": "You have view-only access – your scores won't reach the leaderboards. Ask the app's owner for editor access.",
+    "dbError": "Can't reach the shared score database (code: {code}). Scores are saved on this device only.",
+    "dbRules": "Firebase is blocking access: publish the rules from firestore.rules in Firestore → Security, then reload the page."
   },
   "level": {
     "title": "Choose a level",
@@ -119,7 +122,8 @@
     "profile": "Player profile",
     "change": "Change nickname or house",
     "about": "About",
-    "aboutText": "A fan-made quiz, not affiliated with the publishers or film-makers. No official artwork or logos."
+    "aboutText": "A fan-made quiz, not affiliated with the publishers or film-makers. No official artwork or logos.",
+    "database": "Score database: {name}"
   },
   "common": {
     "back": "Back",

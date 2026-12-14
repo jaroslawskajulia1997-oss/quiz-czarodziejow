@@ -142,7 +142,16 @@ function showProfile() {
 
   $('#profile-form').addEventListener('submit', (ev) => {
     ev.preventDefault();
-    saveProfileForm().catch((e) => { console.error(e); showError('restart'); });
+    const btn = $('#profile-form button[type=submit]');
+    if (btn.disabled) return;
+    btn.disabled = true;
+    btn.textContent = t('profile.saving');
+    saveProfileForm()
+      .catch((e) => { console.error(e); showError('restart'); })
+      .finally(() => {
+        const b = $('#profile-form button[type=submit]');
+        if (b) { b.disabled = false; b.textContent = t('profile.save'); }
+      });
   });
 }
 
@@ -181,6 +190,8 @@ function pickHouse(btn) {
 
 function storageNotice() {
   const be = getBackend();
+  if (be.error && be.error.code === 'permission-denied') return `<p class="notice">${esc(t('menu.dbRules'))}</p>`;
+  if (be.error) return `<p class="notice">${esc(t('menu.dbError', { code: be.error.code }))}</p>`;
   if (be.kind === 'local') return `<p class="notice">${esc(t('menu.localMode'))}</p>`;
   if (be.canWrite === false) return `<p class="notice">${esc(t('menu.readOnly'))}</p>`;
   return '';
@@ -565,6 +576,7 @@ function showSettings() {
       <h3>${esc(t('settings.about'))}</h3>
       <p class="muted small">${esc(t('settings.aboutText'))}</p>
       <p class="muted small" style="margin-top:8px">${esc(t('app.version'))}</p>
+      <p class="muted small" style="margin-top:4px">${esc(t('settings.database', { name: getBackend().label || getBackend().kind }))}${getBackend().error ? ' · ' + esc(getBackend().error.code) : ''}</p>
     </section>`);
 }
 

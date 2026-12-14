@@ -24,7 +24,8 @@
     "save": "Zapisz i dalej",
     "errNick": "Nick musi mieć co najmniej 2 znaki.",
     "errHouse": "Wybierz swój dom.",
-    "nickTaken": "Nick „{nick}” jest już w rankingu (dom: {house}). Jeśli to Ty – zapisz jeszcze raz. Jeśli nie – wybierz inny nick."
+    "nickTaken": "Nick „{nick}” jest już w rankingu (dom: {house}). Jeśli to Ty – zapisz jeszcze raz. Jeśli nie – wybierz inny nick.",
+    "saving": "Zapisywanie…"
   },
   "houses": {
     "gryffindor": "Gryffindor",
@@ -52,7 +53,9 @@
     "rankingsDesc": "Solo, 2 i 3 graczy",
     "houseCupDesc": "Który dom prowadzi?",
     "localMode": "Tryb lokalny: wyniki zapisują się tylko na tym urządzeniu.",
-    "readOnly": "Masz dostęp tylko do podglądu – Twoje wyniki nie trafią do rankingu. Poproś właściciela aplikacji o uprawnienia edytora."
+    "readOnly": "Masz dostęp tylko do podglądu – Twoje wyniki nie trafią do rankingu. Poproś właściciela aplikacji o uprawnienia edytora.",
+    "dbError": "Brak połączenia ze wspólną bazą wyników (kod: {code}). Wyniki zapisują się tylko na tym urządzeniu.",
+    "dbRules": "Baza Firebase blokuje dostęp: opublikuj reguły z pliku firestore.rules w zakładce Security (Firestore), a potem odśwież stronę."
   },
   "level": {
     "title": "Wybierz poziom",
@@ -119,7 +122,8 @@
     "profile": "Profil gracza",
     "change": "Zmień nick lub dom",
     "about": "O aplikacji",
-    "aboutText": "Fanowski quiz niezwiązany z wydawcami ani twórcami filmów. Brak oficjalnych grafik i logotypów."
+    "aboutText": "Fanowski quiz niezwiązany z wydawcami ani twórcami filmów. Brak oficjalnych grafik i logotypów.",
+    "database": "Baza wyników: {name}"
   },
   "common": {
     "back": "Wstecz",
