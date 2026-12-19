@@ -887,6 +887,1095 @@
     "explanation": "Lyall Lupin, an expert on non-human spirits, met the Muggle Hope Howell when he rescued her from a Boggart in a Welsh forest.",
     "source": "Wizarding World (J.K. Rowling): \"Remus Lupin\""
    }
+  },
+  {
+   "id": "h023",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 4,
+   "pl": {
+    "question": "Który urzędnik Ministerstwa – szef departamentu gier i sportów magicznych i sędzia Turnieju Trójmagicznego – w ogóle nie pojawia się w filmie „Czara Ognia”?",
+    "answer": "Ludo Bagman",
+    "accept": [
+     "Bagman",
+     "Ludo"
+    ],
+    "hint": "Dawny pałkarz reprezentacji Anglii w quidditchu, z długami u goblinów.",
+    "explanation": "W książce Bagman komentuje finał Mistrzostw Świata i sędziuje Turniej, po cichu pomagając Harry'emu, bo założył się o jego wygraną. W filmie tej postaci nie ma.",
+    "source": "Czara Ognia, rozdz. 7 i 37; film „Czara Ognia”"
+   },
+   "en": {
+    "question": "Which Ministry official – head of the department of magical games and sports and a Triwizard judge – never appears in the Goblet of Fire film?",
+    "answer": "Ludo Bagman",
+    "accept": [
+     "Bagman",
+     "Ludo"
+    ],
+    "hint": "A former England Quidditch Beater, in debt to goblins.",
+    "explanation": "In the book Bagman commentates the World Cup final and judges the Tournament, quietly helping Harry because he bet on him winning. He's absent from the film.",
+    "source": "Goblet of Fire, ch. 7 and 37; film \"Goblet of Fire\""
+   }
+  },
+  {
+   "id": "h024",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 4,
+   "pl": {
+    "question": "Która skrzatka domowa, służąca rodzinie Crouchów, nie pojawia się w żadnym filmie?",
+    "answer": "Mrużka",
+    "accept": [
+     "Mruzka",
+     "Winky"
+    ],
+    "hint": "Zgredek zaprzyjaźnił się z nią w kuchniach Hogwartu.",
+    "explanation": "Skrzatka opiekowała się ukrywanym Bartym juniorem i została zwolniona po Mistrzostwach Świata. W filmach jej wątek usunięto.",
+    "source": "Czara Ognia, rozdz. 8–9 i 21; filmy"
+   },
+   "en": {
+    "question": "Which house-elf, servant of the Crouch family, never appears in any film?",
+    "answer": "Winky",
+    "accept": [],
+    "hint": "Dobby befriended her in the Hogwarts kitchens.",
+    "explanation": "Winky looked after the hidden Barty Junior and was sacked after the World Cup. Her storyline was cut from the films.",
+    "source": "Goblet of Fire, ch. 8–9 and 21; the films"
+   }
+  },
+  {
+   "id": "h025",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 2,
+   "pl": {
+    "question": "Na jakie przyjęcie poszli Harry, Ron i Hermiona w Halloween na drugim roku? Tej sceny nie ma w filmie.",
+    "answer": "Na 500. rocznicę śmierci Prawie Bezgłowego Nicka",
+    "accept": [
+     "rocznica śmierci",
+     "rocznicę śmierci",
+     "Prawie Bezgłowy Nick",
+     "przyjęcie Nicka",
+     "deathday"
+    ],
+    "hint": "Gospodarzem był duch Gryffindoru, który obchodził okrągły jubileusz.",
+    "explanation": "Na przyjęciu w lochach podawano zgniłe jedzenie, a muzycy grali na piłach. Wracając, Harry po raz pierwszy usłyszał głos bazyliszka.",
+    "source": "Komnata Tajemnic, rozdz. 8; film „Komnata Tajemnic”"
+   },
+   "en": {
+    "question": "Which party did Harry, Ron and Hermione attend on Halloween in their second year? It's not in the film.",
+    "answer": "Nearly Headless Nick's 500th Deathday Party",
+    "accept": [
+     "deathday party",
+     "deathday",
+     "Nearly Headless Nick"
+    ],
+    "hint": "The host was the Gryffindor ghost, marking a round anniversary.",
+    "explanation": "The party in the dungeons served rotting food and musicians played saws. On the way back Harry first heard the Basilisk's voice.",
+    "source": "Chamber of Secrets, ch. 8; film \"Chamber of Secrets\""
+   }
+  },
+  {
+   "id": "h026",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 3,
+   "pl": {
+    "question": "Co Hermiona robi Draconowi w „Więźniu Azkabanu”, gdy ten drwi z Hagrida – w książce, a co w filmie?",
+    "answer": "Książka: wymierza mu policzek. Film: uderza go pięścią.",
+    "items": [
+     {
+      "label": "Książka: wymierza mu policzek",
+      "accept": [
+       "policzek",
+       "spoliczkowała",
+       "spoliczkowala",
+       "otwartą dłonią"
+      ]
+     },
+     {
+      "label": "Film: uderza go pięścią",
+      "accept": [
+       "pięścią",
+       "pięść",
+       "cios",
+       "walnęła"
+      ]
+     }
+    ],
+    "hint": "W obu wersjach Draco obrywa – różnica dotyczy otwartej i zaciśniętej dłoni.",
+    "explanation": "W książce Hermiona daje Draconowi policzek z całej siły. W filmie uderza go pięścią w twarz.",
+    "source": "Więzień Azkabanu, rozdz. 15; film „Więzień Azkabanu”"
+   },
+   "en": {
+    "question": "What does Hermione do to Draco when he mocks Hagrid in Prisoner of Azkaban – in the book, and in the film?",
+    "answer": "Book: she slaps him. Film: she punches him.",
+    "items": [
+     {
+      "label": "Book: she slaps him",
+      "accept": [
+       "slap",
+       "slaps",
+       "slapped"
+      ]
+     },
+     {
+      "label": "Film: she punches him",
+      "accept": [
+       "punch",
+       "punches",
+       "punched",
+       "fist"
+      ]
+     }
+    ],
+    "hint": "Draco gets hit either way – the difference is an open hand or a fist.",
+    "explanation": "In the book Hermione slaps Draco as hard as she can. In the film she punches him in the face.",
+    "source": "Prisoner of Azkaban, ch. 15; film \"Prisoner of Azkaban\""
+   }
+  },
+  {
+   "id": "h027",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 6,
+   "pl": {
+    "question": "Jakie wydarzenie zamyka książkę „Książę Półkrwi”, a w filmie zostało pominięte?",
+    "answer": "Pogrzeb Dumbledore'a",
+    "accept": [
+     "pogrzeb",
+     "funeral"
+    ],
+    "hint": "Uroczystość nad jeziorem, z udziałem trytonów i centaurów.",
+    "explanation": "W książce na pogrzeb nad jeziorem przybywa cały czarodziejski świat, a trytony śpiewają lament. Film kończy się wzniesieniem różdżek nad ciałem dyrektora.",
+    "source": "Książę Półkrwi, rozdz. 30; film „Książę Półkrwi”"
+   },
+   "en": {
+    "question": "Which event closes the Half-Blood Prince book but was left out of the film?",
+    "answer": "Dumbledore's funeral",
+    "accept": [
+     "funeral"
+    ],
+    "hint": "A ceremony by the lake, attended by merpeople and centaurs.",
+    "explanation": "In the book the whole wizarding world gathers by the lake and the merpeople sing a lament. The film ends with wands raised over the headmaster's body.",
+    "source": "Half-Blood Prince, ch. 30; film \"Half-Blood Prince\""
+   }
+  },
+  {
+   "id": "h028",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 5,
+   "pl": {
+    "question": "Kogo odwiedzał Neville w szpitalu Świętego Munga, gdy Harry, Ron i Hermiona spotkali go tam w Boże Narodzenie? Tej sceny nie ma w filmie.",
+    "answer": "Swoich rodziców – Franka i Alicję Longbottomów",
+    "accept": [
+     "rodziców",
+     "rodzice",
+     "Longbottomów",
+     "Frank i Alicja",
+     "parents"
+    ],
+    "hint": "Kolega z dormitorium, który nigdy nie opowiadał o rodzinie.",
+    "explanation": "Rodzice Neville'a, aurorzy, zostali doprowadzeni do obłędu klątwą Cruciatus przez Bellatriks i jej wspólników. Neville odwiedzał ich na zamkniętym oddziale.",
+    "source": "Zakon Feniksa, rozdz. 23; film „Zakon Feniksa”"
+   },
+   "en": {
+    "question": "Who was Neville visiting at St Mungo's when Harry, Ron and Hermione ran into him at Christmas? The scene isn't in the film.",
+    "answer": "His parents, Frank and Alice Longbottom",
+    "accept": [
+     "parents",
+     "Longbottoms",
+     "Frank and Alice"
+    ],
+    "hint": "A dormitory mate who never talked about his family.",
+    "explanation": "Neville's parents, both Aurors, were tortured into insanity with the Cruciatus Curse by Bellatrix and her accomplices. Neville visited them on the closed ward.",
+    "source": "Order of the Phoenix, ch. 23; film \"Order of the Phoenix\""
+   }
+  },
+  {
+   "id": "h029",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 4,
+   "pl": {
+    "question": "Jak nazywało się stowarzyszenie obrony praw skrzatów domowych, które założyła Hermiona w Czarze Ognia? W filmie je pominięto.",
+    "answer": "WESZ",
+    "accept": [
+     "W.E.S.Z.",
+     "SPEW",
+     "S.P.E.W."
+    ],
+    "hint": "Ron żartował ze skrótu, który brzmi jak nazwa pewnego insekta.",
+    "explanation": "Hermiona sprzedawała odznaki po dwa sykle i próbowała przekonać skrzaty w kuchni, że należy im się zapłata. W filmie tego wątku nie ma.",
+    "source": "Czara Ognia, rozdz. 14 i 21; film „Czara Ognia”"
+   },
+   "en": {
+    "question": "What was the house-elf rights society Hermione founded in Goblet of Fire? It was cut from the film.",
+    "answer": "S.P.E.W. – the Society for the Promotion of Elfish Welfare",
+    "accept": [
+     "SPEW",
+     "S.P.E.W.",
+     "Society for the Promotion of Elfish Welfare"
+    ],
+    "hint": "Ron mocked the acronym, which sounds like being sick.",
+    "explanation": "Hermione sold badges for two Sickles and tried to persuade the kitchen elves they deserved wages. The storyline isn't in the film.",
+    "source": "Goblet of Fire, ch. 14 and 21; film \"Goblet of Fire\""
+   }
+  },
+  {
+   "id": "h030",
+   "type": "single",
+   "category": "objects",
+   "book": 1,
+   "pl": {
+    "question": "Od którego roku działa sklep Ollivandera według złotego napisu nad drzwiami?",
+    "answer": "Od 382 roku p.n.e.",
+    "accept": [
+     "382",
+     "382 p.n.e.",
+     "382 przed naszą erą"
+    ],
+    "hint": "Przed naszą erą – ponad dwa tysiące lat temu.",
+    "explanation": "Złoty napis na szyldzie głosi, że Ollivanderowie wyrabiają różdżki od 382 roku przed naszą erą.",
+    "source": "Kamień Filozoficzny, rozdz. 5"
+   },
+   "en": {
+    "question": "Since what year has Ollivanders been making wands, according to the gold lettering over the door?",
+    "answer": "Since 382 BC",
+    "accept": [
+     "382",
+     "382 BC"
+    ],
+    "hint": "Before Christ – over two thousand years ago.",
+    "explanation": "The peeling gold sign says the family have been makers of fine wands since 382 BC.",
+    "source": "Philosopher's Stone, ch. 5"
+   }
+  },
+  {
+   "id": "h031",
+   "type": "multi",
+   "category": "wizarding_world",
+   "book": 7,
+   "pl": {
+    "question": "Jak mają na imię żona Dracona Malfoya i ich syn?",
+    "answer": "Astoria (z domu Greengrass) i Skorpiusz",
+    "items": [
+     {
+      "label": "Astoria Greengrass",
+      "accept": [
+       "astoria",
+       "greengrass"
+      ]
+     },
+     {
+      "label": "Skorpiusz",
+      "accept": [
+       "skorpiusz",
+       "scorpius"
+      ]
+     }
+    ],
+    "hint": "Syna widać w epilogu na peronie 9¾; imię żony Rowling podała później.",
+    "explanation": "Syn Dracona pojawia się w epilogu na King's Cross. Rowling dopisała, że Draco ożenił się z Astorią Greengrass, która porzuciła przesądy o czystości krwi – ku niezadowoleniu Lucjusza i Narcyzy.",
+    "source": "Insygnia Śmierci, epilog; Wizarding World (J.K. Rowling): tekst o Draconie Malfoyu"
+   },
+   "en": {
+    "question": "What are the names of Draco Malfoy's wife and son?",
+    "answer": "Astoria (née Greengrass) and Scorpius",
+    "items": [
+     {
+      "label": "Astoria Greengrass",
+      "accept": [
+       "astoria",
+       "greengrass"
+      ]
+     },
+     {
+      "label": "Scorpius",
+      "accept": [
+       "scorpius"
+      ]
+     }
+    ],
+    "hint": "The son appears in the epilogue at Platform 9¾; Rowling named the wife later.",
+    "explanation": "Draco's son appears in the King's Cross epilogue. Rowling later wrote that Draco married Astoria Greengrass, who had abandoned pure-blood prejudice – to Lucius and Narcissa's disappointment.",
+    "source": "Deathly Hallows, epilogue; Wizarding World (J.K. Rowling): Draco Malfoy"
+   }
+  },
+  {
+   "id": "h032",
+   "type": "multi",
+   "category": "characters",
+   "book": 7,
+   "pl": {
+    "question": "Jak miała na imię siostra Albusa Dumbledore'a i jak zginęła?",
+    "answer": "Ariana – zginęła podczas pojedynku Albusa, Aberfortha i Grindelwalda",
+    "items": [
+     {
+      "label": "Ariana",
+      "accept": [
+       "ariana"
+      ]
+     },
+     {
+      "label": "Zginęła podczas pojedynku Albusa, Aberfortha i Grindelwalda",
+      "accept": [
+       "pojedynek",
+       "pojedynku",
+       "walka",
+       "walki",
+       "grindelwald",
+       "grindelwalda",
+       "zaklęcie"
+      ]
+     }
+    ],
+    "hint": "Była chora od dzieciństwa; zginęła, gdy jej bracia starli się z pewnym gościem z Doliny Godryka.",
+    "explanation": "Aberforth opowiedział, że Ariana zginęła w trójstronnym pojedynku. Nikt nie wie, czyje zaklęcie ją trafiło – ta niepewność dręczyła Albusa przez całe życie.",
+    "source": "Insygnia Śmierci, rozdz. 28 i 35"
+   },
+   "en": {
+    "question": "What was the name of Albus Dumbledore's sister, and how did she die?",
+    "answer": "Ariana – killed during a duel between Albus, Aberforth and Grindelwald",
+    "items": [
+     {
+      "label": "Ariana",
+      "accept": [
+       "ariana"
+      ]
+     },
+     {
+      "label": "Killed during the duel of Albus, Aberforth and Grindelwald",
+      "accept": [
+       "duel",
+       "fight",
+       "grindelwald",
+       "spell"
+      ]
+     }
+    ],
+    "hint": "Ill since childhood, she died when her brothers clashed with a visitor to Godric's Hollow.",
+    "explanation": "Aberforth told Harry Ariana died in a three-way duel. No one knows whose spell hit her – a doubt that haunted Albus all his life.",
+    "source": "Deathly Hallows, ch. 28 and 35"
+   }
+  },
+  {
+   "id": "h033",
+   "type": "single",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Do którego domu Neville prosił Tiarę Przydziału, żeby go przydzieliła?",
+    "answer": "Hufflepuff",
+    "accept": [
+     "Hufflepuffu",
+     "Puchoni"
+    ],
+    "hint": "Nie wierzył, że jest dość odważny na Gryffindor.",
+    "explanation": "Według Rowling Neville błagał Tiarę o Hufflepuff, bo nie wierzył w swoją odwagę. Tiara obstawała przy Gryffindorze – i miała rację, co pokazał miecz wyciągnięty z niej w bitwie o Hogwart.",
+    "source": "Wizarding World (J.K. Rowling): tekst o Tiarze Przydziału / Hatstall"
+   },
+   "en": {
+    "question": "Which house did Neville ask the Sorting Hat to put him in?",
+    "answer": "Hufflepuff",
+    "accept": [],
+    "hint": "He didn't believe he was brave enough for Gryffindor.",
+    "explanation": "According to Rowling, Neville begged for Hufflepuff because he doubted his courage. The Hat insisted on Gryffindor – and was proved right when he drew the sword from it in the Battle of Hogwarts.",
+    "source": "Wizarding World (J.K. Rowling): the Sorting Hat / Hatstall"
+   }
+  },
+  {
+   "id": "h034",
+   "type": "multi",
+   "category": "hogwarts",
+   "book": 7,
+   "pl": {
+    "question": "Kim za życia była Szara Dama, duch Ravenclawu, i kto ją zabił?",
+    "answer": "Heleną Ravenclaw, córką Roweny; zabił ją Krwawy Baron",
+    "items": [
+     {
+      "label": "Helena Ravenclaw, córka Roweny",
+      "accept": [
+       "helena",
+       "córka ravenclaw",
+       "córka roweny",
+       "córką"
+      ]
+     },
+     {
+      "label": "Zabił ją Krwawy Baron",
+      "accept": [
+       "krwawy baron",
+       "baron",
+       "bloody baron"
+      ]
+     }
+    ],
+    "hint": "Ukradła matce diadem i uciekła z nim do Albanii.",
+    "explanation": "Helena ukradła diadem matki i ukryła go w albańskim lesie. Wysłany po nią Baron zabił ją w gniewie, gdy odmówiła powrotu, a potem siebie. Jej opowieść naprowadziła Harry'ego na ostatni horkruks.",
+    "source": "Insygnia Śmierci, rozdz. 31"
+   },
+   "en": {
+    "question": "Who was the Grey Lady, Ravenclaw's ghost, in life – and who killed her?",
+    "answer": "Helena Ravenclaw, Rowena's daughter; the Bloody Baron killed her",
+    "items": [
+     {
+      "label": "Helena Ravenclaw, Rowena's daughter",
+      "accept": [
+       "helena",
+       "daughter"
+      ]
+     },
+     {
+      "label": "Killed by the Bloody Baron",
+      "accept": [
+       "bloody baron",
+       "baron"
+      ]
+     }
+    ],
+    "hint": "She stole her mother's diadem and fled with it to Albania.",
+    "explanation": "Helena stole her mother's diadem and hid it in an Albanian forest. The Baron, sent to bring her back, killed her in a rage when she refused, and then himself. Her story led Harry to the last Horcrux.",
+    "source": "Deathly Hallows, ch. 31"
+   }
+  },
+  {
+   "id": "h035",
+   "type": "multi",
+   "category": "characters",
+   "book": 5,
+   "pl": {
+    "question": "Podaj wszystkie imiona Dumbledore'a.",
+    "answer": "Albus Percival Wulfryk Brian",
+    "items": [
+     {
+      "label": "Albus",
+      "accept": [
+       "albus"
+      ]
+     },
+     {
+      "label": "Percival",
+      "accept": [
+       "percival"
+      ]
+     },
+     {
+      "label": "Wulfryk",
+      "accept": [
+       "wulfryk",
+       "wulfric"
+      ]
+     },
+     {
+      "label": "Brian",
+      "accept": [
+       "brian"
+      ]
+     }
+    ],
+    "hint": "Są cztery. Dyrektor przedstawił się nimi wszystkimi na rozprawie Harry'ego.",
+    "explanation": "Pełne brzmienie to Albus Percival Wulfryk Brian Dumbledore – tak przedstawił się Wizengamotowi jako świadek obrony Harry'ego.",
+    "source": "Zakon Feniksa, rozdz. 8"
+   },
+   "en": {
+    "question": "Give all of Dumbledore's first names.",
+    "answer": "Albus Percival Wulfric Brian",
+    "items": [
+     {
+      "label": "Albus",
+      "accept": [
+       "albus"
+      ]
+     },
+     {
+      "label": "Percival",
+      "accept": [
+       "percival"
+      ]
+     },
+     {
+      "label": "Wulfric",
+      "accept": [
+       "wulfric"
+      ]
+     },
+     {
+      "label": "Brian",
+      "accept": [
+       "brian"
+      ]
+     }
+    ],
+    "hint": "There are four. He gave them all at Harry's hearing.",
+    "explanation": "His full name is Albus Percival Wulfric Brian Dumbledore – as he announced himself to the Wizengamot as witness for Harry's defence.",
+    "source": "Order of the Phoenix, ch. 8"
+   }
+  },
+  {
+   "id": "h036",
+   "type": "single",
+   "category": "spells",
+   "book": 7,
+   "pl": {
+    "question": "Jaką postać ma Patronus Kingsleya Shacklebolta?",
+    "answer": "Rysia",
+    "accept": [
+     "ryś",
+     "rys",
+     "lynx"
+    ],
+    "hint": "Duży dziki kot z pędzelkami na uszach.",
+    "explanation": "Srebrny ryś pojawił się na weselu Billa i Fleur z ostrzeżeniem, że Ministerstwo upadło, a Minister nie żyje.",
+    "source": "Insygnia Śmierci, rozdz. 8"
+   },
+   "en": {
+    "question": "What form does Kingsley Shacklebolt's Patronus take?",
+    "answer": "A lynx",
+    "accept": [
+     "lynx"
+    ],
+    "hint": "A big wild cat with tufted ears.",
+    "explanation": "A silver lynx burst into Bill and Fleur's wedding to warn that the Ministry had fallen and the Minister was dead.",
+    "source": "Deathly Hallows, ch. 8"
+   }
+  },
+  {
+   "id": "h037",
+   "type": "single",
+   "category": "places",
+   "book": 7,
+   "pl": {
+    "question": "Kto był Strażnikiem Tajemnicy nadmorskiego domku, w którym schroniła się trójka przyjaciół po ucieczce z dworu Malfoyów?",
+    "answer": "Bill Weasley",
+    "accept": [
+     "Bill",
+     "William"
+    ],
+    "hint": "Najstarszy z rodzeństwa Weasleyów, mieszkał tam z żoną.",
+    "explanation": "Bill i Fleur mieszkali w domku nad morzem. Bill został jego Strażnikiem Tajemnicy, by ukryć tam Harry'ego, Rona, Hermionę i innych zbiegów.",
+    "source": "Insygnia Śmierci, rozdz. 25"
+   },
+   "en": {
+    "question": "Who was Secret-Keeper of the seaside cottage where the trio sheltered after escaping Malfoy Manor?",
+    "answer": "Bill Weasley",
+    "accept": [
+     "Bill",
+     "William"
+    ],
+    "hint": "The eldest Weasley, who lived there with his wife.",
+    "explanation": "Bill and Fleur lived at Shell Cottage. Bill became its Secret-Keeper to hide Harry, Ron, Hermione and the other fugitives.",
+    "source": "Deathly Hallows, ch. 25"
+   }
+  },
+  {
+   "id": "h038",
+   "type": "single",
+   "category": "places",
+   "book": 7,
+   "pl": {
+    "question": "Jaki napis widnieje na nagrobku Jamesa i Lily Potterów w Dolinie Godryka?",
+    "answer": "Werset o tym, że ostatnim wrogiem, który zostanie pokonany, jest śmierć (1 Kor 15,26)",
+    "accept": [
+     "ostatni wróg śmierć",
+     "ostatnim wrogiem śmierć",
+     "ostatni wróg zniszczony śmierć",
+     "last enemy death"
+    ],
+    "hint": "To cytat z Biblii o pokonaniu śmierci.",
+    "explanation": "Harry początkowo uznał go za hasło śmierciożerców. Hermiona wyjaśniła, że chodzi o życie po śmierci, a nie o ucieczkę przed nią w stylu Voldemorta.",
+    "source": "Insygnia Śmierci, rozdz. 16"
+   },
+   "en": {
+    "question": "What is the inscription on James and Lily Potter's grave in Godric's Hollow?",
+    "answer": "The last enemy that shall be destroyed is death (1 Corinthians 15:26)",
+    "accept": [
+     "last enemy death",
+     "last enemy destroyed death"
+    ],
+    "hint": "It's a Bible verse about defeating death.",
+    "explanation": "Harry first took it for a Death Eater idea. Hermione explained it means living beyond death, not escaping it the way Voldemort tried to.",
+    "source": "Deathly Hallows, ch. 16"
+   }
+  },
+  {
+   "id": "h039",
+   "type": "multi",
+   "category": "characters",
+   "book": 7,
+   "pl": {
+    "question": "Jak mają na imię dzieci Harry'ego i Ginny?",
+    "answer": "James Syriusz, Albus Severus i Lily Luna",
+    "items": [
+     {
+      "label": "James Syriusz",
+      "accept": [
+       "james"
+      ]
+     },
+     {
+      "label": "Albus Severus",
+      "accept": [
+       "albus"
+      ]
+     },
+     {
+      "label": "Lily Luna",
+      "accept": [
+       "lily"
+      ]
+     }
+    ],
+    "hint": "Imiona upamiętniają ważne dla Harry'ego osoby – po dwie w każdym.",
+    "explanation": "W epilogu Harry odprowadza Albusa na peron 9¾ i mówi mu, że jedno z jego imion nosił najodważniejszy człowiek, jakiego znał – Severus Snape.",
+    "source": "Insygnia Śmierci, epilog"
+   },
+   "en": {
+    "question": "What are the names of Harry and Ginny's children?",
+    "answer": "James Sirius, Albus Severus and Lily Luna",
+    "items": [
+     {
+      "label": "James Sirius",
+      "accept": [
+       "james"
+      ]
+     },
+     {
+      "label": "Albus Severus",
+      "accept": [
+       "albus"
+      ]
+     },
+     {
+      "label": "Lily Luna",
+      "accept": [
+       "lily"
+      ]
+     }
+    ],
+    "hint": "Each name honours two people important to Harry.",
+    "explanation": "In the epilogue Harry sees Albus off at Platform 9¾ and tells him he was named after the bravest man he ever knew – Severus Snape.",
+    "source": "Deathly Hallows, epilogue"
+   }
+  },
+  {
+   "id": "h040",
+   "type": "single",
+   "category": "characters",
+   "book": 7,
+   "pl": {
+    "question": "Kto został ojcem chrzestnym Teddy'ego Lupina?",
+    "answer": "Harry Potter",
+    "accept": [
+     "Harry",
+     "Potter"
+    ],
+    "hint": "Lupin poprosił o to nagle, przybywając z wieścią o narodzinach syna.",
+    "explanation": "Lupin ogłosił narodziny syna i poprosił Harry'ego, by został ojcem chrzestnym. Teddy wkrótce został sierotą – Remus i Tonks zginęli w bitwie o Hogwart.",
+    "source": "Insygnia Śmierci, rozdz. 25"
+   },
+   "en": {
+    "question": "Who became Teddy Lupin's godfather?",
+    "answer": "Harry Potter",
+    "accept": [
+     "Harry",
+     "Potter"
+    ],
+    "hint": "Lupin asked suddenly, arriving with news of his son's birth.",
+    "explanation": "Lupin announced his son's birth and asked Harry to be godfather. Teddy was soon orphaned – Remus and Tonks died in the Battle of Hogwarts.",
+    "source": "Deathly Hallows, ch. 25"
+   }
+  },
+  {
+   "id": "h041",
+   "type": "multi",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "W jakich krajach leżą szkoły magii Mahoutokoro, Castelobruxo i Ilvermorny?",
+    "answer": "Mahoutokoro – Japonia, Castelobruxo – Brazylia, Ilvermorny – Stany Zjednoczone",
+    "items": [
+     {
+      "label": "Mahoutokoro – Japonia",
+      "accept": [
+       "japonia",
+       "japonii",
+       "japan"
+      ]
+     },
+     {
+      "label": "Castelobruxo – Brazylia",
+      "accept": [
+       "brazylia",
+       "brazylii",
+       "brazil"
+      ]
+     },
+     {
+      "label": "Ilvermorny – Stany Zjednoczone",
+      "accept": [
+       "usa",
+       "stany",
+       "stanach",
+       "ameryka północna",
+       "ameryce północnej"
+      ]
+     }
+    ],
+    "hint": "Azja, Ameryka Południowa i Ameryka Północna.",
+    "explanation": "Rowling opisała na Wizarding World kilka szkół magii poza Wielką Brytanią, m.in. Mahoutokoro w Japonii, Castelobruxo w brazylijskiej puszczy i Ilvermorny w Massachusetts.",
+    "source": "Wizarding World (J.K. Rowling): teksty o szkołach magii na świecie"
+   },
+   "en": {
+    "question": "Which countries are the wizarding schools Mahoutokoro, Castelobruxo and Ilvermorny in?",
+    "answer": "Mahoutokoro – Japan, Castelobruxo – Brazil, Ilvermorny – the USA",
+    "items": [
+     {
+      "label": "Mahoutokoro – Japan",
+      "accept": [
+       "japan"
+      ]
+     },
+     {
+      "label": "Castelobruxo – Brazil",
+      "accept": [
+       "brazil"
+      ]
+     },
+     {
+      "label": "Ilvermorny – USA",
+      "accept": [
+       "usa",
+       "united states",
+       "america",
+       "massachusetts"
+      ]
+     }
+    ],
+    "hint": "Asia, South America and North America.",
+    "explanation": "Rowling described several schools outside Britain on Wizarding World, including Mahoutokoro in Japan, Castelobruxo in the Brazilian rainforest and Ilvermorny in Massachusetts.",
+    "source": "Wizarding World (J.K. Rowling): wizarding schools around the world"
+   }
+  },
+  {
+   "id": "h042",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 7,
+   "pl": {
+    "question": "Jaka scena z namiotu w „Insygniach Śmierci: Części I” nie ma odpowiednika w książce?",
+    "answer": "Taniec Harry'ego z Hermioną",
+    "accept": [
+     "taniec",
+     "tańczą",
+     "tańczyli",
+     "zatańczyli",
+     "dance"
+    ],
+    "hint": "Smutny wieczór po odejściu Rona i muzyka z radia.",
+    "explanation": "Po odejściu Rona Harry porywa Hermionę do tańca przy piosence z radia, żeby ją pocieszyć. W książce takiej sceny nie ma.",
+    "source": "Insygnia Śmierci, rozdz. 15; film „Insygnia Śmierci: Część I”"
+   },
+   "en": {
+    "question": "Which tent scene in Deathly Hallows – Part 1 has no counterpart in the book?",
+    "answer": "Harry and Hermione dancing",
+    "accept": [
+     "dance",
+     "dancing",
+     "danced"
+    ],
+    "hint": "A sad evening after Ron leaves, and music on the radio.",
+    "explanation": "After Ron leaves, Harry pulls Hermione into a dance to a song on the radio to cheer her up. There's no such scene in the book.",
+    "source": "Deathly Hallows, ch. 15; film \"Deathly Hallows – Part 1\""
+   }
+  },
+  {
+   "id": "h043",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 4,
+   "pl": {
+    "question": "Jak Dumbledore pyta Harry'ego, czy wrzucił swoje imię do Czary Ognia – w książce, a jak w filmie?",
+    "answer": "Książka: spokojnie. Film: gwałtownie, krzycząc i potrząsając Harrym.",
+    "items": [
+     {
+      "label": "Książka: spokojnie",
+      "accept": [
+       "spokojnie",
+       "spokojny",
+       "łagodnie",
+       "cicho"
+      ]
+     },
+     {
+      "label": "Film: gwałtownie, krzycząc",
+      "accept": [
+       "krzyczy",
+       "krzycząc",
+       "krzyk",
+       "gwałtownie",
+       "wściekle",
+       "agresywnie",
+       "potrząsa"
+      ]
+     }
+    ],
+    "hint": "Różnica dotyczy temperamentu dyrektora.",
+    "explanation": "W książce Dumbledore pyta cicho i spokojnie. W filmie wpada do sali, chwyta Harry'ego i krzyczy – to jedna z najczęściej przytaczanych różnic.",
+    "source": "Czara Ognia, rozdz. 17; film „Czara Ognia”"
+   },
+   "en": {
+    "question": "How does Dumbledore ask Harry whether he put his name in the Goblet – in the book, and in the film?",
+    "answer": "Book: calmly. Film: violently, shouting and shaking Harry.",
+    "items": [
+     {
+      "label": "Book: calmly",
+      "accept": [
+       "calm",
+       "calmly",
+       "quietly",
+       "gently"
+      ]
+     },
+     {
+      "label": "Film: violently, shouting",
+      "accept": [
+       "shout",
+       "shouting",
+       "shouts",
+       "violently",
+       "angrily",
+       "shakes"
+      ]
+     }
+    ],
+    "hint": "It's about the headmaster's temper.",
+    "explanation": "In the book Dumbledore asks quietly and calmly. In the film he storms in, grabs Harry and shouts – one of the most quoted differences.",
+    "source": "Goblet of Fire, ch. 17; film \"Goblet of Fire\""
+   }
+  },
+  {
+   "id": "h044",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 7,
+   "pl": {
+    "question": "Jak ginie Hedwiga w książce, a jak w filmie?",
+    "answer": "Książka: trafia ją zaklęcie, gdy siedzi w klatce. Film: broni Harry'ego, rzucając się na śmierciożercę.",
+    "items": [
+     {
+      "label": "Książka: ginie w klatce trafiona zaklęciem",
+      "accept": [
+       "klatce",
+       "klatka",
+       "w klatce"
+      ]
+     },
+     {
+      "label": "Film: broni Harry'ego, atakując śmierciożercę",
+      "accept": [
+       "broni",
+       "rzuca",
+       "atakuje",
+       "chroni",
+       "zasłania",
+       "leci"
+      ]
+     }
+    ],
+    "hint": "W książce sowa jest bezradna, w filmie – bohaterska.",
+    "explanation": "W książce podczas ucieczki z Privet Drive zaklęcie trafia Hedwigę w klatce. W filmie wylatuje, by bronić Harry'ego, i ginie, zdradzając śmierciożercom, który z Potterów jest prawdziwy.",
+    "source": "Insygnia Śmierci, rozdz. 4; film „Insygnia Śmierci: Część I”"
+   },
+   "en": {
+    "question": "How does Hedwig die in the book, and in the film?",
+    "answer": "Book: a curse hits her in her cage. Film: she defends Harry by attacking a Death Eater.",
+    "items": [
+     {
+      "label": "Book: hit by a curse in her cage",
+      "accept": [
+       "cage"
+      ]
+     },
+     {
+      "label": "Film: defends Harry, attacking a Death Eater",
+      "accept": [
+       "defends",
+       "defend",
+       "protects",
+       "attacks",
+       "flies"
+      ]
+     }
+    ],
+    "hint": "In the book she's helpless; in the film she's heroic.",
+    "explanation": "In the book a curse hits Hedwig in her cage during the escape from Privet Drive. In the film she flies out to defend Harry and is killed, giving away which Potter is the real one.",
+    "source": "Deathly Hallows, ch. 4; film \"Deathly Hallows – Part 1\""
+   }
+  },
+  {
+   "id": "h045",
+   "type": "multi",
+   "category": "objects",
+   "book": 7,
+   "pl": {
+    "question": "Co Dumbledore zapisał w testamencie Harry'emu, Ronowi i Hermionie?",
+    "answer": "Harry: znicz z pierwszego meczu. Ron: wygaszacz. Hermiona: „Baśnie barda Beedle'a”.",
+    "items": [
+     {
+      "label": "Harry: znicz z jego pierwszego meczu",
+      "accept": [
+       "znicz",
+       "zniczem",
+       "snitch"
+      ]
+     },
+     {
+      "label": "Ron: wygaszacz (deluminator)",
+      "accept": [
+       "wygaszacz",
+       "deluminator",
+       "gasidło"
+      ]
+     },
+     {
+      "label": "Hermiona: Baśnie barda Beedle'a",
+      "accept": [
+       "baśnie",
+       "beedle",
+       "beedle'a",
+       "barda",
+       "książkę",
+       "książka"
+      ]
+     }
+    ],
+    "hint": "Jednemu przedmiot do gaszenia świateł, drugiej książkę, trzeciemu coś z boiska.",
+    "explanation": "Testament odczytał Scrimgeour w dniu 17. urodzin Harry'ego. Dumbledore zapisał Harry'emu także miecz Gryffindora, ale Ministerstwo go nie wydało.",
+    "source": "Insygnia Śmierci, rozdz. 7"
+   },
+   "en": {
+    "question": "What did Dumbledore leave Harry, Ron and Hermione in his will?",
+    "answer": "Harry: the Snitch from his first match. Ron: the Deluminator. Hermione: The Tales of Beedle the Bard.",
+    "items": [
+     {
+      "label": "Harry: the Snitch from his first match",
+      "accept": [
+       "snitch"
+      ]
+     },
+     {
+      "label": "Ron: the Deluminator",
+      "accept": [
+       "deluminator",
+       "put-outer",
+       "put outer"
+      ]
+     },
+     {
+      "label": "Hermione: The Tales of Beedle the Bard",
+      "accept": [
+       "tales",
+       "beedle",
+       "bard",
+       "book"
+      ]
+     }
+    ],
+    "hint": "One got a light-snuffing device, one a book, one something from the pitch.",
+    "explanation": "Scrimgeour read the will on Harry's 17th birthday. Dumbledore also left Harry the Sword of Gryffindor, but the Ministry withheld it.",
+    "source": "Deathly Hallows, ch. 7"
+   }
+  },
+  {
+   "id": "h046",
+   "type": "single",
+   "category": "objects",
+   "book": 7,
+   "pl": {
+    "question": "Jaki napis był wygrawerowany na zniczu, który Harry dostał od Dumbledore'a?",
+    "answer": "Otwieram się na zamknięcie",
+    "accept": [
+     "otwieram się na zamknięcie",
+     "otwieram się",
+     "I open at the close",
+     "open at the close"
+    ],
+    "hint": "Znicz otworzył się dopiero, gdy Harry szedł na śmierć do Zakazanego Lasu.",
+    "explanation": "W zniczu był ukryty Kamień Wskrzeszenia. Otworzył się, gdy Harry przyłożył go do ust i wyznał, że zaraz umrze.",
+    "source": "Insygnia Śmierci, rozdz. 7 i 34"
+   },
+   "en": {
+    "question": "What words were engraved on the Snitch Dumbledore left Harry?",
+    "answer": "I open at the close",
+    "accept": [
+     "open at the close"
+    ],
+    "hint": "It only opened as Harry walked to his death in the Forbidden Forest.",
+    "explanation": "The Resurrection Stone was hidden inside. It opened when Harry pressed it to his lips and admitted he was about to die.",
+    "source": "Deathly Hallows, ch. 7 and 34"
+   }
+  },
+  {
+   "id": "h047",
+   "type": "single",
+   "category": "characters",
+   "book": 6,
+   "pl": {
+    "question": "Kim był tajemniczy R.A.B., który zabrał prawdziwy medalion Slytherina z jaskini?",
+    "answer": "Regulus Black, młodszy brat Syriusza",
+    "accept": [
+     "Regulus",
+     "Regulus Black",
+     "Regulus Arcturus Black",
+     "brat Syriusza"
+    ],
+    "hint": "Młodszy brat ojca chrzestnego Harry'ego, były śmierciożerca.",
+    "explanation": "Regulus odkrył tajemnicę horkruksu, podmienił medalion i zginął w jaskini. Stworek, który mu towarzyszył, latami przechowywał medalion przy Grimmauld Place.",
+    "source": "Książę Półkrwi, rozdz. 28; Insygnia Śmierci, rozdz. 10"
+   },
+   "en": {
+    "question": "Who was the mysterious R.A.B. who took the real Slytherin locket from the cave?",
+    "answer": "Regulus Black, Sirius's younger brother",
+    "accept": [
+     "Regulus",
+     "Regulus Black",
+     "Regulus Arcturus Black",
+     "Sirius's brother"
+    ],
+    "hint": "The younger brother of Harry's godfather, a former Death Eater.",
+    "explanation": "Regulus discovered the Horcrux secret, swapped the locket and died in the cave. Kreacher, who was with him, kept the locket at Grimmauld Place for years.",
+    "source": "Half-Blood Prince, ch. 28; Deathly Hallows, ch. 10"
+   }
+  },
+  {
+   "id": "h048",
+   "type": "single",
+   "category": "characters",
+   "book": 7,
+   "pl": {
+    "question": "W czyim ciele ukrywała się Nagini, czekając na Harry'ego w Dolinie Godryka?",
+    "answer": "Bathildy Bagshot",
+    "accept": [
+     "Bathilda",
+     "Bagshot",
+     "Bathilda Bagshot"
+    ],
+    "hint": "Stara historyczka magii, sąsiadka Dumbledore'ów.",
+    "explanation": "Bathilda już wcześniej nie żyła; Voldemort ukrył Nagini w jej ciele. Gdy Harry został z nią sam na piętrze, wąż wypełzł i zaatakował.",
+    "source": "Insygnia Śmierci, rozdz. 17"
+   },
+   "en": {
+    "question": "In whose body was Nagini hiding while waiting for Harry in Godric's Hollow?",
+    "answer": "Bathilda Bagshot's",
+    "accept": [
+     "Bathilda",
+     "Bagshot",
+     "Bathilda Bagshot"
+    ],
+    "hint": "An old magical historian, the Dumbledores' neighbour.",
+    "explanation": "Bathilda was already dead; Voldemort had hidden Nagini inside her body. When Harry was alone with her upstairs, the snake burst out and attacked.",
+    "source": "Deathly Hallows, ch. 17"
+   }
   }
  ]
 }

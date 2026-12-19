@@ -1012,6 +1012,869 @@
     "explanation": "Oldest first: Bill (curse-breaker for Gringotts), Charlie (dragons in Romania), Percy, twins Fred and George, Ron and the youngest, Ginny – the first Weasley girl in generations.",
     "source": "Philosopher's Stone, ch. 6; Chamber of Secrets, ch. 3"
    }
+  },
+  {
+   "id": "m023",
+   "type": "single",
+   "category": "spells",
+   "book": 1,
+   "pl": {
+    "question": "Jakim zaklęciem Hermiona unieruchomiła Neville'a, który próbował zatrzymać przyjaciół przed wyprawą po Kamień Filozoficzny?",
+    "answer": "Petrificus Totalus",
+    "accept": [
+     "Petrificus",
+     "pełne porażenie ciała"
+    ],
+    "hint": "Ręce i nogi przywierają do ciała, a ofiara pada sztywno jak deska.",
+    "explanation": "Neville padł na podłogę jak kłoda. Na uczcie Dumbledore przyznał mu za odwagę dziesięć punktów, które przesądziły o Pucharze Domów dla Gryffindoru.",
+    "source": "Kamień Filozoficzny, rozdz. 16–17"
+   },
+   "en": {
+    "question": "Which spell did Hermione use to stop Neville when he tried to keep them from going after the Philosopher's Stone?",
+    "answer": "Petrificus Totalus",
+    "accept": [
+     "Petrificus",
+     "full body-bind"
+    ],
+    "hint": "Arms and legs snap together and the victim falls stiff as a board.",
+    "explanation": "Neville toppled over like a plank. At the feast Dumbledore gave him ten points for bravery – enough to win Gryffindor the House Cup.",
+    "source": "Philosopher's Stone, ch. 16–17"
+   }
+  },
+  {
+   "id": "m024",
+   "type": "single",
+   "category": "potions",
+   "book": 2,
+   "pl": {
+    "question": "Jak długo działa jedna dawka eliksiru wielosokowego?",
+    "answer": "Godzinę",
+    "accept": [
+     "godzina",
+     "1 godzina",
+     "jedną godzinę",
+     "60 minut"
+    ],
+    "hint": "Fałszywy Moody musiał regularnie popijać z piersiówki.",
+    "explanation": "Po godzinie Harry i Ron zaczęli wracać do swojej postaci w pokoju wspólnym Slytherinu. Barty Crouch junior pił eliksir co godzinę przez cały rok.",
+    "source": "Komnata Tajemnic, rozdz. 12; Czara Ognia, rozdz. 35"
+   },
+   "en": {
+    "question": "How long does one dose of Polyjuice Potion last?",
+    "answer": "An hour",
+    "accept": [
+     "one hour",
+     "1 hour",
+     "60 minutes"
+    ],
+    "hint": "The fake Moody had to keep drinking from his hip flask.",
+    "explanation": "After an hour Harry and Ron began changing back in the Slytherin common room. Barty Crouch Junior drank it every hour for a whole year.",
+    "source": "Chamber of Secrets, ch. 12; Goblet of Fire, ch. 35"
+   }
+  },
+  {
+   "id": "m025",
+   "type": "single",
+   "category": "places",
+   "book": 6,
+   "pl": {
+    "question": "Jak nazywa się sklep z magicznymi dowcipami Freda i George'a na Pokątnej?",
+    "answer": "Magiczne Dowcipy Weasleyów",
+    "accept": [
+     "Dowcipy Weasleyów",
+     "Magiczne Dowcipy"
+    ],
+    "hint": "Bliźniacy założyli go za pieniądze, które dostali od Harry'ego.",
+    "explanation": "Harry oddał bliźniakom tysiąc galeonów wygranych w Turnieju Trójmagicznym. Sklep od razu stał się wielkim sukcesem.",
+    "source": "Czara Ognia, rozdz. 37; Książę Półkrwi, rozdz. 6"
+   },
+   "en": {
+    "question": "What is Fred and George's joke shop in Diagon Alley called?",
+    "answer": "Weasleys' Wizard Wheezes",
+    "accept": [
+     "Wizard Wheezes",
+     "Wheezes"
+    ],
+    "hint": "The twins started it with money Harry gave them.",
+    "explanation": "Harry gave the twins his thousand-Galleon Triwizard winnings. The shop was an instant success.",
+    "source": "Goblet of Fire, ch. 37; Half-Blood Prince, ch. 6"
+   }
+  },
+  {
+   "id": "m026",
+   "type": "single",
+   "category": "characters",
+   "book": 4,
+   "pl": {
+    "question": "Kto przez cały rok podszywał się pod Szalonookiego Moody'ego w Czarze Ognia?",
+    "answer": "Barty Crouch junior",
+    "accept": [
+     "Bartemiusz Crouch junior",
+     "Crouch junior",
+     "Barty Crouch",
+     "Crouch"
+    ],
+    "hint": "Syn wysokiego urzędnika Ministerstwa, uznany za zmarłego w Azkabanie.",
+    "explanation": "Barty Crouch junior więził prawdziwego Moody'ego w kufrze i pił eliksir wielosokowy z jego włosami. To on wrzucił imię Harry'ego do Czary Ognia.",
+    "source": "Czara Ognia, rozdz. 35"
+   },
+   "en": {
+    "question": "Who impersonated Mad-Eye Moody for a whole year in Goblet of Fire?",
+    "answer": "Barty Crouch Junior",
+    "accept": [
+     "Bartemius Crouch Junior",
+     "Crouch Junior",
+     "Barty Crouch",
+     "Crouch"
+    ],
+    "hint": "The son of a senior Ministry official, believed to have died in Azkaban.",
+    "explanation": "Barty Crouch Junior kept the real Moody locked in a trunk and drank Polyjuice made with his hair. He put Harry's name in the Goblet.",
+    "source": "Goblet of Fire, ch. 35"
+   }
+  },
+  {
+   "id": "m027",
+   "type": "single",
+   "category": "characters",
+   "book": 4,
+   "pl": {
+    "question": "Kto był dyrektorką akademii magii Beauxbatons?",
+    "answer": "Madame Maxime",
+    "accept": [
+     "Maxime",
+     "Olimpia Maxime"
+    ],
+    "hint": "Wzrostem dorównuje Hagridowi, choć nie chce się przyznać, skąd się to bierze.",
+    "explanation": "Madame Maxime wypierała się olbrzymiego pochodzenia. Później razem z Hagridem wyruszyła z misją do olbrzymów.",
+    "source": "Czara Ognia, rozdz. 15 i 23; Zakon Feniksa, rozdz. 20"
+   },
+   "en": {
+    "question": "Who was headmistress of Beauxbatons Academy?",
+    "answer": "Madame Maxime",
+    "accept": [
+     "Maxime",
+     "Olympe Maxime"
+    ],
+    "hint": "As tall as Hagrid, though she won't admit why.",
+    "explanation": "Madame Maxime denied her giant heritage. Later she went with Hagrid on a mission to the giants.",
+    "source": "Goblet of Fire, ch. 15 and 23; Order of the Phoenix, ch. 20"
+   }
+  },
+  {
+   "id": "m028",
+   "type": "single",
+   "category": "creatures",
+   "book": 5,
+   "pl": {
+    "question": "Jakie stworzenia ciągną powozy do Hogwartu i są widoczne tylko dla tych, którzy widzieli śmierć?",
+    "answer": "Testrale",
+    "accept": [
+     "testral",
+     "testrali",
+     "thestrals"
+    ],
+    "hint": "Skrzydlate, szkieletowate konie.",
+    "explanation": "Harry zobaczył je dopiero na piątym roku, po śmierci Cedrika. Luna widziała je od dawna, bo była świadkiem śmierci matki.",
+    "source": "Zakon Feniksa, rozdz. 10 i 21"
+   },
+   "en": {
+    "question": "Which creatures pull the carriages to Hogwarts and can only be seen by those who have seen death?",
+    "answer": "Thestrals",
+    "accept": [
+     "thestral"
+    ],
+    "hint": "Winged, skeletal horses.",
+    "explanation": "Harry only saw them in fifth year, after Cedric's death. Luna had seen them for years, having witnessed her mother's death.",
+    "source": "Order of the Phoenix, ch. 10 and 21"
+   }
+  },
+  {
+   "id": "m029",
+   "type": "single",
+   "category": "creatures",
+   "book": 3,
+   "pl": {
+    "question": "W co zamienił się bogin przed profesorem Lupinem na lekcji w pokoju nauczycielskim?",
+    "answer": "W srebrzystą kulę – księżyc w pełni",
+    "accept": [
+     "księżyc",
+     "pełnia",
+     "księżyc w pełni",
+     "kula"
+    ],
+    "hint": "Pomyśl, czego najbardziej boi się wilkołak.",
+    "explanation": "Bogin przybiera postać tego, czego patrzący boi się najbardziej. Lupin, wilkołak, najbardziej obawiał się pełni.",
+    "source": "Więzień Azkabanu, rozdz. 7"
+   },
+   "en": {
+    "question": "What did the Boggart turn into in front of Professor Lupin during the staffroom lesson?",
+    "answer": "A silvery-white orb – the full moon",
+    "accept": [
+     "moon",
+     "full moon",
+     "orb"
+    ],
+    "hint": "Think what a werewolf fears most.",
+    "explanation": "A Boggart becomes whatever the viewer fears most. Lupin, a werewolf, feared the full moon.",
+    "source": "Prisoner of Azkaban, ch. 7"
+   }
+  },
+  {
+   "id": "m030",
+   "type": "single",
+   "category": "creatures",
+   "book": 3,
+   "pl": {
+    "question": "W co zamienił się bogin przed Ronem?",
+    "answer": "W olbrzymiego pająka",
+    "accept": [
+     "pająk",
+     "pająka",
+     "spider"
+    ],
+    "hint": "Fred w dzieciństwie zamienił pluszowego misia Rona właśnie w to stworzenie.",
+    "explanation": "Ron od dziecka bał się pająków. Zaklęciem Riddikulus pozbawił bogina nóg, a pająk zaczął się bezradnie toczyć.",
+    "source": "Więzień Azkabanu, rozdz. 7; Komnata Tajemnic, rozdz. 9"
+   },
+   "en": {
+    "question": "What did the Boggart turn into in front of Ron?",
+    "answer": "A giant spider",
+    "accept": [
+     "spider"
+    ],
+    "hint": "As a child, Fred once turned Ron's teddy bear into one.",
+    "explanation": "Ron had feared spiders since childhood. With Riddikulus he made the spider's legs vanish and it rolled helplessly.",
+    "source": "Prisoner of Azkaban, ch. 7; Chamber of Secrets, ch. 9"
+   }
+  },
+  {
+   "id": "m031",
+   "type": "single",
+   "category": "characters",
+   "book": 2,
+   "pl": {
+    "question": "Kto był Ministrem Magii od drugiego do piątego tomu?",
+    "answer": "Korneliusz Knot",
+    "accept": [
+     "Knot",
+     "Cornelius Fudge",
+     "Fudge"
+    ],
+    "hint": "Polityk w meloniku, który do końca zaprzeczał powrotowi Voldemorta.",
+    "explanation": "Knot przez rok wmawiał wszystkim, że Harry i Dumbledore kłamią. Ustąpił po bitwie w Departamencie Tajemnic, gdy sam zobaczył Voldemorta.",
+    "source": "Komnata Tajemnic, rozdz. 14; Zakon Feniksa, rozdz. 36; Książę Półkrwi, rozdz. 1"
+   },
+   "en": {
+    "question": "Who was Minister for Magic from book two to book five?",
+    "answer": "Cornelius Fudge",
+    "accept": [
+     "Fudge",
+     "Cornelius"
+    ],
+    "hint": "A politician in a bowler hat who denied Voldemort's return until the end.",
+    "explanation": "Fudge spent a year claiming Harry and Dumbledore were lying. He fell after the battle at the Department of Mysteries, where he saw Voldemort himself.",
+    "source": "Chamber of Secrets, ch. 14; Order of the Phoenix, ch. 36; Half-Blood Prince, ch. 1"
+   }
+  },
+  {
+   "id": "m032",
+   "type": "single",
+   "category": "characters",
+   "book": 6,
+   "pl": {
+    "question": "Kto zastąpił Korneliusza Knota na stanowisku Ministra Magii?",
+    "answer": "Rufus Scrimgeour",
+    "accept": [
+     "Scrimgeour",
+     "Rufus"
+    ],
+    "hint": "Były szef Biura Aurorów, przypominający starego lwa.",
+    "explanation": "Scrimgeour próbował namówić Harry'ego do publicznego wspierania Ministerstwa. Zginął, gdy śmierciożercy przejęli władzę, nie zdradziwszy, gdzie jest Harry.",
+    "source": "Książę Półkrwi, rozdz. 1 i 16; Insygnia Śmierci, rozdz. 8"
+   },
+   "en": {
+    "question": "Who replaced Cornelius Fudge as Minister for Magic?",
+    "answer": "Rufus Scrimgeour",
+    "accept": [
+     "Scrimgeour",
+     "Rufus"
+    ],
+    "hint": "The former Head of the Auror Office, who looked like an old lion.",
+    "explanation": "Scrimgeour tried to get Harry to back the Ministry in public. He died when the Death Eaters took over, without revealing where Harry was.",
+    "source": "Half-Blood Prince, ch. 1 and 16; Deathly Hallows, ch. 8"
+   }
+  },
+  {
+   "id": "m033",
+   "type": "multi",
+   "category": "hogwarts",
+   "book": 2,
+   "pl": {
+    "question": "Wymień czworo założycieli Hogwartu.",
+    "answer": "Godryk Gryffindor, Salazar Slytherin, Helga Hufflepuff, Rowena Ravenclaw",
+    "items": [
+     {
+      "label": "Godryk Gryffindor",
+      "accept": [
+       "gryffindor",
+       "godryk",
+       "godric"
+      ]
+     },
+     {
+      "label": "Salazar Slytherin",
+      "accept": [
+       "slytherin",
+       "salazar"
+      ]
+     },
+     {
+      "label": "Helga Hufflepuff",
+      "accept": [
+       "hufflepuff",
+       "helga"
+      ]
+     },
+     {
+      "label": "Rowena Ravenclaw",
+      "accept": [
+       "ravenclaw",
+       "rowena"
+      ]
+     }
+    ],
+    "hint": "Każde z nich dało nazwę jednemu z domów.",
+    "explanation": "Profesor Binns opowiedział o nich na historii magii: Slytherin pokłócił się z resztą o przyjmowanie uczniów z rodzin mugoli i odszedł, zostawiając w zamku Komnatę Tajemnic.",
+    "source": "Komnata Tajemnic, rozdz. 9"
+   },
+   "en": {
+    "question": "Name the four founders of Hogwarts.",
+    "answer": "Godric Gryffindor, Salazar Slytherin, Helga Hufflepuff, Rowena Ravenclaw",
+    "items": [
+     {
+      "label": "Godric Gryffindor",
+      "accept": [
+       "gryffindor",
+       "godric"
+      ]
+     },
+     {
+      "label": "Salazar Slytherin",
+      "accept": [
+       "slytherin",
+       "salazar"
+      ]
+     },
+     {
+      "label": "Helga Hufflepuff",
+      "accept": [
+       "hufflepuff",
+       "helga"
+      ]
+     },
+     {
+      "label": "Rowena Ravenclaw",
+      "accept": [
+       "ravenclaw",
+       "rowena"
+      ]
+     }
+    ],
+    "hint": "Each of them gave their name to a house.",
+    "explanation": "Professor Binns told the story in History of Magic: Slytherin fell out with the others over admitting Muggle-born students and left, leaving the Chamber of Secrets behind.",
+    "source": "Chamber of Secrets, ch. 9"
+   }
+  },
+  {
+   "id": "m034",
+   "type": "single",
+   "category": "places",
+   "book": 5,
+   "pl": {
+    "question": "Jak nazywa się pomieszczenie w zamku, które pojawia się tylko wtedy, gdy ktoś naprawdę go potrzebuje?",
+    "answer": "Pokój Życzeń",
+    "accept": [
+     "Pokoj Zyczen",
+     "Room of Requirement"
+    ],
+    "hint": "Trzeba trzy razy przejść obok ściany, myśląc o tym, czego się potrzebuje.",
+    "explanation": "W Pokoju Życzeń ćwiczyła Gwardia Dumbledore'a. Tam też Draco naprawiał szafkę zniknięć, a Harry ukrył podręcznik Księcia Półkrwi.",
+    "source": "Zakon Feniksa, rozdz. 18; Książę Półkrwi, rozdz. 24"
+   },
+   "en": {
+    "question": "What is the room that only appears when someone truly needs it?",
+    "answer": "The Room of Requirement",
+    "accept": [
+     "Room of Requirement",
+     "Come and Go Room"
+    ],
+    "hint": "Walk past the wall three times thinking about what you need.",
+    "explanation": "Dumbledore's Army trained there. Draco also repaired the Vanishing Cabinet there, and Harry hid the Half-Blood Prince's book in it.",
+    "source": "Order of the Phoenix, ch. 18; Half-Blood Prince, ch. 24"
+   }
+  },
+  {
+   "id": "m035",
+   "type": "single",
+   "category": "characters",
+   "book": 2,
+   "pl": {
+    "question": "Czym zajmował się Artur Weasley w Ministerstwie Magii, zanim dostał awans?",
+    "answer": "Kierował biurem do spraw niewłaściwego używania przedmiotów mugoli",
+    "accept": [
+     "mugolskich przedmiotów",
+     "przedmiotów mugoli",
+     "produktów mugoli",
+     "niewłaściwe używanie",
+     "misuse of muggle artefacts"
+    ],
+    "hint": "Pracował z rzeczami, które go fascynowały.",
+    "explanation": "Artur kierował maleńkim biurem zajmującym się zaczarowanymi przedmiotami mugoli, choć sam w szopie przerabiał mugolskie rzeczy – stąd latający ford anglia.",
+    "source": "Komnata Tajemnic, rozdz. 3"
+   },
+   "en": {
+    "question": "What was Arthur Weasley's job at the Ministry before his promotion?",
+    "answer": "Head of the Misuse of Muggle Artefacts Office",
+    "accept": [
+     "misuse of muggle artefacts",
+     "muggle artefacts",
+     "muggle objects",
+     "misuse"
+    ],
+    "hint": "He worked with things that fascinated him.",
+    "explanation": "Arthur ran a tiny office dealing with bewitched Muggle objects – while enchanting Muggle things in his own shed, hence the flying Ford Anglia.",
+    "source": "Chamber of Secrets, ch. 3"
+   }
+  },
+  {
+   "id": "m036",
+   "type": "single",
+   "category": "spells",
+   "book": 7,
+   "pl": {
+    "question": "Jaką postać przybiera Patronus Severusa Snape'a?",
+    "answer": "Łani",
+    "accept": [
+     "łania",
+     "sarna",
+     "doe"
+    ],
+    "hint": "To samo zwierzę co Patronus Lily Potter.",
+    "explanation": "Srebrna łania zaprowadziła Harry'ego do miecza Gryffindora w zamarzniętym jeziorze. Dopiero we wspomnieniach Snape'a okazało się, czyj to Patronus.",
+    "source": "Insygnia Śmierci, rozdz. 19 i 33"
+   },
+   "en": {
+    "question": "What form does Severus Snape's Patronus take?",
+    "answer": "A doe",
+    "accept": [
+     "doe",
+     "deer"
+    ],
+    "hint": "The same animal as Lily Potter's Patronus.",
+    "explanation": "A silver doe led Harry to the Sword of Gryffindor in a frozen pool. Only in Snape's memories did it emerge whose Patronus it was.",
+    "source": "Deathly Hallows, ch. 19 and 33"
+   }
+  },
+  {
+   "id": "m037",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Kto napisał podręcznik „Historia magii” z listy książek na pierwszy rok?",
+    "answer": "Bathilda Bagshot",
+    "accept": [
+     "Bagshot",
+     "Bathilda"
+    ],
+    "hint": "Później okazało się, że mieszkała w Dolinie Godryka.",
+    "explanation": "Bathilda Bagshot była sąsiadką Dumbledore'ów i cioteczną babką Grindelwalda. W siódmym tomie Voldemort wykorzystał jej ciało jako kryjówkę dla Nagini.",
+    "source": "Kamień Filozoficzny, rozdz. 5; Insygnia Śmierci, rozdz. 17–18"
+   },
+   "en": {
+    "question": "Who wrote A History of Magic, from the first-year book list?",
+    "answer": "Bathilda Bagshot",
+    "accept": [
+     "Bagshot",
+     "Bathilda"
+    ],
+    "hint": "It later turned out she lived in Godric's Hollow.",
+    "explanation": "Bathilda Bagshot was the Dumbledores' neighbour and Grindelwald's great-aunt. In book seven Voldemort used her body as a hiding place for Nagini.",
+    "source": "Philosopher's Stone, ch. 5; Deathly Hallows, ch. 17–18"
+   }
+  },
+  {
+   "id": "m038",
+   "type": "single",
+   "category": "places",
+   "book": 3,
+   "pl": {
+    "question": "Dokąd prowadzi tajne przejście pod Wierzbą Bijącą?",
+    "answer": "Do Wrzeszczącej Chaty w Hogsmeade",
+    "accept": [
+     "Wrzeszcząca Chata",
+     "Wrzeszczącej Chaty",
+     "chata",
+     "Shrieking Shack"
+    ],
+    "hint": "Do budynku uważanego za najbardziej nawiedzony w Wielkiej Brytanii.",
+    "explanation": "Wierzbę posadzono, gdy do szkoły przyjęto Lupina. Przejściem prowadzono go na czas przemiany do chaty, a jego wycie brano za odgłosy duchów.",
+    "source": "Więzień Azkabanu, rozdz. 17–18"
+   },
+   "en": {
+    "question": "Where does the secret passage under the Whomping Willow lead?",
+    "answer": "To the Shrieking Shack in Hogsmeade",
+    "accept": [
+     "Shrieking Shack",
+     "shack"
+    ],
+    "hint": "To the building said to be the most haunted in Britain.",
+    "explanation": "The Willow was planted when Lupin started school. He was led through the tunnel to the Shack for his transformations, and his howls were taken for ghosts.",
+    "source": "Prisoner of Azkaban, ch. 17–18"
+   }
+  },
+  {
+   "id": "m039",
+   "type": "single",
+   "category": "objects",
+   "book": 2,
+   "pl": {
+    "question": "Jakiej marki i modelu był latający samochód Artura Weasleya?",
+    "answer": "Ford Anglia",
+    "accept": [
+     "Ford",
+     "Anglia"
+    ],
+    "hint": "Stary brytyjski model, turkusowy.",
+    "explanation": "Ron i Harry polecieli nim do Hogwartu i rozbili go o Wierzbę Bijącą. Samochód zdziczał w Zakazanym Lesie i później uratował ich przed akromantulami.",
+    "source": "Komnata Tajemnic, rozdz. 5 i 15"
+   },
+   "en": {
+    "question": "What make and model was Arthur Weasley's flying car?",
+    "answer": "A Ford Anglia",
+    "accept": [
+     "Ford",
+     "Anglia"
+    ],
+    "hint": "An old British model, turquoise.",
+    "explanation": "Ron and Harry flew it to Hogwarts and crashed into the Whomping Willow. It went wild in the Forbidden Forest and later rescued them from the Acromantulas.",
+    "source": "Chamber of Secrets, ch. 5 and 15"
+   }
+  },
+  {
+   "id": "m040",
+   "type": "single",
+   "category": "objects",
+   "book": 3,
+   "pl": {
+    "question": "Kto przysłał Harry'emu Błyskawicę na Boże Narodzenie na trzecim roku?",
+    "answer": "Syriusz Black",
+    "accept": [
+     "Syriusz",
+     "Sirius",
+     "Black"
+    ],
+    "hint": "Prezent przyszedł bez liściku, więc McGonagall zabrała miotłę do sprawdzenia.",
+    "explanation": "Hermiona podejrzewała, że miotłę przysłał Black, by zaszkodzić Harry'emu, i powiedziała o tym McGonagall. W rzeczywistości był to prezent od ojca chrzestnego.",
+    "source": "Więzień Azkabanu, rozdz. 11 i 22"
+   },
+   "en": {
+    "question": "Who sent Harry the Firebolt for Christmas in his third year?",
+    "answer": "Sirius Black",
+    "accept": [
+     "Sirius",
+     "Black"
+    ],
+    "hint": "It came with no note, so McGonagall took it away to be checked.",
+    "explanation": "Hermione suspected Black had sent it to harm Harry and told McGonagall. It was actually a present from his godfather.",
+    "source": "Prisoner of Azkaban, ch. 11 and 22"
+   }
+  },
+  {
+   "id": "m041",
+   "type": "single",
+   "category": "objects",
+   "book": 5,
+   "pl": {
+    "question": "Jak nazywa się pismo wydawane przez ojca Luny Lovegood?",
+    "answer": "Żongler",
+    "accept": [
+     "Zongler",
+     "The Quibbler",
+     "Quibbler"
+    ],
+    "hint": "Właśnie w nim Harry opowiedział o powrocie Voldemorta.",
+    "explanation": "Rita Skeeter przeprowadziła z Harrym wywiad dla tego pisma. Umbridge zakazała jego czytania – i dlatego przeczytali go wszyscy.",
+    "source": "Zakon Feniksa, rozdz. 25–26"
+   },
+   "en": {
+    "question": "What is the magazine published by Luna Lovegood's father?",
+    "answer": "The Quibbler",
+    "accept": [
+     "Quibbler"
+    ],
+    "hint": "It's where Harry told the story of Voldemort's return.",
+    "explanation": "Rita Skeeter interviewed Harry for it. Umbridge banned it – so everyone read it.",
+    "source": "Order of the Phoenix, ch. 25–26"
+   }
+  },
+  {
+   "id": "m042",
+   "type": "single",
+   "category": "characters",
+   "book": 4,
+   "pl": {
+    "question": "W jakie stworzenie zmieniała się nielegalna animagini Rita Skeeter?",
+    "answer": "W żuka (chrząszcza)",
+    "accept": [
+     "żuk",
+     "chrząszcz",
+     "chrząszcza",
+     "owad",
+     "beetle"
+    ],
+    "hint": "Małe stworzenie, które łatwo przeoczyć na parapecie.",
+    "explanation": "Tak Rita podsłuchiwała ludzi na terenie Hogwartu. Hermiona złapała ją w słoik i zmusiła do roku milczenia.",
+    "source": "Czara Ognia, rozdz. 37"
+   },
+   "en": {
+    "question": "What creature did Rita Skeeter, an unregistered Animagus, turn into?",
+    "answer": "A beetle",
+    "accept": [
+     "beetle",
+     "bug",
+     "insect"
+    ],
+    "hint": "A small creature easy to miss on a windowsill.",
+    "explanation": "That's how Rita eavesdropped at Hogwarts. Hermione caught her in a jar and forced her to keep quiet for a year.",
+    "source": "Goblet of Fire, ch. 37"
+   }
+  },
+  {
+   "id": "m043",
+   "type": "single",
+   "category": "characters",
+   "book": 5,
+   "pl": {
+    "question": "Kim jest Graup?",
+    "answer": "Przyrodnim bratem Hagrida – olbrzymem",
+    "accept": [
+     "brat Hagrida",
+     "przyrodni brat",
+     "olbrzym",
+     "olbrzymem",
+     "giant"
+    ],
+    "hint": "Hagrid przyprowadził go z gór i ukrywał w Zakazanym Lesie.",
+    "explanation": "Graup jest synem matki Hagrida, olbrzymki. Hagrid ukrywał go w lesie i próbował nauczyć go mówić po angielsku.",
+    "source": "Zakon Feniksa, rozdz. 30"
+   },
+   "en": {
+    "question": "Who is Grawp?",
+    "answer": "Hagrid's giant half-brother",
+    "accept": [
+     "half-brother",
+     "Hagrid's brother",
+     "brother",
+     "giant"
+    ],
+    "hint": "Hagrid brought him back from the mountains and hid him in the Forbidden Forest.",
+    "explanation": "Grawp is the son of Hagrid's giantess mother. Hagrid hid him in the forest and tried to teach him English.",
+    "source": "Order of the Phoenix, ch. 30"
+   }
+  },
+  {
+   "id": "m044",
+   "type": "multi",
+   "category": "hogwarts",
+   "book": 4,
+   "pl": {
+    "question": "Opisz trzy zadania Turnieju Trójmagicznego.",
+    "answer": "1. Zdobyć złote jajo strzeżone przez smoka. 2. Odzyskać bliską osobę z dna jeziora. 3. Przejść labirynt i dotrzeć do Pucharu.",
+    "items": [
+     {
+      "label": "Zdobyć złote jajo strzeżone przez smoka",
+      "accept": [
+       "smok",
+       "smoka",
+       "smokiem",
+       "jajo",
+       "jajko"
+      ]
+     },
+     {
+      "label": "Odzyskać bliską osobę z dna jeziora",
+      "accept": [
+       "jezioro",
+       "jeziora",
+       "jeziorze",
+       "trytony",
+       "pod wodą"
+      ]
+     },
+     {
+      "label": "Przejść labirynt i dotrzeć do Pucharu",
+      "accept": [
+       "labirynt",
+       "labiryntu",
+       "labiryncie",
+       "puchar"
+      ]
+     }
+    ],
+    "hint": "Ogień, woda, a na koniec gąszcz żywopłotów.",
+    "explanation": "Każde zadanie miało inną scenerię: smoki, jezioro z trytonami i labirynt pełen przeszkód. Puchar w labiryncie okazał się świstoklikiem na cmentarz.",
+    "source": "Czara Ognia, rozdz. 20, 26 i 31"
+   },
+   "en": {
+    "question": "Describe the three tasks of the Triwizard Tournament.",
+    "answer": "1. Get the golden egg guarded by a dragon. 2. Rescue someone dear from the bottom of the lake. 3. Get through the maze to the Cup.",
+    "items": [
+     {
+      "label": "Get the golden egg guarded by a dragon",
+      "accept": [
+       "dragon",
+       "egg"
+      ]
+     },
+     {
+      "label": "Rescue someone from the bottom of the lake",
+      "accept": [
+       "lake",
+       "merpeople",
+       "underwater"
+      ]
+     },
+     {
+      "label": "Get through the maze to the Cup",
+      "accept": [
+       "maze",
+       "labyrinth",
+       "cup"
+      ]
+     }
+    ],
+    "hint": "Fire, water, and finally a tangle of hedges.",
+    "explanation": "Each task had a different setting: dragons, a lake full of merpeople and a maze full of obstacles. The Cup in the maze turned out to be a Portkey to the graveyard.",
+    "source": "Goblet of Fire, ch. 20, 26 and 31"
+   }
+  },
+  {
+   "id": "m045",
+   "type": "single",
+   "category": "spells",
+   "book": 5,
+   "pl": {
+    "question": "Jakiej sztuki zamykania umysłu przed wtargnięciem z zewnątrz uczył Harry'ego Snape w piątym tomie?",
+    "answer": "Oklumencji",
+    "accept": [
+     "oklumencja",
+     "Occlumency"
+    ],
+    "hint": "To przeciwieństwo legilimencji.",
+    "explanation": "Dumbledore chciał, by Harry zamknął umysł przed Voldemortem. Lekcje skończyły się, gdy Harry zajrzał do myślodsiewni Snape'a.",
+    "source": "Zakon Feniksa, rozdz. 24 i 28"
+   },
+   "en": {
+    "question": "Which art of shielding the mind from intrusion did Snape teach Harry in book five?",
+    "answer": "Occlumency",
+    "accept": [],
+    "hint": "It's the opposite of Legilimency.",
+    "explanation": "Dumbledore wanted Harry to close his mind to Voldemort. The lessons ended when Harry looked into Snape's Pensieve.",
+    "source": "Order of the Phoenix, ch. 24 and 28"
+   }
+  },
+  {
+   "id": "m046",
+   "type": "single",
+   "category": "places",
+   "book": 7,
+   "pl": {
+    "question": "W czyim domu przetrzymywano Harry'ego, Rona i Hermionę, zanim uratował ich Zgredek?",
+    "answer": "W dworze Malfoyów",
+    "accept": [
+     "dwór Malfoyów",
+     "Malfoyów",
+     "Malfoy",
+     "Malfoy Manor"
+    ],
+    "hint": "To rodzinna rezydencja rodu, którego syn chodził z Harrym do jednego rocznika.",
+    "explanation": "Pojmanych przez łowców nagród przyjaciół przywieziono do dworu, gdzie Bellatriks torturowała Hermionę. Zgredek teleportował uwięzionych w bezpieczne miejsce i zginął od rzuconego przez nią noża.",
+    "source": "Insygnia Śmierci, rozdz. 23"
+   },
+   "en": {
+    "question": "In whose house were Harry, Ron and Hermione held before Dobby rescued them?",
+    "answer": "Malfoy Manor",
+    "accept": [
+     "Malfoy Manor",
+     "Malfoys",
+     "Malfoy"
+    ],
+    "hint": "The family home of a boy in Harry's year.",
+    "explanation": "Captured by Snatchers, the friends were taken to the Manor, where Bellatrix tortured Hermione. Dobby Apparated the prisoners to safety and was killed by her thrown knife.",
+    "source": "Deathly Hallows, ch. 23"
+   }
+  },
+  {
+   "id": "m047",
+   "type": "single",
+   "category": "characters",
+   "book": 5,
+   "pl": {
+    "question": "Kto zabił Syriusza Blacka w Departamencie Tajemnic?",
+    "answer": "Bellatriks Lestrange",
+    "accept": [
+     "Bellatriks",
+     "Lestrange",
+     "Bellatrix"
+    ],
+    "hint": "Jego własna kuzynka, najwierniejsza służka Voldemorta.",
+    "explanation": "Zaklęcie Bellatriks trafiło Syriusza, który wpadł za zasłonę w kamiennym łuku. Ona sama zginęła w bitwie o Hogwart z ręki Molly Weasley.",
+    "source": "Zakon Feniksa, rozdz. 35; Insygnia Śmierci, rozdz. 36"
+   },
+   "en": {
+    "question": "Who killed Sirius Black in the Department of Mysteries?",
+    "answer": "Bellatrix Lestrange",
+    "accept": [
+     "Bellatrix",
+     "Lestrange"
+    ],
+    "hint": "His own cousin, Voldemort's most devoted follower.",
+    "explanation": "Bellatrix's spell hit Sirius and he fell through the veil in the stone archway. She was killed by Molly Weasley in the Battle of Hogwarts.",
+    "source": "Order of the Phoenix, ch. 35; Deathly Hallows, ch. 36"
+   }
+  },
+  {
+   "id": "m048",
+   "type": "single",
+   "category": "objects",
+   "book": 7,
+   "pl": {
+    "question": "Dzięki czemu Harry poznał w końcu prawdę o Snapie?",
+    "answer": "Dzięki wspomnieniom Snape'a, które obejrzał w myślodsiewni",
+    "accept": [
+     "myślodsiewnia",
+     "myślodsiewni",
+     "wspomnienia",
+     "wspomnienia Snape'a",
+     "Pensieve"
+    ],
+    "hint": "Umierający Snape coś Harry'emu przekazał.",
+    "explanation": "Umierając we Wrzeszczącej Chacie, Snape oddał Harry'emu swoje wspomnienia. W myślodsiewni w gabinecie dyrektora Harry dowiedział się o Lily, o planie Dumbledore'a i o tym, że sam musi zginąć.",
+    "source": "Insygnia Śmierci, rozdz. 32–33"
+   },
+   "en": {
+    "question": "How did Harry finally learn the truth about Snape?",
+    "answer": "Through Snape's memories, which he watched in the Pensieve",
+    "accept": [
+     "Pensieve",
+     "memories",
+     "Snape's memories"
+    ],
+    "hint": "The dying Snape handed him something.",
+    "explanation": "Dying in the Shrieking Shack, Snape gave Harry his memories. In the headmaster's Pensieve Harry learned about Lily, Dumbledore's plan and that he himself had to die.",
+    "source": "Deathly Hallows, ch. 32–33"
+   }
   }
  ]
 }
