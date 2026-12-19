@@ -1157,7 +1157,7 @@
    "book": 7,
    "pl": {
     "question": "Jak mają na imię żona Dracona Malfoya i ich syn?",
-    "answer": "Astoria (z domu Greengrass) i Skorpiusz",
+    "answer": "Astoria (z domu Greengrass) i Skorpius",
     "items": [
      {
       "label": "Astoria Greengrass",
@@ -1167,10 +1167,11 @@
       ]
      },
      {
-      "label": "Skorpiusz",
+      "label": "Skorpius",
       "accept": [
-       "skorpiusz",
-       "scorpius"
+       "skorpius",
+       "scorpius",
+       "skorpiusz"
       ]
      }
     ],
@@ -1893,12 +1894,12 @@
    "book": 7,
    "pl": {
     "question": "Jaki napis był wygrawerowany na zniczu, który Harry dostał od Dumbledore'a?",
-    "answer": "Otwieram się na zamknięcie",
+    "answer": "Otwieram się na sam koniec",
     "accept": [
-     "otwieram się na zamknięcie",
+     "otwieram się na sam koniec",
      "otwieram się",
-     "I open at the close",
-     "open at the close"
+     "na sam koniec",
+     "I open at the close"
     ],
     "hint": "Znicz otworzył się dopiero, gdy Harry szedł na śmierć do Zakazanego Lasu.",
     "explanation": "W zniczu był ukryty Kamień Wskrzeszenia. Otworzył się, gdy Harry przyłożył go do ust i wyznał, że zaraz umrze.",

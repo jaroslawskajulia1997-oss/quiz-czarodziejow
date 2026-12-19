@@ -262,7 +262,7 @@ ul.plain { list-style: none; margin: 0; padding: 0; }
 .game-item .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
 
 /* ===== Rankingi ===== */
-.tabs { display: flex; gap: 8px; padding-bottom: 6px; margin-bottom: 8px; scrollbar-width: none; }
+.tabs { display: flex; gap: 8px; padding-bottom: 6px; margin-bottom: 8px; scrollbar-width: none; overflow-x: auto; max-width: 100%; -webkit-overflow-scrolling: touch; }
 .tabs::-webkit-scrollbar { display: none; }
 .tab {
   flex: none; min-height: 44px; padding: 8px 16px; border-radius: 999px; cursor: pointer;
@@ -297,3 +297,44 @@ ul.plain { list-style: none; margin: 0; padding: 0; }
 /* Elementy, których aplikacja nie rozpoznała – w solo nie da się ich zaznaczyć */
 .items label.locked { opacity: 0.55; cursor: default; border-style: dashed; }
 .verdict button[disabled] { opacity: 0.35; cursor: default; }
+
+/* ===== Etap 3: gra dla 2–3 osób ===== */
+.tile.wide { min-height: 72px; }
+.mode-card { flex-direction: column; gap: 2px; min-height: 72px; }
+.mode-card small { font-weight: 400; font-size: 14px; color: var(--muted); }
+.mode-card[aria-pressed=true] { border-color: var(--gold); background: var(--gold-soft); }
+.seg.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.seg .btn { min-height: 52px; font-size: 16px; }
+.slot { padding: 14px; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); display: grid; gap: 10px; }
+.slot-head { display: flex; align-items: center; gap: 12px; }
+.slot-head .crest { width: 32px; height: 38px; flex: none; }
+.mini-houses { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.mini-house {
+  display: grid; justify-items: center; gap: 2px; padding: 8px 2px; min-height: 64px;
+  border-radius: 12px; border: 2px solid var(--line); background: var(--bg-2); color: var(--ink);
+  font: 600 12px var(--font-body); cursor: pointer;
+}
+.mini-house .crest { width: 26px; height: 30px; }
+.mini-house span { overflow-wrap: anywhere; }
+.mini-house[aria-pressed=true] { border-color: var(--c); background: color-mix(in srgb, var(--c) 22%, var(--bg-2)); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip-btn {
+  min-height: 44px; padding: 8px 14px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--c); background: color-mix(in srgb, var(--c) 16%, var(--card)); color: var(--ink); font: 600 15px var(--font-body);
+}
+.pname { color: var(--ink); border-bottom: 3px solid var(--c); }
+.hand {
+  text-align: center; padding: 26px 18px 22px; margin-bottom: 18px; border-radius: var(--radius);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--c) 26%, var(--card)), var(--card));
+  border: 2px solid var(--c);
+}
+.hand .crest, .winner .crest { width: 64px; height: 74px; margin: 10px auto 4px; display: block; }
+.hand-name { font-family: var(--font-title); font-weight: 700; font-size: clamp(28px, 8vw, 38px); line-height: 1.1; margin: 4px 0 10px; overflow-wrap: anywhere; }
+.scoreboard { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.scoreboard li { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-radius: 14px; background: var(--card); border-left: 5px solid var(--c); }
+.scoreboard .crest { width: 26px; height: 30px; flex: none; }
+.scoreboard .nm { flex: 1; font-weight: 600; overflow-wrap: anywhere; }
+.scoreboard .sc { font-family: var(--font-title); font-size: 22px; color: var(--gold); }
+.winner { text-align: center; padding: 8px 0 18px; }
+.winner .hand-name { color: var(--c, var(--gold)); }
+.podium li { border-left: 5px solid var(--c); }

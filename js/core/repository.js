@@ -112,10 +112,21 @@ export async function deleteGame(id) {
   await getBackend().remove(`games/${id}`);
 }
 
-/** Niedokończone gry danego gracza, od najnowszej. */
+/**
+ * Niedokończone gry, w których gracz bierze udział (solo i wieloosobowe), od najnowszej.
+ * Starsze gry solo nie mają listy uczestników, więc szukamy też po właścicielu.
+ */
 export async function listUnfinished(nick) {
-  const rows = await getBackend().query('games', [['ownerId', '==', playerId(nick)], ['status', '==', 'active']]);
-  return rows.map((r) => r.data).sort((a, b) => String(b.updatedAt).localeCompare(String(a.updatedAt)));
+  const id = playerId(nick);
+  const be = getBackend();
+  const [asParticipant, asOwner] = await Promise.all([
+    be.query('games', [['participantIds', 'array-contains', id]]),
+    be.query('games', [['ownerId', '==', id]]),
+  ]);
+  // Filtry po jednym polu nie wymagają dodatkowych indeksów w Firebase; status sprawdzamy tutaj.
+  const byId = new Map();
+  for (const r of [...asParticipant, ...asOwner]) if (r.data.status === 'active') byId.set(r.id, r.data);
+  return [...byId.values()].sort((a, b) => String(b.updatedAt).localeCompare(String(a.updatedAt)));
 }
 
 // ---------- wyniki ----------
@@ -140,6 +151,33 @@ export async function recordSoloResult(game) {
   game.status = 'finished';
   await saveGame(game);
   return player;
+}
+
+/**
+ * Dopisuje wynik zakończonej gry wieloosobowej: każdemu graczowi punkty i rozegraną grę
+ * w rankingu 2 albo 3 graczy, zwycięzcy – wygraną, a domom – punkty graczy.
+ * Remis na pierwszym miejscu: nikt nie dostaje wygranej, punkty liczą się normalnie.
+ */
+export async function recordMultiResult(game, winnerIndexes) {
+  if (game.recorded) return;
+  const board = String(game.players.length);
+  const soleWinner = winnerIndexes.length === 1 ? winnerIndexes[0] : -1;
+  for (let i = 0; i < game.players.length; i++) {
+    const { nick, house, score } = game.players[i];
+    await updatePlayer(nick, house, (p) => {
+      if ((p.recordedGames || []).includes(game.id)) return; // już policzona
+      const m = p.multi[board] || { wins: 0, points: 0, games: 0 };
+      m.games += 1;
+      m.points = round1(m.points + score);
+      if (i === soleWinner) m.wins += 1;
+      p.multi[board] = m;
+      p.housePoints[house] = round1((p.housePoints[house] || 0) + score);
+      p.recordedGames = [...(p.recordedGames || []), game.id].slice(-50);
+    });
+  }
+  game.recorded = true;
+  game.status = 'finished';
+  await saveGame(game);
 }
 
 /** Suma punktów każdego domu (Puchar Domów). */

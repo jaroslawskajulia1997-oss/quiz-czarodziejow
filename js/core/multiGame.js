@@ -1,0 +1,106 @@
+// Logika gry dla 2–3 osób – bez kodu wyglądu.
+// Gracze na zmianę zadają sobie pytania: zadający widzi pytanie i odpowiedź wzorcową,
+// czyta pytanie na głos i ocenia odpowiedź przeciwnika (dobrze / częściowo / źle).
+// Stan gry to zwykły JSON zapisywany po każdej turze (pauza i wznawianie),
+// a w kolejnej wersji posłuży też do gry na osobnych telefonach.
+import { QUESTIONS_PER_ROUND, maxPoints } from './scoring.js';
+import { drawQuestionIds } from './questionBank.js';
+import { gradeFromVerdict, gradeFromFound } from './soloGame.js';
+import * as repo from './repository.js';
+
+/**
+ * @param {{nick:string, house:string}[]} players – 2 lub 3 graczy, w kolejności tur
+ * @param {'local'|'online'} transport – jeden telefon albo osobne telefony
+ */
+export async function createMultiGame({ players, level, category = 'all', transport = 'local', ownerNick }) {
+  if (players.length < 2 || players.length > 3) throw new Error('Gra wieloosobowa wymaga 2 lub 3 graczy');
+  const n = players.length;
+  const perPlayer = [];
+  const taken = [];
+  // Każdy gracz dostaje pytania, których jeszcze nie widział (i nie dostał nikt inny w tej grze).
+  for (const p of players) {
+    const seen = await repo.getSeen(p.nick, level);
+    const draw = await drawQuestionIds({ level, category, count: QUESTIONS_PER_ROUND, seen, exclude: taken });
+    perPlayer.push(draw.ids);
+    taken.push(...draw.ids);
+    await repo.setSeen(p.nick, p.house, level, draw.seen);
+  }
+  // Kolejność tur: A odpowiada (pyta B), B odpowiada (pyta C lub A), …
+  const turns = [];
+  const rounds = Math.min(...perPlayer.map((ids) => ids.length));
+  for (let k = 0; k < rounds; k++) {
+    for (let i = 0; i < n; i++) turns.push({ answerer: i, asker: (i + 1) % n, qid: perPlayer[i][k] });
+  }
+  const game = {
+    id: 'm' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+    mode: 'multi',
+    transport,
+    createdAt: new Date().toISOString(),
+    ownerId: repo.playerId(ownerNick || players[0].nick),
+    participantIds: players.map((p) => repo.playerId(p.nick)),
+    level,
+    category,
+    players: players.map((p) => ({ nick: p.nick, house: p.house, score: 0 })),
+    turns,
+    turnIndex: 0,
+    results: [], // { turn, qid, answerer, asker, verdict, found, points, max }
+    status: 'active',
+  };
+  await repo.saveGame(game);
+  return game;
+}
+
+export function currentTurn(game) {
+  return game.turns[game.turnIndex] || null;
+}
+
+export function isFinished(game) {
+  return game.status === 'finished' || game.turnIndex >= game.turns.length;
+}
+
+/** Ocena wystawiona przez zadającego (bez ograniczeń – ocenia drugi gracz). */
+export function gradeByAsker(question, { verdict, found }) {
+  if (question.type === 'multi') return gradeFromFound(question, found);
+  return gradeFromVerdict(question, verdict);
+}
+
+/** Zatwierdza ocenę bieżącej tury, zapisuje stan; po ostatniej turze zapisuje wyniki. */
+export async function commitTurn(game, question, grade) {
+  const turn = currentTurn(game);
+  game.results.push({
+    turn: game.turnIndex,
+    qid: turn.qid,
+    answerer: turn.answerer,
+    asker: turn.asker,
+    verdict: grade.verdict,
+    found: grade.found,
+    points: grade.points,
+    max: grade.max ?? maxPoints(question),
+  });
+  game.players.forEach((p, i) => {
+    p.score = Math.round(game.results.filter((r) => r.answerer === i).reduce((s, r) => s + r.points, 0) * 10) / 10;
+  });
+  game.turnIndex += 1;
+  try {
+    if (game.turnIndex >= game.turns.length) await repo.recordMultiResult(game, winners(game));
+    else await repo.saveGame(game);
+    return { saved: true };
+  } catch (e) {
+    console.error('Zapis gry nie powiódł się', e);
+    if (game.turnIndex >= game.turns.length) game.status = 'finished';
+    return { saved: false };
+  }
+}
+
+/** Gracze od najlepszego wyniku: [{ index, nick, house, score }]. */
+export function standings(game) {
+  return game.players
+    .map((p, index) => ({ index, ...p }))
+    .sort((a, b) => b.score - a.score || a.index - b.index);
+}
+
+/** Indeksy graczy z najwyższym wynikiem (więcej niż jeden = remis). */
+export function winners(game) {
+  const best = Math.max(...game.players.map((p) => p.score));
+  return game.players.map((p, i) => (p.score === best ? i : -1)).filter((i) => i >= 0);
+}

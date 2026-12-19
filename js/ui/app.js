@@ -11,6 +11,8 @@ import { initBackend, getBackend } from '../core/backend.js';
 import { LEVEL_POINTS, maxPoints } from '../core/scoring.js';
 import { esc, $, $$ } from './dom.js';
 import { crest, castle, hourglass, icons } from './art.js';
+import { render, topBar, showError, loading, formatDate, categoryLabel, setCategories } from './common.js';
+import * as multiUi from './multiScreens.js';
 
 const root = document.getElementById('app');
 
@@ -31,48 +33,17 @@ const state = {
 
 // ---------- narzędzia ----------
 
-function render(html) {
-  root.innerHTML = html;
-  window.scrollTo(0, 0);
-}
-
-function topBar({ title = '', back = null, right = '' } = {}) {
-  const left = back
-    ? `<button class="icon-btn" data-action="${back}" aria-label="${esc(t('common.back'))}">${icons.back}</button>`
-    : '<span class="spacer"></span>';
-  return `<header class="top">${left}<div class="title">${esc(title)}</div>${right || '<span class="spacer"></span>'}</header>`;
-}
-
 function applyHouse() {
   document.body.dataset.house = state.profile ? state.profile.house : '';
 }
 
-function categoryLabel(q) {
-  const cats = state.categories;
-  if (!cats) return '';
-  const topic = cats.topics[q.category]?.[lang()] || '';
-  const book = q.book ? cats.books[String(q.book)]?.[lang()] : '';
-  return [book, topic].filter(Boolean).join(' · ');
-}
-
-function showError(retry) {
-  render(`<div class="error"><p>${esc(t('app.loadError'))}</p>
-    <button class="btn" data-action="${retry}">${esc(t('app.retry'))}</button></div>`);
-}
-
-function loading(text) {
-  render(`<div class="loading">${esc(text || t('app.loading'))}</div>`);
-}
-
-function formatDate(iso) {
-  try {
-    return new Intl.DateTimeFormat(lang() === 'pl' ? 'pl-PL' : 'en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }).format(new Date(iso));
-  } catch {
-    return '';
-  }
-}
-
 // ---------- start ----------
+
+multiUi.init({
+  getProfile: () => state.profile,
+  showMenu: () => showMenu(),
+  showRankings: () => showRankings(),
+});
 
 export async function start() {
   try {
@@ -83,6 +54,7 @@ export async function start() {
     if (!savedLang) return showLanguage();
     document.title = t('app.name');
     state.categories = await bank.loadCategories();
+    setCategories(state.categories);
     state.profile = await profiles.getProfile();
     applyHouse();
     if (!state.profile) return showProfile();
@@ -111,7 +83,7 @@ async function setLang(code) {
   await profiles.setLanguage(code);
   await loadLanguage(code);
   document.title = t('app.name');
-  if (!state.categories) state.categories = await bank.loadCategories();
+  if (!state.categories) { state.categories = await bank.loadCategories(); setCategories(state.categories); }
   if (state.settingsReturn) return showSettings();
   state.profile = await profiles.getProfile();
   applyHouse();
@@ -217,7 +189,7 @@ function showMenu() {
         <button class="btn tile" data-action="rankings"><span>${esc(t('menu.rankings'))}</span><small>${esc(t('menu.rankingsDesc'))}</small></button>
         <button class="btn tile" data-action="cup"><span>${esc(t('menu.houseCup'))}</span><small>${esc(t('menu.houseCupDesc'))}</small></button>
       </div>
-      ${soon('menu.multi', 3)}
+      <button class="btn tile wide" data-action="multi"><span>${esc(t('menu.multi'))}</span><small>${esc(t('menu.multiDesc'))}</small></button>
       ${soon('menu.propose', 4)}
     </div>
     <p class="footer-note">${esc(t('app.version'))}</p>`);
@@ -270,6 +242,7 @@ async function resumeGame(id) {
   try {
     const g = await repo.loadGame(id);
     if (!g || g.status !== 'active') return showUnfinished();
+    if (g.mode === 'multi') return multiUi.resume(g);
     state.game = g;
     state.saveFailed = false;
     await showQuestion();
@@ -439,8 +412,10 @@ async function showUnfinished() {
   }
   const item = (g) => `
     <li class="panel game-item" data-id="${esc(g.id)}">
-      <div class="row"><b>${esc(t('unfinished.solo'))} · ${esc(t('level.' + g.level))}</b><span class="muted small">${esc(formatDate(g.updatedAt))}</span></div>
-      <p class="muted small">${esc(t('unfinished.progress', { n: g.index, total: g.questionIds.length, score: formatPoints(g.score) }))}</p>
+      <div class="row"><b>${esc(g.mode === 'multi' ? t('unfinished.multi', { n: g.players.length }) : t('unfinished.solo'))} · ${esc(t('level.' + g.level))}</b><span class="muted small">${esc(formatDate(g.updatedAt))}</span></div>
+      <p class="muted small">${g.mode === 'multi'
+        ? esc(g.players.map((p) => `${p.nick} ${formatPoints(p.score)}`).join(' · ') + ' — ' + t('multi.turn', { n: g.turnIndex + 1, total: g.turns.length }))
+        : esc(t('unfinished.progress', { n: g.index, total: g.questionIds.length, score: formatPoints(g.score) }))}</p>
       <div class="actions" style="grid-template-columns:minmax(0,1fr) minmax(0,2fr)">
         <button class="btn ghost" data-action="ask-delete" data-id="${esc(g.id)}">${esc(t('unfinished.delete'))}</button>
         <button class="btn primary" data-action="resume" data-id="${esc(g.id)}">${esc(t('unfinished.resume'))}</button>
@@ -505,7 +480,7 @@ function renderBoard() {
   const me = profiles.nickKey(state.profile.nick);
   const note = `<p class="muted small" style="margin:4px 0 12px">${esc(t(isMulti ? 'rankings.multiNote' : 'rankings.soloNote'))}</p>`;
   if (!rows.length) {
-    box.innerHTML = note + `<p class="empty">${esc(t(isMulti ? 'rankings.multiSoon' : 'rankings.empty'))}</p>`;
+    box.innerHTML = note + `<p class="empty">${esc(t('rankings.empty'))}</p>`;
     return;
   }
   box.innerHTML = note + `<ol class="board">${rows.map((r, i) => {
@@ -585,6 +560,7 @@ function showSettings() {
 // ---------- obsługa kliknięć ----------
 
 const actions = {
+  ...multiUi.actions,
   'restart': () => start(),
   'set-lang': (el) => setLang(el.dataset.lang),
   'pick-house': (el) => pickHouse(el),

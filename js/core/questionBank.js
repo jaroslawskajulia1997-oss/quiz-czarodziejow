@@ -73,10 +73,13 @@ function matchesCategory(q, category) {
  * Losuje `count` pytań, których gracz jeszcze nie widział (czysta funkcja).
  * Gdy niewidzianych zabraknie, pula (dla poziomu i kategorii) się resetuje.
  * @param {string[]} seen – identyfikatory pytań już widzianych przez gracza
+ * @param {string[]} exclude – pytania, których nie wolno wylosować (np. wzięte przez innych graczy)
  * @returns {{ids: string[], seen: string[]}} – wylosowane pytania i nowa lista widzianych
  */
-export async function drawQuestionIds({ level, category = 'all', count = 10, seen = [] }) {
-  const pool = (await loadLevel(level)).filter((q) => matchesCategory(q, category)).map((q) => q.id);
+export async function drawQuestionIds({ level, category = 'all', count = 10, seen = [], exclude = [] }) {
+  // exclude: pytania zajęte już przez innych graczy w tej samej grze
+  const taken = new Set(exclude);
+  const pool = (await loadLevel(level)).filter((q) => matchesCategory(q, category) && !taken.has(q.id)).map((q) => q.id);
   let seenSet = new Set(seen);
   const unseen = shuffle(pool.filter((id) => !seenSet.has(id)));
 

@@ -17,6 +17,7 @@ export async function createSoloGame({ nick, house, level, category = 'all' }) {
     mode: 'solo',
     createdAt: new Date().toISOString(),
     ownerId: repo.playerId(nick),
+    participantIds: [repo.playerId(nick)],
     level,
     category,
     player: { nick, house },

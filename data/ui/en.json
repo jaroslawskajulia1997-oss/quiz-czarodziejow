@@ -2,7 +2,7 @@
   "app": {
     "name": "The Great Wizarding Quiz",
     "tagline": "For those who know all seven books by heart",
-    "version": "Test version · stage 2",
+    "version": "Test version · stage 3",
     "loading": "Loading…",
     "loadError": "Couldn't load the data. Check your internet connection and try again.",
     "retry": "Try again",
@@ -55,7 +55,8 @@
     "localMode": "Local mode: scores are saved on this device only.",
     "readOnly": "You have view-only access – your scores won't reach the leaderboards. Ask the app's owner for editor access.",
     "dbError": "Can't reach the shared score database (code: {code}). Scores are saved on this device only.",
-    "dbRules": "Firebase is blocking access: publish the rules from firestore.rules in Firestore → Security, then reload the page."
+    "dbRules": "Firebase is blocking access: publish the rules from firestore.rules in Firestore → Security, then reload the page.",
+    "multiDesc": "Take turns asking each other"
   },
   "level": {
     "title": "Choose a level",
@@ -137,7 +138,8 @@
     "deleteAsk": "Delete this game? Its points won't reach the leaderboards. This can't be undone.",
     "cancel": "Cancel",
     "progress": "Answered: {n} of {total} · {score} pts",
-    "solo": "Solo"
+    "solo": "Solo",
+    "multi": "{n} players"
   },
   "rankings": {
     "title": "Leaderboards",
@@ -159,5 +161,42 @@
     "none": "The hourglasses are empty – win the first points for your house!",
     "note": "Every point a player wins – solo or in multiplayer – also goes to their house.",
     "pts": "{n} pts"
+  },
+  "multi": {
+    "title": "2–3 players",
+    "how": "How are you playing?",
+    "onePhone": "One phone",
+    "onePhoneDesc": "Pass it from hand to hand",
+    "ownPhones": "Everyone on their own phone",
+    "ownPhonesDesc": "Room with a code – coming in the next update",
+    "players": "Number of players",
+    "level": "Level (the same for everyone)",
+    "who": "Players",
+    "playerN": "Player {n}",
+    "you": "(you)",
+    "nick": "Nickname",
+    "house": "House",
+    "recent": "Played on this phone recently – tap to add:",
+    "rules": "Each player gets {n} questions. The asker sees the question and the model answer, reads the question aloud and grades the other player's answer.",
+    "start": "Let's play",
+    "errNick": "Every player needs a nickname (at least 2 characters).",
+    "errHouse": "Choose a house for every player.",
+    "errDup": "Players' nicknames must be different.",
+    "turn": "Turn {n} of {total}",
+    "handTitle": "Pass the phone to",
+    "asks": "asks a question to",
+    "noPeek": "{nick}, don't look at the screen!",
+    "show": "I'm {nick} – show the question",
+    "questionFor": "Question for: {nick}",
+    "readAloud": "Read the question aloud. {nick} answers out loud and you grade it against the model answer.",
+    "grade": "Grade {nick}'s answer",
+    "itemsGrade": "Tick the items {nick} named. Each one counts; a full answer earns a bonus.",
+    "chooseGrade": "Choose a grade: correct, partly or wrong.",
+    "confirm": "Confirm grade",
+    "winner": "{nick} wins!",
+    "draw": "It's a draw!",
+    "drawNote": "In a draw nobody gets a win – the points still count for the leaderboard and the House Cup.",
+    "savedNote": "The result went to the multiplayer leaderboard and the House Cup.",
+    "again": "Play again (same players)"
   }
 }
