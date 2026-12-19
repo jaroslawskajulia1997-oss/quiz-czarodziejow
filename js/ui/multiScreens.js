@@ -7,6 +7,8 @@ import { t, lang, formatPoints } from '../core/i18n.js';
 import * as profiles from '../core/profile.js';
 import * as bank from '../core/questionBank.js';
 import * as multi from '../core/multiGame.js';
+import * as online from '../core/onlineGame.js';
+import * as repo from '../core/repository.js';
 import { storage } from '../core/storage.js';
 import { LEVEL_POINTS, maxPoints, QUESTIONS_PER_ROUND } from '../core/scoring.js';
 import { esc, $, $$ } from './dom.js';
@@ -22,6 +24,7 @@ const ms = {
   question: null,
   grade: null,
   saveFailed: false,
+  room: null,      // gra online: { code, unsub, doc, key, timer }
 };
 
 export function init(appApi) {
@@ -37,13 +40,15 @@ export async function showSetup() {
   const me = app.getProfile();
   ms.recent = (await storage.get('recentPlayers', [])).filter((p) => profiles.nickKey(p.nick) !== profiles.nickKey(me.nick));
   if (!ms.draft) {
-    ms.draft = { count: 2, level: 'easy', players: [{ nick: me.nick, house: me.house }, { nick: '', house: '' }, { nick: '', house: '' }] };
+    ms.draft = { mode: 'local', count: 2, level: 'easy', code: '', players: [{ nick: me.nick, house: me.house }, { nick: '', house: '' }, { nick: '', house: '' }] };
   }
   ms.draft.players[0] = { nick: me.nick, house: me.house };
   renderSetup();
 }
 
 function syncDraft() {
+  const codeInput = $('#m-code');
+  if (codeInput) ms.draft.code = codeInput.value;
   for (let i = 1; i < 3; i++) {
     const input = $(`#m-nick-${i}`);
     if (input) ms.draft.players[i].nick = input.value;
@@ -77,8 +82,8 @@ function renderSetup(error = '') {
     <section>
       <h3>${esc(t('multi.how'))}</h3>
       <div class="stack">
-        <button class="btn mode-card" aria-pressed="true"><span>${esc(t('multi.onePhone'))}</span><small>${esc(t('multi.onePhoneDesc'))}</small></button>
-        <button class="btn mode-card" disabled><span>${esc(t('multi.ownPhones'))}</span><small>${esc(t('multi.ownPhonesDesc'))}</small></button>
+        <button class="btn mode-card" data-action="m-mode" data-v="local" aria-pressed="${d.mode === 'local'}"><span>${esc(t('multi.onePhone'))}</span><small>${esc(t('multi.onePhoneDesc'))}</small></button>
+        <button class="btn mode-card" data-action="m-mode" data-v="online" aria-pressed="${d.mode === 'online'}"><span>${esc(t('multi.ownPhones'))}</span><small>${esc(t('online.modeDesc'))}</small></button>
       </div>
     </section>
     <section>
@@ -90,6 +95,7 @@ function renderSetup(error = '') {
       <div class="seg three">${bank.LEVELS.map((lv) => seg('m-level', lv, d.level, t('level.' + lv))).join('')}</div>
       <p class="muted small" style="margin-top:6px">${esc(t('level.pts', { n: LEVEL_POINTS[d.level] }))}</p>
     </section>
+    ${d.mode === 'local' ? `
     <section>
       <h3>${esc(t('multi.who'))}</h3>
       <div class="stack">${Array.from({ length: d.count }, (_, i) => slot(i)).join('')}</div>
@@ -97,7 +103,18 @@ function renderSetup(error = '') {
     </section>
     <p class="muted small" style="margin-top:18px">${esc(t('multi.rules', { n: QUESTIONS_PER_ROUND }))}</p>
     <p class="form-error" id="m-error" role="alert">${esc(error)}</p>
-    <button class="btn primary" data-action="m-start">${esc(t('multi.start'))}</button>`);
+    <button class="btn primary" data-action="m-start">${esc(t('multi.start'))}</button>` : `
+    <p class="muted small" style="margin-top:18px">${esc(t('online.createNote'))}</p>
+    <button class="btn primary" data-action="m-create">${esc(t('online.create'))}</button>
+    <section class="join-box">
+      <h3>${esc(t('online.haveCode'))}</h3>
+      <div class="join-row">
+        <input type="text" id="m-code" inputmode="text" autocapitalize="characters" autocomplete="off" maxlength="${online.CODE_LENGTH}" placeholder="${esc(t('online.codePlaceholder'))}" value="${esc(d.code)}">
+        <button class="btn" data-action="m-join">${esc(t('online.join'))}</button>
+      </div>
+      <p class="muted small">${esc(t('online.joinNote', { nick: d.players[0].nick }))}</p>
+    </section>
+    <p class="form-error" id="m-error" role="alert">${esc(error)}</p>`}`);
 }
 
 function validate() {
@@ -170,7 +187,14 @@ async function showAsk() {
   ms.question = q;
   ms.grade = q.type === 'multi' ? multi.gradeByAsker(q, { found: q.items.map(() => false) }) : null;
   const answerer = g.players[turn.answerer];
+  render(`
+    <div class="hud">
+      <span class="progress">${esc(t('multi.turn', { n: g.turnIndex + 1, total: g.turns.length }))}</span>
+    </div>` + askBody(q, answerer, 'm-confirm'));
+}
 
+/** Ekran zadającego: pytanie, odpowiedź wzorcowa, ocenianie (wspólny dla jednego i wielu telefonów). */
+function askBody(q, answerer, confirmAction) {
   const gradeBlock = q.type === 'multi'
     ? `<div class="panel model">
          <h3>${esc(t('result.model'))}</h3>
@@ -191,12 +215,8 @@ async function showAsk() {
          </div>
          <div class="points-line"><span class="muted">${esc(t('result.of', { max: formatPoints(maxPoints(q)) }))}</span><span class="p" id="pts">–</span></div>
        </div>`;
-
-  render(`
-    <div class="hud">
-      <span class="progress">${esc(t('multi.turn', { n: g.turnIndex + 1, total: g.turns.length }))}</span>
-      <span class="chip" style="background:color-mix(in srgb, ${color(answerer.house)} 22%, transparent);color:var(--ink);border:1px solid ${color(answerer.house)}">${esc(t('multi.questionFor', { nick: answerer.nick }))}</span>
-    </div>
+  return `
+    <div style="margin-bottom:12px"><span class="chip" style="background:color-mix(in srgb, ${color(answerer.house)} 22%, transparent);color:var(--ink);border:1px solid ${color(answerer.house)}">${esc(t('multi.questionFor', { nick: answerer.nick }))}</span></div>
     <article class="parchment">
       <div class="meta"><span>${esc(t('level.' + q.level))}</span><span>${esc(categoryLabel(q))}</span><span>${esc(t('game.maxPts', { n: formatPoints(maxPoints(q)) }))}</span></div>
       <p class="q">${esc(q.question)}</p>
@@ -210,7 +230,7 @@ async function showAsk() {
       <p class="source" style="margin-top:12px"><b>${esc(t('result.source'))}:</b> ${esc(q.source)}</p>
     </div>
     <p class="form-error" id="m-grade-error" role="alert"></p>
-    <button class="btn primary" data-action="m-confirm">${esc(t('multi.confirm'))}</button>`);
+    <button class="btn primary" data-action="${confirmAction}">${esc(t('multi.confirm'))}</button>`;
 }
 
 function updatePts() {
@@ -264,10 +284,191 @@ function showSummary() {
     </ol>
     <p class="muted small" style="margin:12px 0 20px;text-align:center">${esc(t(ms.saveFailed ? 'summary.saveError' : 'multi.savedNote'))}</p>
     <div class="stack">
-      <button class="btn primary" data-action="m-again">${esc(t('multi.again'))}</button>
+      ${g.transport === 'online'
+        ? `<button class="btn primary" data-action="m-new-room">${esc(t('online.newRoom'))}</button>`
+        : `<button class="btn primary" data-action="m-again">${esc(t('multi.again'))}</button>`}
       <button class="btn" data-action="rankings">${esc(t('summary.rankings'))}</button>
       <button class="btn ghost" data-action="menu">${esc(t('summary.menu'))}</button>
     </div>`);
+}
+
+// ---------- gra na osobnych telefonach ----------
+
+const JOIN_ERRORS = { 'not-found': 'online.errNotFound', full: 'online.errFull', started: 'online.errStarted' };
+
+/** Zamyka subskrypcję pokoju (wywoływane przy wyjściu do menu). */
+export function leave() {
+  if (ms.room) {
+    try { ms.room.unsub && ms.room.unsub(); } catch { /* ignoruj */ }
+    clearTimeout(ms.room.timer);
+  }
+  ms.room = null;
+}
+
+/** Otwiera pokój (nowy, po dołączeniu albo wznowiony z listy) i obserwuje go na żywo. */
+export function openRoom(code) {
+  leave();
+  loading(t('online.connecting'));
+  const room = { code, doc: null, key: null, unsub: null, timer: null };
+  ms.room = room;
+  room.timer = setTimeout(() => {
+    if (ms.room === room && !room.doc) render(`${topBar({ title: t('online.lobby'), back: 'm-leave' })}<p class="notice">${esc(t('online.slow'))}</p>`);
+  }, 10000);
+  room.unsub = repo.watchGame(code, (doc) => { if (ms.room === room) onRoom(doc); }, (err) => {
+    console.error(err);
+    if (ms.room === room) render(`${topBar({ title: t('online.lobby'), back: 'm-leave' })}<p class="notice">${esc(t('online.lost'))}</p>`);
+  });
+}
+
+function onRoom(doc) {
+  const room = ms.room;
+  if (!doc) {
+    clearTimeout(room.timer);
+    render(`${topBar({ title: t('online.lobby'), back: 'm-leave' })}<p class="notice">${esc(t('online.errNotFound'))}</p>`);
+    return;
+  }
+  room.doc = doc;
+  clearTimeout(room.timer);
+  const me = online.playerIndex(doc, app.getProfile().nick);
+  if (doc.status === 'lobby') { room.key = null; renderLobby(doc, me); return; }
+  const key = doc.status === 'finished' ? 'finished' : 'turn:' + doc.turnIndex;
+  if (key === room.key) return; // ta sama tura – nie rysujemy od nowa (nie kasujemy oceniania)
+  room.key = key;
+  if (doc.status === 'finished') {
+    ms.game = doc;
+    ms.saveFailed = false;
+    showSummary();
+    return;
+  }
+  renderOnlineTurn(doc, me);
+}
+
+function renderLobby(doc, me) {
+  const host = me === 0;
+  const full = doc.players.length >= doc.size;
+  const rows = Array.from({ length: doc.size }, (_, i) => {
+    const p = doc.players[i];
+    if (!p) return `<li class="waiting"><span class="nm">${esc(t('online.waitingSlot'))}</span></li>`;
+    const remove = host && i > 0 ? `<button class="icon-btn small" data-action="m-kick" data-i="${i}" aria-label="${esc(t('online.remove', { nick: p.nick }))}">×</button>` : '';
+    return `<li style="--c:${color(p.house)}">${crest(p.house)}<span class="nm">${esc(p.nick)}${i === 0 ? ` <span class="muted small">${esc(t('online.host'))}</span>` : ''}</span>${remove}</li>`;
+  }).join('');
+  render(`
+    ${topBar({ title: t('online.lobby'), back: 'm-leave' })}
+    <div class="code-box">
+      <p class="muted">${esc(t('online.codeLabel'))}</p>
+      <p class="code">${esc(doc.id)}</p>
+      <button class="btn ghost small-btn" data-action="m-copy">${esc(t('online.copy'))}</button>
+    </div>
+    <p class="muted small" style="margin:12px 0 16px">${esc(t('online.shareNote'))}</p>
+    <p style="margin-bottom:10px"><b>${esc(t('level.' + doc.level))}</b> · ${esc(t('online.count', { n: doc.players.length, size: doc.size }))}</p>
+    <ul class="scoreboard lobby">${rows}</ul>
+    <div style="margin-top:20px">
+      ${host
+        ? `<button class="btn primary" data-action="m-room-start" ${full ? '' : 'disabled'}>${esc(t('multi.start'))}</button>
+           ${full ? '' : `<p class="muted small" style="margin-top:8px;text-align:center">${esc(t('online.waitFull'))}</p>`}`
+        : `<p class="notice">${esc(t('online.waitHost', { nick: doc.players[0].nick }))}</p>`}
+    </div>
+    <p class="form-error" id="m-error" role="alert"></p>`);
+}
+
+async function renderOnlineTurn(doc, me) {
+  const turn = multi.currentTurn(doc);
+  const q = bank.localize(await bank.findQuestion(doc.level, turn.qid), lang());
+  if (!ms.room || ms.room.doc !== doc) return; // w międzyczasie przyszła nowsza wersja
+  const asker = doc.players[turn.asker];
+  const answerer = doc.players[turn.answerer];
+
+  // Wynik poprzedniej tury – widzą go wszyscy.
+  let prev = '';
+  const last = doc.results[doc.results.length - 1];
+  if (last) {
+    const pq = bank.localize(await bank.findQuestion(doc.level, last.qid), lang());
+    prev = `<p class="prev small">${esc(t('online.prev', { nick: doc.players[last.answerer].nick, p: formatPoints(last.points), verdict: t('result.' + last.verdict) }))}<br><span class="muted">${esc(t('online.prevAnswer', { a: pq.answer }))}</span></p>`;
+  }
+  const hud = `
+    <div class="hud">
+      <span class="progress">${esc(t('multi.turn', { n: doc.turnIndex + 1, total: doc.turns.length }))}</span>
+      <button class="btn ghost small-btn" data-action="m-leave">${esc(t('online.leave'))}</button>
+    </div>
+    <div class="bar"><i style="width:${(doc.turnIndex / doc.turns.length) * 100}%;background:${color(asker.house)}"></i></div>`;
+
+  if (me === turn.asker) {
+    ms.game = doc;
+    ms.question = q;
+    ms.grade = q.type === 'multi' ? multi.gradeByAsker(q, { found: q.items.map(() => false) }) : null;
+    render(hud + prev + askBody(q, answerer, 'm-online-confirm') + scoreboard(doc));
+    return;
+  }
+  const role = me === turn.answerer
+    ? `<div class="hand" style="--c:${color(answerer.house)}">
+         <p class="hand-name">${esc(t('online.yourTurn'))}</p>
+         <p>${esc(t('online.answerAloud', { nick: asker.nick }))}</p>
+       </div>`
+    : `<div class="hand" style="--c:${color(asker.house)}">
+         <p>${who(asker)} ${esc(t('multi.asks'))} ${who(answerer)}</p>
+       </div>`;
+  render(`${hud}${prev}${role}
+    <article class="parchment">
+      <div class="meta"><span>${esc(t('level.' + q.level))}</span><span>${esc(categoryLabel(q))}</span><span>${esc(t('game.maxPts', { n: formatPoints(maxPoints(q)) }))}</span></div>
+      <p class="q">${esc(q.question)}</p>
+      ${q.type === 'multi' ? `<p class="note">${esc(t('game.multi'))}</p>` : ''}
+    </article>
+    <p class="muted small" style="margin:-4px 0 14px;text-align:center">${esc(t('online.waitGrade', { nick: asker.nick }))}</p>
+    ${scoreboard(doc)}`);
+}
+
+async function confirmOnline() {
+  if (!ms.grade) { $('#m-grade-error').textContent = t('multi.chooseGrade'); return; }
+  const btn = $('[data-action=m-online-confirm]');
+  if (btn) { btn.disabled = true; btn.textContent = t('profile.saving'); }
+  const room = ms.room;
+  try {
+    const updated = await online.commitOnlineTurn(room.code, room.doc.turnIndex, ms.question, ms.grade);
+    ms.grade = null;
+    if (ms.room === room && updated) onRoom(updated);
+  } catch (e) {
+    console.error(e);
+    if (btn) { btn.disabled = false; btn.textContent = t('multi.confirm'); }
+    const err = $('#m-grade-error');
+    if (err) err.textContent = t('summary.saveError');
+  }
+}
+
+async function createRoom() {
+  syncDraft();
+  loading();
+  try {
+    const room = await online.createRoom({ host: app.getProfile(), size: ms.draft.count, level: ms.draft.level });
+    openRoom(room.id);
+  } catch (e) {
+    console.error(e);
+    renderSetup(t('summary.saveError'));
+  }
+}
+
+async function joinRoom() {
+  syncDraft();
+  const code = online.normalizeCode(ms.draft.code);
+  if (code.length !== online.CODE_LENGTH) { $('#m-error').textContent = t('online.errCode'); return; }
+  const btn = $('[data-action=m-join]');
+  if (btn) btn.disabled = true;
+  try {
+    await online.joinRoom(code, app.getProfile());
+    openRoom(code);
+  } catch (e) {
+    if (btn) btn.disabled = false;
+    $('#m-error').textContent = t(JOIN_ERRORS[e.code] || 'summary.saveError');
+  }
+}
+
+async function copyCode() {
+  const btn = $('[data-action=m-copy]');
+  try {
+    await navigator.clipboard.writeText(ms.room.code);
+    if (btn) btn.textContent = t('online.copied');
+  } catch {
+    if (btn) btn.textContent = ms.room.code;
+  }
 }
 
 // ---------- obsługa przycisków (dołączana do wspólnego nasłuchiwacza w app.js) ----------
@@ -301,5 +502,17 @@ export const actions = {
   'm-item': () => toggleItem(),
   'm-confirm': () => confirmTurn(),
   'm-pause': () => { ms.game = null; app.showMenu(); }, // stan zapisany po ostatniej turze
+  'm-mode': (el) => { syncDraft(); ms.draft.mode = el.dataset.v; renderSetup(); },
+  'm-create': () => createRoom(),
+  'm-join': () => joinRoom(),
+  'm-copy': () => copyCode(),
+  'm-kick': (el) => online.removeFromLobby(ms.room.code, Number(el.dataset.i)),
+  'm-room-start': async (el) => {
+    el.disabled = true;
+    try { await online.startRoom(ms.room.code); } catch (e) { console.error(e); el.disabled = false; $('#m-error').textContent = t('online.waitFull'); }
+  },
+  'm-online-confirm': () => confirmOnline(),
+  'm-leave': () => { leave(); app.showMenu(); },
+  'm-new-room': () => { leave(); ms.draft = null; return showSetup().then(() => { ms.draft.mode = 'online'; renderSetup(); }); },
   'm-again': () => startGame(ms.game.players.map((p) => ({ nick: p.nick, house: p.house })), ms.game.level),
 };

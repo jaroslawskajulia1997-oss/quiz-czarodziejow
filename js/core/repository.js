@@ -108,6 +108,20 @@ export async function loadGame(id) {
   return getBackend().get(`games/${id}`);
 }
 
+/** Zmiana stanu gry jako jedna operacja (dwa telefony mogą pisać jednocześnie). */
+export async function transformGame(id, change) {
+  return getBackend().transform(`games/${id}`, (data) => {
+    const next = change(data);
+    if (next) next.updatedAt = new Date().toISOString();
+    return next;
+  });
+}
+
+/** Obserwuje grę na żywo; zwraca funkcję wyłączającą. */
+export function watchGame(id, onData, onError) {
+  return getBackend().watch(`games/${id}`, onData, onError);
+}
+
 export async function deleteGame(id) {
   await getBackend().remove(`games/${id}`);
 }

@@ -12,7 +12,14 @@ import * as repo from './repository.js';
  * @param {{nick:string, house:string}[]} players – 2 lub 3 graczy, w kolejności tur
  * @param {'local'|'online'} transport – jeden telefon albo osobne telefony
  */
-export async function createMultiGame({ players, level, category = 'all', transport = 'local', ownerNick }) {
+export async function createMultiGame(opts) {
+  const game = await buildMultiGame(opts);
+  await repo.saveGame(game);
+  return game;
+}
+
+/** Losuje pytania i układa tury, bez zapisu (używane też przez pokoje online). */
+export async function buildMultiGame({ players, level, category = 'all', transport = 'local', ownerNick, id }) {
   if (players.length < 2 || players.length > 3) throw new Error('Gra wieloosobowa wymaga 2 lub 3 graczy');
   const n = players.length;
   const perPlayer = [];
@@ -32,7 +39,7 @@ export async function createMultiGame({ players, level, category = 'all', transp
     for (let i = 0; i < n; i++) turns.push({ answerer: i, asker: (i + 1) % n, qid: perPlayer[i][k] });
   }
   const game = {
-    id: 'm' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+    id: id || 'm' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
     mode: 'multi',
     transport,
     createdAt: new Date().toISOString(),
@@ -46,7 +53,6 @@ export async function createMultiGame({ players, level, category = 'all', transp
     results: [], // { turn, qid, answerer, asker, verdict, found, points, max }
     status: 'active',
   };
-  await repo.saveGame(game);
   return game;
 }
 
@@ -64,8 +70,8 @@ export function gradeByAsker(question, { verdict, found }) {
   return gradeFromVerdict(question, verdict);
 }
 
-/** Zatwierdza ocenę bieżącej tury, zapisuje stan; po ostatniej turze zapisuje wyniki. */
-export async function commitTurn(game, question, grade) {
+/** Dopisuje ocenę bieżącej tury do stanu gry (bez zapisu). */
+export function applyTurn(game, question, grade) {
   const turn = currentTurn(game);
   game.results.push({
     turn: game.turnIndex,
@@ -81,6 +87,12 @@ export async function commitTurn(game, question, grade) {
     p.score = Math.round(game.results.filter((r) => r.answerer === i).reduce((s, r) => s + r.points, 0) * 10) / 10;
   });
   game.turnIndex += 1;
+  return game;
+}
+
+/** Zatwierdza ocenę bieżącej tury (jeden telefon), zapisuje stan; po ostatniej turze zapisuje wyniki. */
+export async function commitTurn(game, question, grade) {
+  applyTurn(game, question, grade);
   try {
     if (game.turnIndex >= game.turns.length) await repo.recordMultiResult(game, winners(game));
     else await repo.saveGame(game);

@@ -1,6 +1,6 @@
 // Adapter bazy Firebase Firestore – używany przy własnym hostingu (GitHub Pages).
 // Gracze nie muszą się nigdzie logować; dostęp chronią reguły w firestore.rules.
-// Ten sam interfejs co claudeDb.js i localDb.js: get / set / remove / query / transform.
+// Ten sam interfejs co claudeDb.js i localDb.js: get / set / remove / query / transform / watch.
 
 export const FIREBASE_SDK_VERSION = '10.12.2';
 
@@ -93,6 +93,15 @@ export async function createFirebaseBackend(config, sdk) {
       return snap.docs.map((d) => ({ id: d.id, data: clean(d.data()) }));
     },
 
+    /** Obserwowanie dokumentu na żywo (gra na osobnych telefonach). Zwraca funkcję wyłączającą. */
+    watch(path, onData, onError) {
+      return fs.onSnapshot(
+        fs.doc(db, path),
+        (snap) => onData(snap.exists() ? clean(snap.data()) : null),
+        (err) => onError && onError(err),
+      );
+    },
+
     /**
      * Odczyt-zmiana-zapis jednego dokumentu w transakcji: gdy dwie osoby
      * kończą grę w tej samej chwili, żadne punkty nie przepadną.
@@ -102,7 +111,9 @@ export async function createFirebaseBackend(config, sdk) {
       const ref = fs.doc(db, path);
       return withTimeout(fs.runTransaction(db, async (tx) => {
         const snap = await tx.get(ref);
-        const next = clean(change(snap.exists() ? clean(snap.data()) : null));
+        const result = change(snap.exists() ? clean(snap.data()) : null);
+        if (result == null) return null; // nic do zapisania
+        const next = clean(result);
         tx.set(ref, next);
         return next;
       }), TX_MS);

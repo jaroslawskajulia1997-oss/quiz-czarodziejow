@@ -90,10 +90,19 @@ export function createClaudeBackend(db) {
       return fn();
     },
 
+    /** Obserwowanie dokumentu na żywo. Zwraca funkcję wyłączającą. */
+    watch(path, onData, onError) {
+      return db.doc(path).onSnapshot(
+        (snap) => onData(snap.exists ? clone(snap.data()) : null),
+        (err) => onError && onError(err),
+      );
+    },
+
     /** Odczyt-zmiana-zapis jednego dokumentu (pod krótką blokadą). */
     async transform(path, change) {
       return this.withLock('locks/' + path.replace(/\//g, '-'), 't' + Date.now() + Math.random(), async () => {
         const next = change(await this.get(path));
+        if (next == null) return null; // nic do zapisania
         await this.set(path, next);
         return next;
       });

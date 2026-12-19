@@ -171,6 +171,7 @@ function storageNotice() {
 }
 
 function showMenu() {
+  multiUi.leave(); // zamyka obserwowanie pokoju online, jeśli było otwarte
   state.settingsReturn = false;
   state.game = null;
   const p = state.profile;
@@ -242,6 +243,7 @@ async function resumeGame(id) {
   try {
     const g = await repo.loadGame(id);
     if (!g || g.status !== 'active') return showUnfinished();
+    if (g.mode === 'multi' && g.transport === 'online') return multiUi.openRoom(g.id);
     if (g.mode === 'multi') return multiUi.resume(g);
     state.game = g;
     state.saveFailed = false;

@@ -6,8 +6,8 @@ const KEY = 'hpquiz.v1.localdb';
 let memory = null;
 
 function load() {
-  if (memory) return memory;
-  try { memory = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { memory = {}; }
+  // Zawsze świeży odczyt: inne karty tej samej przeglądarki też mogą zapisywać.
+  try { memory = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { memory = memory || {}; }
   return memory;
 }
 
@@ -58,8 +58,21 @@ export function createLocalBackend() {
         .filter((d) => filters.every(([f, op, v]) => matches(d.data[f], op, v)));
     },
 
+    /** Obserwowanie dokumentu (tu: sprawdzanie co 700 ms). Zwraca funkcję wyłączającą. */
+    watch(path, onData) {
+      let last;
+      const tick = () => {
+        const raw = JSON.stringify(load()[path] ?? null);
+        if (raw !== last) { last = raw; onData(JSON.parse(raw)); }
+      };
+      tick();
+      const timer = setInterval(tick, 700);
+      return () => clearInterval(timer);
+    },
+
     async transform(path, change) {
       const next = change(clone(load()[path]));
+      if (next == null) return null; // nic do zapisania
       load()[path] = clone(next);
       save();
       return clone(next);
