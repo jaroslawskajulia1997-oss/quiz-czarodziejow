@@ -52,20 +52,37 @@ export function proposeGrade(question, answer, hintUsed = false) {
   };
 }
 
-/** Przelicza ocenę wieloelementową po ręcznej korekcie zaznaczeń. */
-export function gradeFromFound(question, found, hintUsed = false) {
-  const count = found.filter(Boolean).length;
+const RANK = { wrong: 0, partial: 1, correct: 2 };
+
+/**
+ * Przelicza ocenę wieloelementową po ręcznej korekcie zaznaczeń.
+ * Tryb solo: gracz może tylko ODZNACZYĆ element, który aplikacja rozpoznała
+ * (`proposal` = automatyczna ocena) – nie może dopisać sobie elementu, którego nie podał.
+ * W grze wieloosobowej (etap 3) ocenia drugi gracz, więc `proposal` pomija się.
+ */
+export function gradeFromFound(question, found, hintUsed = false, proposal = null) {
+  const allowed = proposal ? found.map((f, i) => !!f && !!proposal.found[i]) : found.map(Boolean);
+  const count = allowed.filter(Boolean).length;
   return {
-    verdict: verdictFromCount(count, found.length),
-    found,
-    points: scoreMulti(question.level, count, found.length, hintUsed),
+    verdict: verdictFromCount(count, allowed.length),
+    found: allowed,
+    points: scoreMulti(question.level, count, allowed.length, hintUsed),
     max: maxPoints(question),
   };
 }
 
-/** Przelicza ocenę pojedynczą po ręcznej korekcie werdyktu. */
-export function gradeFromVerdict(question, verdict, hintUsed = false) {
-  return { verdict, found: null, points: scoreSingle(question.level, verdict, hintUsed), max: maxPoints(question) };
+/**
+ * Przelicza ocenę pojedynczą po ręcznej korekcie werdyktu.
+ * Tryb solo: ocenę można tylko obniżyć względem automatycznej propozycji.
+ */
+export function gradeFromVerdict(question, verdict, hintUsed = false, proposal = null) {
+  const v = proposal && RANK[verdict] > RANK[proposal.verdict] ? proposal.verdict : verdict;
+  return { verdict: v, found: null, points: scoreSingle(question.level, v, hintUsed), max: maxPoints(question) };
+}
+
+/** Czy w trybie solo wolno wybrać daną ocenę (nie wyższą niż propozycja). */
+export function verdictAllowed(proposal, verdict) {
+  return RANK[verdict] <= RANK[proposal.verdict];
 }
 
 /**

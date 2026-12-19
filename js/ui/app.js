@@ -21,6 +21,7 @@ const state = {
   question: null,   // bieżące pytanie (zlokalizowane)
   answer: '',
   grade: null,      // { verdict, found, points, max }
+  proposal: null,   // automatyczna ocena – w solo nie można jej podwyższyć
   saveFailed: false,
   settingsReturn: false,
   nickWarned: '',   // nick, dla którego pokazano już ostrzeżenie „zajęty”
@@ -316,6 +317,7 @@ async function showQuestion() {
 function checkAnswer(text) {
   state.answer = String(text || '').trim();
   state.grade = solo.proposeGrade(state.question, state.answer);
+  state.proposal = state.grade; // automatyczna ocena = górna granica w trybie solo
   showResult();
 }
 
@@ -329,7 +331,7 @@ function showResult() {
          <h3>${esc(t('result.model'))}</h3>
          <p class="small muted">${esc(t('result.itemsNote'))}</p>
          <ul class="items">${q.items.map((it, i) => `
-           <li><label><input type="checkbox" data-action="toggle-item" data-i="${i}" ${g.found[i] ? 'checked' : ''}> <span>${esc(it.label)}</span></label></li>`).join('')}
+           <li><label class="${g.found[i] ? '' : 'locked'}"><input type="checkbox" data-action="toggle-item" data-i="${i}" ${g.found[i] ? 'checked' : 'disabled'}> <span>${esc(it.label)}</span></label></li>`).join('')}
          </ul>
          <div class="points-line"><span class="muted">${esc(t('result.of', { max: formatPoints(g.max) }))}</span><span class="p" id="pts">${esc(t('result.points', { p: formatPoints(g.points) }))}</span></div>
        </div>`
@@ -341,7 +343,7 @@ function showResult() {
          <h3>${esc(t('result.grade'))}</h3>
          <p class="small muted">${esc(t('result.autoNote'))}</p>
          <div class="verdict" role="group">
-           ${['correct', 'partial', 'wrong'].map((v) => `<button data-action="set-verdict" data-v="${v}" aria-pressed="${g.verdict === v}">${esc(t('result.' + v))}</button>`).join('')}
+           ${['correct', 'partial', 'wrong'].map((v) => `<button data-action="set-verdict" data-v="${v}" aria-pressed="${g.verdict === v}" ${solo.verdictAllowed(state.proposal, v) ? '' : 'disabled'}>${esc(t('result.' + v))}</button>`).join('')}
          </div>
          <div class="points-line"><span class="muted">${esc(t('result.of', { max: formatPoints(g.max) }))}</span><span class="p" id="pts">${esc(t('result.points', { p: formatPoints(g.points) }))}</span></div>
        </div>`;
@@ -370,14 +372,14 @@ function updatePoints() {
 }
 
 function setVerdict(v) {
-  state.grade = solo.gradeFromVerdict(state.question, v);
-  $$('.verdict button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.v === v)));
+  state.grade = solo.gradeFromVerdict(state.question, v, false, state.proposal);
+  $$('.verdict button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.v === state.grade.verdict)));
   updatePoints();
 }
 
 function toggleItem() {
   const found = $$('.items input').map((i) => i.checked);
-  state.grade = solo.gradeFromFound(state.question, found);
+  state.grade = solo.gradeFromFound(state.question, found, false, state.proposal);
   updatePoints();
 }
 

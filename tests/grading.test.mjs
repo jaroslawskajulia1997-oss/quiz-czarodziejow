@@ -1,0 +1,21 @@
+// Tryb solo: ocenę można tylko obniżyć względem automatycznej propozycji.
+import { proposeGrade, gradeFromVerdict, gradeFromFound, verdictAllowed } from '../js/core/soloGame.js';
+let fail = 0;
+const check = (n, c) => { if (!c) { fail++; console.log('FAIL', n); } };
+const single = { level: 'medium', type: 'single', answer: 'Severus Snape', accept: ['Snape'], items: [] };
+const wrong = proposeGrade(single, 'Dumbledore');
+check('wrong proposed', wrong.verdict === 'wrong' && wrong.points === 0);
+check('cannot upgrade to correct', gradeFromVerdict(single, 'correct', false, wrong).points === 0);
+check('cannot upgrade to partial', gradeFromVerdict(single, 'partial', false, wrong).points === 0);
+check('buttons locked', !verdictAllowed(wrong, 'correct') && !verdictAllowed(wrong, 'partial') && verdictAllowed(wrong, 'wrong'));
+const ok = proposeGrade(single, 'Snape');
+check('can downgrade', gradeFromVerdict(single, 'partial', false, ok).points === 1 && gradeFromVerdict(single, 'wrong', false, ok).points === 0);
+const multi = { level: 'medium', type: 'multi', items: [{ label: 'Lunatyk' }, { label: 'Glizdogon' }, { label: 'Łapa' }, { label: 'Rogacz' }] };
+const p = proposeGrade(multi, 'Lunatyk i Łapa');
+check('multi proposal ' + p.found, p.found.join() === 'true,false,true,false');
+const cheat = gradeFromFound(multi, [true, true, true, true], false, p);
+check('cannot tick unnamed items ' + cheat.points, cheat.found.join() === 'true,false,true,false' && cheat.points === p.points);
+const un = gradeFromFound(multi, [true, false, false, false], false, p);
+check('can untick', un.points === 0.5);
+check('multiplayer (no proposal) free', gradeFromFound(multi, [true, true, true, true]).points === 3);
+console.log(fail ? fail + ' failures' : 'grading: all passed');

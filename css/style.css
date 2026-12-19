@@ -293,3 +293,7 @@ ul.plain { list-style: none; margin: 0; padding: 0; }
 .glass .hourglass { width: 100%; max-width: 92px; height: auto; }
 .glass b { font-size: 14px; overflow-wrap: anywhere; }
 .glass span { font-size: 15px; color: var(--gold); font-weight: 700; }
+
+/* Elementy, których aplikacja nie rozpoznała – w solo nie da się ich zaznaczyć */
+.items label.locked { opacity: 0.55; cursor: default; border-style: dashed; }
+.verdict button[disabled] { opacity: 0.35; cursor: default; }
