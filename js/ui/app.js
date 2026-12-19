@@ -11,7 +11,9 @@ import { initBackend, getBackend } from '../core/backend.js';
 import { LEVEL_POINTS, maxPoints } from '../core/scoring.js';
 import { esc, $, $$ } from './dom.js';
 import { crest, castle, hourglass, icons } from './art.js';
-import { render, topBar, showError, loading, formatDate, categoryLabel, setCategories } from './common.js';
+import { render, topBar, showError, loading, formatDate, categoryLabel, setCategories, categorySelect, ALL_CATEGORY_KEYS, hintPanel } from './common.js';
+import { voiceControl, toggleVoice } from './voice.js';
+import * as proposalsUi from './proposalScreens.js';
 import * as multiUi from './multiScreens.js';
 
 const root = document.getElementById('app');
@@ -28,6 +30,7 @@ const state = {
   settingsReturn: false,
   nickWarned: '',   // nick, dla którego pokazano już ostrzeżenie „zajęty”
   board: 'easy',    // wybrana zakładka rankingu
+  category: 'all',  // wybrana kategoria pytań (solo)
   players: null,    // gracze wczytani na ekran rankingu
 };
 
@@ -38,6 +41,8 @@ function applyHouse() {
 }
 
 // ---------- start ----------
+
+proposalsUi.init({ getProfile: () => state.profile });
 
 multiUi.init({
   getProfile: () => state.profile,
@@ -191,7 +196,7 @@ function showMenu() {
         <button class="btn tile" data-action="cup"><span>${esc(t('menu.houseCup'))}</span><small>${esc(t('menu.houseCupDesc'))}</small></button>
       </div>
       <button class="btn tile wide" data-action="multi"><span>${esc(t('menu.multi'))}</span><small>${esc(t('menu.multiDesc'))}</small></button>
-      ${soon('menu.propose', 4)}
+      <button class="btn tile wide" data-action="propose"><span>${esc(t('menu.propose'))}</span><small>${esc(t('menu.proposeDesc'))}</small></button>
     </div>
     <p class="footer-note">${esc(t('app.version'))}</p>`);
 
@@ -208,20 +213,33 @@ function showMenu() {
 async function showLevels() {
   const counts = {};
   try {
-    for (const lv of bank.LEVELS) counts[lv] = (await bank.loadLevel(lv)).length;
+    for (const lv of bank.LEVELS) {
+      counts[lv] = {};
+      for (const c of ALL_CATEGORY_KEYS()) counts[lv][c] = await bank.countInCategory(lv, c);
+    }
   } catch (e) {
     console.error(e);
     return showError('levels');
   }
-  const btn = (lv) => `
-    <button class="btn level-btn" data-action="start" data-level="${lv}">
+  // liczby w liście kategorii: suma ze wszystkich poziomów
+  const totals = Object.fromEntries(ALL_CATEGORY_KEYS().map((c) => [c, bank.LEVELS.reduce((s, lv) => s + counts[lv][c], 0)]));
+  if (!totals[state.category]) state.category = 'all';
+  const btn = (lv) => {
+    const n = counts[lv][state.category];
+    return `
+    <button class="btn level-btn" data-action="start" data-level="${lv}" ${n ? '' : 'disabled'}>
       <span class="row"><b>${esc(t('level.' + lv))}</b><span class="pts">${esc(t('level.pts', { n: LEVEL_POINTS[lv] }))}</span></span>
       <small>${esc(t('level.' + lv + 'Desc'))}</small>
-      <small>${esc(t('level.count', { n: counts[lv] }))}</small>
+      <small>${esc(t(state.category === 'all' ? 'level.count' : 'level.countCat', { n }))}${n && n < 10 ? ' · ' + esc(t('level.short', { n })) : ''}</small>
     </button>`;
+  };
   render(`
     ${topBar({ title: t('level.title'), back: 'menu' })}
+    <label class="field" style="margin-bottom:16px">${esc(t('category.label'))}
+      ${categorySelect('category', state.category, totals)}
+    </label>
     <div class="stack">${bank.LEVELS.map(btn).join('')}</div>`);
+  $('#category').addEventListener('change', (ev) => { state.category = ev.target.value; showLevels(); });
 }
 
 // ---------- rozgrywka ----------
@@ -230,7 +248,7 @@ async function startGame(level) {
   loading();
   try {
     state.saveFailed = false;
-    state.game = await solo.createSoloGame({ nick: state.profile.nick, house: state.profile.house, level });
+    state.game = await solo.createSoloGame({ nick: state.profile.nick, house: state.profile.house, level, category: state.category });
     await showQuestion();
   } catch (e) {
     console.error(e);
@@ -275,9 +293,12 @@ async function showQuestion() {
       <p class="q">${esc(q.question)}</p>
       ${q.type === 'multi' ? `<p class="note">${esc(t('game.multi'))}</p>` : ''}
     </article>
+    <div id="hint-slot">${solo.hintActive(g) ? hintPanel(q.hint, t('hint.half')) : ''}</div>
     <label class="field">${esc(t('game.answerLabel'))}
       <textarea id="answer" placeholder="${esc(t('game.placeholder'))}" autocomplete="off" autocapitalize="sentences" spellcheck="false"></textarea>
     </label>
+    ${voiceControl('answer')}
+    ${solo.hintAvailable(g) && q.hint ? `<button class="btn hint-btn" data-action="hint">${esc(t('hint.button'))}<small>${esc(t('hint.soloNote'))}</small></button>` : ''}
     <div class="actions">
       <button class="btn ghost" data-action="dont-know">${esc(t('game.dontKnow'))}</button>
       <button class="btn primary" data-action="check">${esc(t('game.check'))}</button>
@@ -291,7 +312,7 @@ async function showQuestion() {
 
 function checkAnswer(text) {
   state.answer = String(text || '').trim();
-  state.grade = solo.proposeGrade(state.question, state.answer);
+  state.grade = solo.proposeGrade(state.question, state.answer, solo.hintActive(state.game));
   state.proposal = state.grade; // automatyczna ocena = górna granica w trybie solo
   showResult();
 }
@@ -333,6 +354,7 @@ function showResult() {
       <h3>${esc(t('result.yourAnswer'))}</h3>
       <p>${state.answer ? esc(state.answer) : `<span class="muted">${esc(t('result.noAnswer'))}</span>`}</p>
     </div>
+    ${g.hintUsed ? `<p class="notice">${esc(t('hint.usedNote'))}</p>` : ''}
     ${gradeBlock}
     <div class="panel">
       <h3>${esc(t('result.explanation'))}</h3>
@@ -347,14 +369,14 @@ function updatePoints() {
 }
 
 function setVerdict(v) {
-  state.grade = solo.gradeFromVerdict(state.question, v, false, state.proposal);
+  state.grade = solo.gradeFromVerdict(state.question, v, state.proposal.hintUsed, state.proposal);
   $$('.verdict button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.v === state.grade.verdict)));
   updatePoints();
 }
 
 function toggleItem() {
   const found = $$('.items input').map((i) => i.checked);
-  state.grade = solo.gradeFromFound(state.question, found, false, state.proposal);
+  state.grade = solo.gradeFromFound(state.question, found, state.proposal.hintUsed, state.proposal);
   updatePoints();
 }
 
@@ -552,6 +574,10 @@ function showSettings() {
       <button class="btn" data-action="edit-profile">${esc(t('settings.change'))}</button>
     </section>
     <section>
+      <h3>${esc(t('proposals.listTitle'))}</h3>
+      <button class="btn" data-action="proposals">${esc(t('proposals.openList'))}</button>
+    </section>
+    <section>
       <h3>${esc(t('settings.about'))}</h3>
       <p class="muted small">${esc(t('settings.aboutText'))}</p>
       <p class="muted small" style="margin-top:8px">${esc(t('app.version'))}</p>
@@ -563,6 +589,14 @@ function showSettings() {
 
 const actions = {
   ...multiUi.actions,
+  ...proposalsUi.actions,
+  'mic': (el) => toggleVoice(el),
+  'hint': async () => {
+    await solo.useHint(state.game);
+    $('#hint-slot').innerHTML = hintPanel(state.question.hint, t('hint.half'));
+    const b = $('[data-action=hint]');
+    if (b) b.remove();
+  },
   'restart': () => start(),
   'set-lang': (el) => setLang(el.dataset.lang),
   'pick-house': (el) => pickHouse(el),

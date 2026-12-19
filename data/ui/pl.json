@@ -2,7 +2,7 @@
   "app": {
     "name": "Wielki Quiz Czarodziejów",
     "tagline": "Dla tych, którzy znają siedem tomów na pamięć",
-    "version": "Wersja testowa · etap 3",
+    "version": "Wersja testowa · etap 4",
     "loading": "Wczytywanie…",
     "loadError": "Nie udało się wczytać danych. Sprawdź połączenie z internetem i spróbuj ponownie.",
     "retry": "Spróbuj ponownie",
@@ -56,7 +56,8 @@
     "readOnly": "Masz dostęp tylko do podglądu – Twoje wyniki nie trafią do rankingu. Poproś właściciela aplikacji o uprawnienia edytora.",
     "dbError": "Brak połączenia ze wspólną bazą wyników (kod: {code}). Wyniki zapisują się tylko na tym urządzeniu.",
     "dbRules": "Baza Firebase blokuje dostęp: opublikuj reguły z pliku firestore.rules w zakładce Security (Firestore), a potem odśwież stronę.",
-    "multiDesc": "Zadajecie sobie pytania na zmianę"
+    "multiDesc": "Zadajecie sobie pytania na zmianę",
+    "proposeDesc": "Twoje pytanie trafi na listę do sprawdzenia"
   },
   "level": {
     "title": "Wybierz poziom",
@@ -67,7 +68,9 @@
     "mediumDesc": "Siedem książek, szczegóły dla wytrawnych",
     "hardDesc": "Książki, teksty Rowling z Wizarding World i różnice książka–film",
     "pts": "{n} pkt za pytanie",
-    "count": "{n} pytań w bazie"
+    "count": "Pytań w bazie: {n}",
+    "countCat": "Pytań w tej kategorii: {n}",
+    "short": "runda będzie krótsza"
   },
   "game": {
     "progress": "Pytanie {n} z {total}",
@@ -197,7 +200,8 @@
     "draw": "Remis!",
     "drawNote": "Przy remisie nikt nie dostaje wygranej – punkty liczą się do rankingu i Pucharu Domów.",
     "savedNote": "Wynik trafił do rankingu gier wieloosobowych i do Pucharu Domów.",
-    "again": "Zagraj jeszcze raz (ci sami gracze)"
+    "again": "Zagraj jeszcze raz (ci sami gracze)",
+    "shortCat": "Pytań w tej kategorii na tym poziomie: {n} – runda może być krótsza niż 10 pytań na gracza."
   },
   "online": {
     "modeDesc": "Pokój z kodem, wyniki na żywo na każdym telefonie",
@@ -232,5 +236,57 @@
     "prev": "Poprzednia tura: {nick} +{p} pkt ({verdict})",
     "prevAnswer": "Odpowiedź: {a}",
     "newRoom": "Nowy pokój"
+  },
+  "category": {
+    "label": "Kategoria",
+    "all": "Wszystkie",
+    "topics": "Tematy",
+    "books": "Książki"
+  },
+  "hint": {
+    "title": "Pomoc Hermiony",
+    "button": "Pomoc Hermiony",
+    "forPlayer": "Pomoc Hermiony dla gracza {nick}",
+    "soloNote": "Raz na rundę · za to pytanie połowa punktów",
+    "multiNote": "Raz na grę dla każdego gracza · za to pytanie połowa punktów",
+    "half": "Za to pytanie dostaniesz połowę punktów.",
+    "halfFor": "{nick} dostanie za to pytanie połowę punktów.",
+    "usedNote": "Przy tym pytaniu użyto Pomocy Hermiony – liczy się połowa punktów."
+  },
+  "voice": {
+    "start": "Nagraj odpowiedź",
+    "listening": "Słucham… stuknij, aby zakończyć",
+    "denied": "Brak dostępu do mikrofonu. Zezwól na niego w ustawieniach przeglądarki.",
+    "noSpeech": "Nic nie usłyszałam – spróbuj jeszcze raz.",
+    "error": "Nie udało się rozpoznać mowy. Spróbuj ponownie albo wpisz odpowiedź.",
+    "unsupported": "Ta przeglądarka nie obsługuje nagrywania odpowiedzi. Wpisz ją albo użyj mikrofonu na klawiaturze telefonu."
+  },
+  "proposals": {
+    "title": "Zaproponuj pytanie",
+    "intro": "Propozycja nie trafi od razu do gry – zapisze się na liście, z której autorka wybierze pytania do kolejnej wersji.",
+    "question": "Treść pytania",
+    "questionPh": "Np. Jak nazywa się…",
+    "answer": "Odpowiedź",
+    "answerPh": "Odpowiedź wzorcowa",
+    "level": "Sugerowany poziom",
+    "category": "Kategoria",
+    "source": "Źródło",
+    "sourcePh": "Np. Czara Ognia, rozdz. 12 albo tekst z Wizarding World",
+    "lang": "Język pytania",
+    "send": "Wyślij propozycję",
+    "errQuestion": "Wpisz treść pytania (co najmniej 5 znaków).",
+    "errAnswer": "Wpisz odpowiedź.",
+    "errSave": "Nie udało się zapisać propozycji. Sprawdź połączenie i spróbuj ponownie.",
+    "thanks": "Dziękujemy!",
+    "thanksNote": "Propozycja trafiła na listę do sprawdzenia.",
+    "another": "Zaproponuj kolejne",
+    "listTitle": "Propozycje pytań",
+    "openList": "Lista propozycji i eksport",
+    "listNote": "Propozycji: {n}. Od najnowszej. Eksport zawiera wszystkie pola.",
+    "downloadCsv": "Pobierz CSV",
+    "downloadJson": "Pobierz JSON",
+    "copyCsv": "Kopiuj jako CSV",
+    "copyFailed": "Nie udało się skopiować",
+    "empty": "Na razie nie ma żadnych propozycji."
   }
 }

@@ -1,4 +1,4 @@
-# Wielki Quiz Czarodziejów — etap 2 (Firebase + GitHub Pages)
+# Wielki Quiz Czarodziejów — etap 4 (Firebase + GitHub Pages)
 
 Mobilny quiz dla fanów (PL/EN). Czysty HTML + CSS + JavaScript (moduły ES), bez kroku budowania —
 gotowy do opakowania w Capacitor (folder projektu = `webDir`).
@@ -29,9 +29,17 @@ js/
     questionBank.js      wczytywanie pytań, losowanie bez powtórzeń per nick
     matcher.js           automatyczne ocenianie (literówki, odmiana, synonimy, liczby)
     scoring.js           WSZYSTKIE zasady punktacji w jednym miejscu
-    soloGame.js          przebieg gry solo (stan = zwykły JSON → łatwa pauza w etapie 2)
+    soloGame.js          przebieg gry solo (stan = zwykły JSON → pauza i wznawianie), Pomoc Hermiony
+    multiGame.js         gra 2–3 osób: tury, ocenianie przez zadającego, zwycięzca/remis
+    onlineGame.js        pokoje z kodem: dołączanie, start, zatwierdzanie tur, prośba o pomoc
+  platform/
+    speech.js            zamiana mowy na tekst (przeglądarka: Web Speech API; natywnie: podmienić plik)
   ui/                    WYGLĄD
-    app.js               ekrany (show…) i obsługa przycisków (data-action)
+    app.js               ekrany solo, menu, rankingi, ustawienia; wspólna obsługa przycisków (data-action)
+    multiScreens.js      ekrany gry 2–3 osób (jeden telefon i osobne telefony)
+    proposalScreens.js   „Zaproponuj pytanie” i lista propozycji z eksportem CSV/JSON
+    voice.js             przycisk nagrywania odpowiedzi
+    common.js            wspólne elementy ekranów
     art.js               własne grafiki SVG (zamek, tarcze domów, ikony)
     dom.js               pomocnicze funkcje
 ```
@@ -71,7 +79,8 @@ z bazy jest oceniany jako poprawny, a typowe literówki i odmiany są tolerowane
 ```
 players/<nick>        sumy punktów solo (per poziom) i 2/3 graczy, punkty dla domów,
                       lista widzianych pytań (bez powtórzeń na każdym urządzeniu)
-games/<id>            stan gry; status "active" = niedokończona (lista do wznowienia)
+games/<id>            stan gry; status "lobby" (pokój online), "active" (niedokończona), "finished"
+proposals/<id>        propozycje pytań od graczy (tylko dopisywanie)
 locks/player-<nick>   krótkie blokady przy dopisywaniu punktów
 data/users/<konto>/profile   prywatna kopia nicku i domu (przywracana na nowym urządzeniu)
 ```

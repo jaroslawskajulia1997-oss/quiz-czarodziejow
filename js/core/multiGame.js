@@ -47,7 +47,8 @@ export async function buildMultiGame({ players, level, category = 'all', transpo
     participantIds: players.map((p) => repo.playerId(p.nick)),
     level,
     category,
-    players: players.map((p) => ({ nick: p.nick, house: p.house, score: 0 })),
+    players: players.map((p) => ({ nick: p.nick, house: p.house, score: 0, hintUsed: false })),
+    hintTurn: -1,
     turns,
     turnIndex: 0,
     results: [], // { turn, qid, answerer, asker, verdict, found, points, max }
@@ -65,9 +66,31 @@ export function isFinished(game) {
 }
 
 /** Ocena wystawiona przez zadającego (bez ograniczeń – ocenia drugi gracz). */
-export function gradeByAsker(question, { verdict, found }) {
-  if (question.type === 'multi') return gradeFromFound(question, found);
-  return gradeFromVerdict(question, verdict);
+export function gradeByAsker(question, { verdict, found }, hintUsed = false) {
+  if (question.type === 'multi') return gradeFromFound(question, found, hintUsed);
+  return gradeFromVerdict(question, verdict, hintUsed);
+}
+
+// ---------- Pomoc Hermiony: raz na grę dla każdego gracza, pytanie za połowę punktów ----------
+
+/** Czy odpowiadający w bieżącej turze może jeszcze poprosić o pomoc. */
+export function hintAvailable(game) {
+  const turn = currentTurn(game);
+  return !!turn && !game.players[turn.answerer].hintUsed && game.hintTurn !== game.turnIndex;
+}
+
+/** Czy w bieżącej turze podpowiedź jest odsłonięta. */
+export function hintActive(game) {
+  return game.hintTurn === game.turnIndex;
+}
+
+/** Odsłania podpowiedź w bieżącej turze (bez zapisu). Zwraca true, jeśli jest aktywna. */
+export function useHint(game) {
+  if (hintActive(game)) return true;
+  if (!hintAvailable(game)) return false;
+  game.players[currentTurn(game).answerer].hintUsed = true;
+  game.hintTurn = game.turnIndex;
+  return true;
 }
 
 /** Dopisuje ocenę bieżącej tury do stanu gry (bez zapisu). */
@@ -82,6 +105,7 @@ export function applyTurn(game, question, grade) {
     found: grade.found,
     points: grade.points,
     max: grade.max ?? maxPoints(question),
+    hintUsed: !!grade.hintUsed,
   });
   game.players.forEach((p, i) => {
     p.score = Math.round(game.results.filter((r) => r.answerer === i).reduce((s, r) => s + r.points, 0) * 10) / 10;

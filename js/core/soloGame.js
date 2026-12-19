@@ -26,9 +26,29 @@ export async function createSoloGame({ nick, house, level, category = 'all' }) {
     results: [],      // { id, answer, verdict, found, points, max, hintUsed }
     score: 0,
     status: 'active', // 'active' (w toku / wstrzymana) | 'finished'
+    hintQid: null,    // pytanie, przy którym użyto Pomocy Hermiony (raz na rundę)
   };
   await repo.saveGame(game);
   return game;
+}
+
+// ---------- Pomoc Hermiony: raz na rundę, pytanie z podpowiedzią daje połowę punktów ----------
+
+export function hintAvailable(game) {
+  return !game.hintQid;
+}
+
+/** Czy przy bieżącym pytaniu podpowiedź jest już odsłonięta. */
+export function hintActive(game) {
+  return !!game.hintQid && game.hintQid === currentQuestionId(game);
+}
+
+/** Odsłania podpowiedź do bieżącego pytania i zapisuje to w grze. */
+export async function useHint(game) {
+  if (!hintAvailable(game)) return hintActive(game);
+  game.hintQid = currentQuestionId(game);
+  try { await repo.saveGame(game); } catch (e) { console.warn(e); }
+  return true;
 }
 
 export function currentQuestionId(game) {
@@ -50,6 +70,7 @@ export function proposeGrade(question, answer, hintUsed = false) {
     found: null,
     points: scoreSingle(question.level, verdict, hintUsed),
     max: maxPoints(question),
+    hintUsed,
   };
 }
 
@@ -69,6 +90,7 @@ export function gradeFromFound(question, found, hintUsed = false, proposal = nul
     found: allowed,
     points: scoreMulti(question.level, count, allowed.length, hintUsed),
     max: maxPoints(question),
+    hintUsed,
   };
 }
 
@@ -78,7 +100,7 @@ export function gradeFromFound(question, found, hintUsed = false, proposal = nul
  */
 export function gradeFromVerdict(question, verdict, hintUsed = false, proposal = null) {
   const v = proposal && RANK[verdict] > RANK[proposal.verdict] ? proposal.verdict : verdict;
-  return { verdict: v, found: null, points: scoreSingle(question.level, v, hintUsed), max: maxPoints(question) };
+  return { verdict: v, found: null, points: scoreSingle(question.level, v, hintUsed), max: maxPoints(question), hintUsed };
 }
 
 /** Czy w trybie solo wolno wybrać daną ocenę (nie wyższą niż propozycja). */
@@ -91,7 +113,7 @@ export function verdictAllowed(proposal, verdict) {
  * Po ostatnim pytaniu dopisuje wynik do rankingu i Pucharu Domów.
  * Zwraca { saved: boolean } – false, gdy zapis w bazie się nie udał.
  */
-export async function commitAnswer(game, question, answer, grade, hintUsed = false) {
+export async function commitAnswer(game, question, answer, grade, hintUsed = grade.hintUsed || false) {
   game.results.push({
     id: question.id,
     answer,

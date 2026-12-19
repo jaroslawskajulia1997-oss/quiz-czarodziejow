@@ -26,7 +26,7 @@ export function playerIndex(game, nick) {
 }
 
 /** Zakłada pokój i zwraca jego dokument. */
-export async function createRoom({ host, size, level }) {
+export async function createRoom({ host, size, level, category = 'all' }) {
   let code = randomCode();
   for (let i = 0; i < 5 && (await repo.loadGame(code)); i++) code = randomCode();
   const room = {
@@ -39,7 +39,7 @@ export async function createRoom({ host, size, level }) {
     participantIds: [repo.playerId(host.nick)],
     size,
     level,
-    category: 'all',
+    category,
     players: [{ nick: host.nick, house: host.house, score: 0 }],
   };
   await repo.saveGame(room);
@@ -88,6 +88,7 @@ export async function startRoom(code) {
     id: code,
     players: room.players.map((p) => ({ nick: p.nick, house: p.house })),
     level: room.level,
+    category: room.category || 'all',
     transport: 'online',
     ownerNick: room.players[0].nick,
   });
@@ -110,4 +111,13 @@ export async function commitOnlineTurn(code, expectedTurn, question, grade) {
     await repo.recordMultiResult(updated, multi.winners(updated));
   }
   return updated;
+}
+
+/** Odpowiadający (albo zadający) prosi o Pomoc Hermiony w bieżącej turze. */
+export async function requestHint(code, expectedTurn) {
+  return repo.transformGame(code, (data) => {
+    if (!data || data.status !== 'active' || data.turnIndex !== expectedTurn) return data;
+    multi.useHint(data);
+    return data;
+  });
 }

@@ -63,7 +63,7 @@ function shuffle(arr) {
   return a;
 }
 
-function matchesCategory(q, category) {
+export function matchesCategory(q, category) {
   if (!category || category === 'all') return true;
   if (category.startsWith('book')) return q.book === Number(category.slice(4));
   return q.category === category;
@@ -94,4 +94,9 @@ export async function drawQuestionIds({ level, category = 'all', count = 10, see
   }
   for (const id of ids) seenSet.add(id);
   return { ids, seen: [...seenSet] };
+}
+
+/** Liczba pytań poziomu w danej kategorii ('all', temat albo 'book1'…'book7'). */
+export async function countInCategory(level, category) {
+  return (await loadLevel(level)).filter((q) => matchesCategory(q, category)).length;
 }

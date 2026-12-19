@@ -350,3 +350,26 @@ ul.plain { list-style: none; margin: 0; padding: 0; }
 .icon-btn.small { width: 44px; height: 44px; font-size: 22px; }
 .prev { margin: 0 0 14px; padding: 10px 14px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); }
 .code-box .btn { margin: 0 auto; }
+
+/* ===== Etap 4: kategorie, Pomoc Hermiony, głos, propozycje ===== */
+.select {
+  width: 100%; min-height: 52px; padding: 12px 14px; font: 17px var(--font-body);
+  color: var(--ink); background: var(--bg-2); border: 1px solid var(--line); border-radius: 12px;
+}
+.hint-btn {
+  flex-direction: column; gap: 2px; margin-top: 12px; min-height: 66px;
+  border-color: #b48ad8; background: color-mix(in srgb, #b48ad8 14%, var(--card));
+}
+.hint-btn small { font-weight: 400; font-size: 14px; color: var(--muted); }
+.panel.hint { border-color: #b48ad8; background: color-mix(in srgb, #b48ad8 12%, var(--card)); }
+.panel.hint h3 { color: #d7bff0; }
+.voice { margin-top: 10px; }
+.mic { gap: 10px; min-height: 52px; }
+.mic.listening { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 18%, var(--card)); }
+.voice-msg:empty { display: none; }
+.voice-msg, .voice-note { margin-top: 6px; }
+.export-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; }
+.export-row .btn { min-height: 48px; font-size: 15px; }
+.proposal .pq { font-weight: 700; margin: 6px 0; }
+.proposal p + p { margin-top: 4px; }
+.btn + .scoreboard, .hand + .scoreboard { margin-top: 16px; }

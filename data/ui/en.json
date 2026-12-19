@@ -2,7 +2,7 @@
   "app": {
     "name": "The Great Wizarding Quiz",
     "tagline": "For those who know all seven books by heart",
-    "version": "Test version · stage 3",
+    "version": "Test version · stage 4",
     "loading": "Loading…",
     "loadError": "Couldn't load the data. Check your internet connection and try again.",
     "retry": "Try again",
@@ -56,7 +56,8 @@
     "readOnly": "You have view-only access – your scores won't reach the leaderboards. Ask the app's owner for editor access.",
     "dbError": "Can't reach the shared score database (code: {code}). Scores are saved on this device only.",
     "dbRules": "Firebase is blocking access: publish the rules from firestore.rules in Firestore → Security, then reload the page.",
-    "multiDesc": "Take turns asking each other"
+    "multiDesc": "Take turns asking each other",
+    "proposeDesc": "Your question goes on a list for review"
   },
   "level": {
     "title": "Choose a level",
@@ -67,7 +68,9 @@
     "mediumDesc": "The seven books, details for true fans",
     "hardDesc": "Books, Rowling's Wizarding World writing and book vs film",
     "pts": "{n} pt per question",
-    "count": "{n} questions in the bank"
+    "count": "Questions in the bank: {n}",
+    "countCat": "Questions in this category: {n}",
+    "short": "the round will be shorter"
   },
   "game": {
     "progress": "Question {n} of {total}",
@@ -197,7 +200,8 @@
     "draw": "It's a draw!",
     "drawNote": "In a draw nobody gets a win – the points still count for the leaderboard and the House Cup.",
     "savedNote": "The result went to the multiplayer leaderboard and the House Cup.",
-    "again": "Play again (same players)"
+    "again": "Play again (same players)",
+    "shortCat": "Questions in this category at this level: {n} – the round may be shorter than 10 per player."
   },
   "online": {
     "modeDesc": "A room with a code, live scores on every phone",
@@ -232,5 +236,57 @@
     "prev": "Last turn: {nick} +{p} pts ({verdict})",
     "prevAnswer": "Answer: {a}",
     "newRoom": "New room"
+  },
+  "category": {
+    "label": "Category",
+    "all": "All",
+    "topics": "Topics",
+    "books": "Books"
+  },
+  "hint": {
+    "title": "Hermione's Help",
+    "button": "Hermione's Help",
+    "forPlayer": "Hermione's Help for {nick}",
+    "soloNote": "Once per round · this question scores half points",
+    "multiNote": "Once per game for each player · this question scores half points",
+    "half": "This question will score half points.",
+    "halfFor": "{nick} will get half points for this question.",
+    "usedNote": "Hermione's Help was used on this question – it scores half points."
+  },
+  "voice": {
+    "start": "Record your answer",
+    "listening": "Listening… tap to finish",
+    "denied": "No microphone access. Allow it in your browser settings.",
+    "noSpeech": "I didn't hear anything – try again.",
+    "error": "Couldn't recognise the speech. Try again or type your answer.",
+    "unsupported": "This browser can't record answers. Type it, or use the microphone on your phone's keyboard."
+  },
+  "proposals": {
+    "title": "Suggest a question",
+    "intro": "Suggestions don't go straight into the game – they're saved on a list from which the author will pick questions for the next version.",
+    "question": "Question",
+    "questionPh": "E.g. What is the name of…",
+    "answer": "Answer",
+    "answerPh": "Model answer",
+    "level": "Suggested level",
+    "category": "Category",
+    "source": "Source",
+    "sourcePh": "E.g. Goblet of Fire, ch. 12 or a Wizarding World piece",
+    "lang": "Question language",
+    "send": "Send suggestion",
+    "errQuestion": "Enter the question (at least 5 characters).",
+    "errAnswer": "Enter the answer.",
+    "errSave": "Couldn't save the suggestion. Check your connection and try again.",
+    "thanks": "Thank you!",
+    "thanksNote": "Your suggestion is on the list for review.",
+    "another": "Suggest another",
+    "listTitle": "Question suggestions",
+    "openList": "Suggestion list and export",
+    "listNote": "Suggestions: {n}. Newest first. The export includes every field.",
+    "downloadCsv": "Download CSV",
+    "downloadJson": "Download JSON",
+    "copyCsv": "Copy as CSV",
+    "copyFailed": "Couldn't copy",
+    "empty": "No suggestions yet."
   }
 }

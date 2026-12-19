@@ -13,7 +13,7 @@ import { storage } from '../core/storage.js';
 import { LEVEL_POINTS, maxPoints, QUESTIONS_PER_ROUND } from '../core/scoring.js';
 import { esc, $, $$ } from './dom.js';
 import { crest, HOUSE_COLORS } from './art.js';
-import { render, topBar, showError, loading, categoryLabel } from './common.js';
+import { render, topBar, showError, loading, categoryLabel, categorySelect, ALL_CATEGORY_KEYS, hintPanel } from './common.js';
 
 let app = null; // { getProfile, showMenu, showRankings } – przekazywane z app.js
 
@@ -24,7 +24,9 @@ const ms = {
   question: null,
   grade: null,
   saveFailed: false,
-  room: null,      // gra online: { code, unsub, doc, key, timer }
+  room: null,      // gra online: { code, unsub, doc, key, timer, question, hintShown }
+  hintActive: false, // czy w bieżącej turze odsłonięto Pomoc Hermiony (połowa punktów)
+  counts: null,    // liczba pytań: counts[poziom][kategoria]
 };
 
 export function init(appApi) {
@@ -40,15 +42,24 @@ export async function showSetup() {
   const me = app.getProfile();
   ms.recent = (await storage.get('recentPlayers', [])).filter((p) => profiles.nickKey(p.nick) !== profiles.nickKey(me.nick));
   if (!ms.draft) {
-    ms.draft = { mode: 'local', count: 2, level: 'easy', code: '', players: [{ nick: me.nick, house: me.house }, { nick: '', house: '' }, { nick: '', house: '' }] };
+    ms.draft = { mode: 'local', count: 2, level: 'easy', category: 'all', code: '', players: [{ nick: me.nick, house: me.house }, { nick: '', house: '' }, { nick: '', house: '' }] };
   }
   ms.draft.players[0] = { nick: me.nick, house: me.house };
+  if (!ms.counts) {
+    ms.counts = {};
+    for (const lv of bank.LEVELS) {
+      ms.counts[lv] = {};
+      for (const c of ALL_CATEGORY_KEYS()) ms.counts[lv][c] = await bank.countInCategory(lv, c);
+    }
+  }
   renderSetup();
 }
 
 function syncDraft() {
   const codeInput = $('#m-code');
   if (codeInput) ms.draft.code = codeInput.value;
+  const cat = $('#m-category');
+  if (cat) ms.draft.category = cat.value;
   for (let i = 1; i < 3; i++) {
     const input = $(`#m-nick-${i}`);
     if (input) ms.draft.players[i].nick = input.value;
@@ -57,6 +68,7 @@ function syncDraft() {
 
 function renderSetup(error = '') {
   const d = ms.draft;
+  if (ms.counts && !ms.counts[d.level][d.category]) d.category = 'all';
   const seg = (action, value, current, label) =>
     `<button class="btn" data-action="${action}" data-v="${value}" aria-pressed="${current === value}">${esc(label)}</button>`;
   const housePicker = (i) => `
@@ -94,6 +106,11 @@ function renderSetup(error = '') {
       <h3>${esc(t('multi.level'))}</h3>
       <div class="seg three">${bank.LEVELS.map((lv) => seg('m-level', lv, d.level, t('level.' + lv))).join('')}</div>
       <p class="muted small" style="margin-top:6px">${esc(t('level.pts', { n: LEVEL_POINTS[d.level] }))}</p>
+      <label class="field" style="margin-top:12px">${esc(t('category.label'))}
+        ${categorySelect('m-category', d.category, ms.counts ? ms.counts[d.level] : null)}
+      </label>
+      ${ms.counts && ms.counts[d.level][d.category] < QUESTIONS_PER_ROUND * d.count
+        ? `<p class="muted small" style="margin-top:6px">${esc(t('multi.shortCat', { n: ms.counts[d.level][d.category] }))}</p>` : ''}
     </section>
     ${d.mode === 'local' ? `
     <section>
@@ -115,6 +132,12 @@ function renderSetup(error = '') {
       <p class="muted small">${esc(t('online.joinNote', { nick: d.players[0].nick }))}</p>
     </section>
     <p class="form-error" id="m-error" role="alert">${esc(error)}</p>`}`);
+  bindSetup();
+}
+
+function bindSetup() {
+  const cat = $('#m-category');
+  if (cat) cat.addEventListener('change', () => { syncDraft(); renderSetup(); });
 }
 
 function validate() {
@@ -126,11 +149,11 @@ function validate() {
   return { players };
 }
 
-async function startGame(players, level) {
+async function startGame(players, level, category = ms.draft ? ms.draft.category : 'all') {
   loading();
   try {
     ms.saveFailed = false;
-    ms.game = await multi.createMultiGame({ players, level, ownerNick: app.getProfile().nick });
+    ms.game = await multi.createMultiGame({ players, level, category, ownerNick: app.getProfile().nick });
     // zapamiętaj współgraczy na tym urządzeniu
     const me = profiles.nickKey(app.getProfile().nick);
     const others = players.filter((p) => profiles.nickKey(p.nick) !== me);
@@ -185,16 +208,24 @@ async function showAsk() {
   const turn = multi.currentTurn(g);
   const q = bank.localize(await bank.findQuestion(g.level, turn.qid), lang());
   ms.question = q;
-  ms.grade = q.type === 'multi' ? multi.gradeByAsker(q, { found: q.items.map(() => false) }) : null;
+  ms.grade = q.type === 'multi' ? multi.gradeByAsker(q, { found: q.items.map(() => false) }, multi.hintActive(g)) : null;
   const answerer = g.players[turn.answerer];
+  ms.hintActive = multi.hintActive(g);
   render(`
     <div class="hud">
       <span class="progress">${esc(t('multi.turn', { n: g.turnIndex + 1, total: g.turns.length }))}</span>
-    </div>` + askBody(q, answerer, 'm-confirm'));
+    </div>` + askBody(q, answerer, 'm-confirm', { active: ms.hintActive, available: multi.hintAvailable(g), action: 'm-hint' }));
 }
 
 /** Ekran zadającego: pytanie, odpowiedź wzorcowa, ocenianie (wspólny dla jednego i wielu telefonów). */
-function askBody(q, answerer, confirmAction) {
+function hintBlock(q, answerer, hint, forAsker) {
+  if (!q.hint) return '<div id="hint-slot"></div>';
+  if (hint.active) return `<div id="hint-slot">${hintPanel(q.hint, t('hint.halfFor', { nick: answerer.nick }))}</div>`;
+  if (!hint.available) return '<div id="hint-slot"></div>';
+  return `<div id="hint-slot"><button class="btn hint-btn" data-action="${hint.action}">${esc(t(forAsker ? 'hint.forPlayer' : 'hint.button', { nick: answerer.nick }))}<small>${esc(t('hint.multiNote'))}</small></button></div>`;
+}
+
+function askBody(q, answerer, confirmAction, hint = { active: false, available: false }) {
   const gradeBlock = q.type === 'multi'
     ? `<div class="panel model">
          <h3>${esc(t('result.model'))}</h3>
@@ -223,6 +254,7 @@ function askBody(q, answerer, confirmAction) {
       ${q.type === 'multi' ? `<p class="note">${esc(t('game.multi'))}</p>` : ''}
     </article>
     <p class="muted small" style="margin:-4px 0 14px">${esc(t('multi.readAloud', { nick: answerer.nick }))}</p>
+    ${hintBlock(q, answerer, hint, true)}
     ${gradeBlock}
     <div class="panel">
       <h3>${esc(t('result.explanation'))}</h3>
@@ -233,6 +265,24 @@ function askBody(q, answerer, confirmAction) {
     <button class="btn primary" data-action="${confirmAction}">${esc(t('multi.confirm'))}</button>`;
 }
 
+function revealHint(q, answerer) {
+  const slot = $('#hint-slot');
+  if (slot) slot.innerHTML = hintPanel(q.hint, t('hint.halfFor', { nick: answerer.nick }));
+  ms.hintActive = true;
+  if (ms.grade) {
+    ms.grade = multi.gradeByAsker(q, { verdict: ms.grade.verdict, found: ms.grade.found }, true);
+    const pts = $('#pts');
+    if (pts && (q.type === 'multi' || $('.verdict [aria-pressed=true]'))) pts.textContent = t('result.points', { p: formatPoints(ms.grade.points) });
+  }
+}
+
+async function useHintLocal() {
+  const g = ms.game;
+  if (!multi.useHint(g)) return;
+  try { await repo.saveGame(g); } catch (e) { console.warn(e); }
+  revealHint(ms.question, g.players[multi.currentTurn(g).answerer]);
+}
+
 function updatePts() {
   $('#pts').textContent = t('result.points', { p: formatPoints(ms.grade.points) });
   const err = $('#m-grade-error');
@@ -240,13 +290,13 @@ function updatePts() {
 }
 
 function setVerdict(v) {
-  ms.grade = multi.gradeByAsker(ms.question, { verdict: v });
+  ms.grade = multi.gradeByAsker(ms.question, { verdict: v }, ms.hintActive);
   $$('.verdict button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.v === v)));
   updatePts();
 }
 
 function toggleItem() {
-  ms.grade = multi.gradeByAsker(ms.question, { found: $$('.items input').map((i) => i.checked) });
+  ms.grade = multi.gradeByAsker(ms.question, { found: $$('.items input').map((i) => i.checked) }, ms.hintActive);
   updatePts();
 }
 
@@ -332,7 +382,14 @@ function onRoom(doc) {
   const me = online.playerIndex(doc, app.getProfile().nick);
   if (doc.status === 'lobby') { room.key = null; renderLobby(doc, me); return; }
   const key = doc.status === 'finished' ? 'finished' : 'turn:' + doc.turnIndex;
-  if (key === room.key) return; // ta sama tura – nie rysujemy od nowa (nie kasujemy oceniania)
+  if (key === room.key) {
+    // ta sama tura – nie rysujemy od nowa (nie kasujemy oceniania); najwyżej odsłaniamy podpowiedź
+    if (doc.status === 'active' && multi.hintActive(doc) && !room.hintShown && room.question) {
+      room.hintShown = true;
+      revealHint(room.question, doc.players[multi.currentTurn(doc).answerer]);
+    }
+    return;
+  }
   room.key = key;
   if (doc.status === 'finished') {
     ms.game = doc;
@@ -375,6 +432,10 @@ async function renderOnlineTurn(doc, me) {
   const turn = multi.currentTurn(doc);
   const q = bank.localize(await bank.findQuestion(doc.level, turn.qid), lang());
   if (!ms.room || ms.room.doc !== doc) return; // w międzyczasie przyszła nowsza wersja
+  ms.room.question = q;
+  ms.room.hintShown = multi.hintActive(doc);
+  ms.hintActive = ms.room.hintShown;
+  const hint = { active: ms.hintActive, available: multi.hintAvailable(doc), action: 'm-online-hint' };
   const asker = doc.players[turn.asker];
   const answerer = doc.players[turn.answerer];
 
@@ -395,8 +456,8 @@ async function renderOnlineTurn(doc, me) {
   if (me === turn.asker) {
     ms.game = doc;
     ms.question = q;
-    ms.grade = q.type === 'multi' ? multi.gradeByAsker(q, { found: q.items.map(() => false) }) : null;
-    render(hud + prev + askBody(q, answerer, 'm-online-confirm') + scoreboard(doc));
+    ms.grade = q.type === 'multi' ? multi.gradeByAsker(q, { found: q.items.map(() => false) }, ms.hintActive) : null;
+    render(hud + prev + askBody(q, answerer, 'm-online-confirm', hint) + scoreboard(doc));
     return;
   }
   const role = me === turn.answerer
@@ -413,6 +474,7 @@ async function renderOnlineTurn(doc, me) {
       <p class="q">${esc(q.question)}</p>
       ${q.type === 'multi' ? `<p class="note">${esc(t('game.multi'))}</p>` : ''}
     </article>
+    ${me === turn.answerer ? hintBlock(q, answerer, hint, false) : `<div id="hint-slot">${hint.active && q.hint ? hintPanel(q.hint, t('hint.halfFor', { nick: answerer.nick })) : ''}</div>`}
     <p class="muted small" style="margin:-4px 0 14px;text-align:center">${esc(t('online.waitGrade', { nick: asker.nick }))}</p>
     ${scoreboard(doc)}`);
 }
@@ -438,7 +500,7 @@ async function createRoom() {
   syncDraft();
   loading();
   try {
-    const room = await online.createRoom({ host: app.getProfile(), size: ms.draft.count, level: ms.draft.level });
+    const room = await online.createRoom({ host: app.getProfile(), size: ms.draft.count, level: ms.draft.level, category: ms.draft.category });
     openRoom(room.id);
   } catch (e) {
     console.error(e);
@@ -512,7 +574,14 @@ export const actions = {
     try { await online.startRoom(ms.room.code); } catch (e) { console.error(e); el.disabled = false; $('#m-error').textContent = t('online.waitFull'); }
   },
   'm-online-confirm': () => confirmOnline(),
+  'm-hint': () => useHintLocal(),
+  'm-online-hint': async (el) => {
+    el.disabled = true;
+    const room = ms.room;
+    const updated = await online.requestHint(room.code, room.doc.turnIndex);
+    if (ms.room === room && updated) { room.doc = updated; onRoom(updated); }
+  },
   'm-leave': () => { leave(); app.showMenu(); },
   'm-new-room': () => { leave(); ms.draft = null; return showSetup().then(() => { ms.draft.mode = 'online'; renderSetup(); }); },
-  'm-again': () => startGame(ms.game.players.map((p) => ({ nick: p.nick, house: p.house })), ms.game.level),
+  'm-again': () => startGame(ms.game.players.map((p) => ({ nick: p.nick, house: p.house })), ms.game.level, ms.game.category || 'all'),
 };

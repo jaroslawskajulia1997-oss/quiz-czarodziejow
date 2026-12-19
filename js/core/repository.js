@@ -194,6 +194,32 @@ export async function recordMultiResult(game, winnerIndexes) {
   await saveGame(game);
 }
 
+// ---------- propozycje pytań od graczy ----------
+
+/** Zapisuje propozycję pytania na liście do sprawdzenia (nie trafia od razu do gry). */
+export async function addProposal(p) {
+  const id = 'p' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  const doc = {
+    id,
+    question: String(p.question).trim().slice(0, 500),
+    answer: String(p.answer).trim().slice(0, 500),
+    level: p.level,
+    category: p.category,
+    source: String(p.source || '').trim().slice(0, 300),
+    lang: p.lang,
+    nick: p.nick,
+    house: p.house,
+    createdAt: new Date().toISOString(),
+  };
+  await getBackend().set(`proposals/${id}`, doc);
+  return doc;
+}
+
+export async function listProposals() {
+  const rows = await getBackend().query('proposals');
+  return rows.map((r) => r.data).sort((a, b) => String(b.createdAt).localeCompare(String(a.createdAt)));
+}
+
 /** Suma punktów każdego domu (Puchar Domów). */
 export function houseTotals(players) {
   const totals = Object.fromEntries(HOUSES.map((h) => [h, 0]));
