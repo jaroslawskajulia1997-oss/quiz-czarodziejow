@@ -2041,6 +2041,741 @@
     "explanation": "Molly Weasley treats Harry like a son. In the Battle of Hogwarts she defeated Bellatrix Lestrange.",
     "source": "Chamber of Secrets, ch. 3; Deathly Hallows, ch. 36"
    }
+  },
+  {
+   "id": "e075",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Jak ma na imię wuj Harry'ego?",
+    "answer": "Vernon",
+    "accept": [
+     "Vernon Dursley"
+    ],
+    "hint": "Duży, prawie bez szyi, z gęstymi wąsami.",
+    "explanation": "Vernon Dursley najbardziej bał się, że sąsiedzi dowiedzą się o czarodziejach w rodzinie. Palił listy z Hogwartu i uciekł z rodziną na skałę w morzu.",
+    "source": "Kamień Filozoficzny, rozdz. 1 i 3"
+   },
+   "en": {
+    "question": "What is the name of Harry's uncle?",
+    "answer": "Vernon",
+    "accept": [
+     "Vernon Dursley"
+    ],
+    "hint": "Big, hardly any neck, and a large moustache.",
+    "explanation": "Vernon Dursley's greatest fear was the neighbours finding out about wizards in the family. He burned the Hogwarts letters and fled to a rock in the sea.",
+    "source": "Philosopher's Stone, ch. 1 and 3"
+   }
+  },
+  {
+   "id": "e076",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Co produkuje firma Grunnings, którą kieruje wuj Vernon?",
+    "answer": "Świdry",
+    "accept": [
+     "świdry",
+     "wiertła",
+     "drills"
+    ],
+    "hint": "Narzędzia do robienia otworów.",
+    "explanation": "Vernon był dyrektorem firmy produkującej świdry – to jedno z pierwszych zdań o Dursleyach w całej serii.",
+    "source": "Kamień Filozoficzny, rozdz. 1"
+   },
+   "en": {
+    "question": "What does Grunnings, the firm Uncle Vernon runs, make?",
+    "answer": "Drills",
+    "accept": [
+     "drills"
+    ],
+    "hint": "Tools for making holes.",
+    "explanation": "Vernon was director of a firm that made drills – one of the very first facts we learn about the Dursleys.",
+    "source": "Philosopher's Stone, ch. 1"
+   }
+  },
+  {
+   "id": "e077",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Ile lat miał Harry, gdy zginęli jego rodzice?",
+    "answer": "Rok",
+    "accept": [
+     "1",
+     "roczek",
+     "jeden rok",
+     "rok"
+    ],
+    "hint": "Był jeszcze niemowlęciem.",
+    "explanation": "Voldemort przyszedł do Doliny Godryka, gdy Harry miał około roku. Hagrid przywiózł go potem na Privet Drive.",
+    "source": "Kamień Filozoficzny, rozdz. 1 i 4"
+   },
+   "en": {
+    "question": "How old was Harry when his parents were killed?",
+    "answer": "One year old",
+    "accept": [
+     "1",
+     "one",
+     "a year"
+    ],
+    "hint": "He was still a baby.",
+    "explanation": "Voldemort came to Godric's Hollow when Harry was about a year old. Hagrid then brought him to Privet Drive.",
+    "source": "Philosopher's Stone, ch. 1 and 4"
+   }
+  },
+  {
+   "id": "e078",
+   "type": "single",
+   "category": "places",
+   "book": 1,
+   "pl": {
+    "question": "Jak nazywa się las przy Hogwarcie, do którego uczniom nie wolno wchodzić?",
+    "answer": "Zakazany Las",
+    "accept": [
+     "Zakazany",
+     "las",
+     "Forbidden Forest"
+    ],
+    "hint": "Nazwa mówi wszystko.",
+    "explanation": "Dumbledore co roku przypomina o zakazie. Mieszkają tam centaury, jednorożce i akromantule.",
+    "source": "Kamień Filozoficzny, rozdz. 7 i 15"
+   },
+   "en": {
+    "question": "What is the forest by Hogwarts that students mustn't enter?",
+    "answer": "The Forbidden Forest",
+    "accept": [
+     "Forbidden Forest",
+     "forest"
+    ],
+    "hint": "The name says it all.",
+    "explanation": "Dumbledore repeats the ban every year. Centaurs, unicorns and Acromantulas live there.",
+    "source": "Philosopher's Stone, ch. 7 and 15"
+   }
+  },
+  {
+   "id": "e079",
+   "type": "single",
+   "category": "quidditch",
+   "book": 5,
+   "pl": {
+    "question": "Na jakiej pozycji gra Ron w drużynie Gryffindoru?",
+    "answer": "Obrońca",
+    "accept": [
+     "obrońcy",
+     "obronca",
+     "bramkarz",
+     "Keeper"
+    ],
+    "hint": "Pilnuje trzech obręczy.",
+    "explanation": "Ron dostał się do drużyny na piątym roku. Ślizgoni śpiewali o nim złośliwą piosenkę, ale w finale bronił świetnie.",
+    "source": "Zakon Feniksa, rozdz. 13, 19 i 30"
+   },
+   "en": {
+    "question": "What position does Ron play on the Gryffindor team?",
+    "answer": "Keeper",
+    "accept": [],
+    "hint": "He guards the three hoops.",
+    "explanation": "Ron made the team in fifth year. The Slytherins sang a nasty song about him, but he played brilliantly in the final.",
+    "source": "Order of the Phoenix, ch. 13, 19 and 30"
+   }
+  },
+  {
+   "id": "e080",
+   "type": "single",
+   "category": "quidditch",
+   "book": 1,
+   "pl": {
+    "question": "Na jakiej pozycji grają Fred i George?",
+    "answer": "Pałkarze",
+    "accept": [
+     "pałkarz",
+     "pałkarzami",
+     "Beaters"
+    ],
+    "hint": "Mają pałki i odbijają tłuczki.",
+    "explanation": "Bliźniacy chronią zawodników swojej drużyny przed tłuczkami i kierują je w przeciwników.",
+    "source": "Kamień Filozoficzny, rozdz. 10–11"
+   },
+   "en": {
+    "question": "What position do Fred and George play?",
+    "answer": "Beaters",
+    "accept": [
+     "beater"
+    ],
+    "hint": "They carry bats and hit the Bludgers.",
+    "explanation": "The twins protect their teammates from the Bludgers and aim them at the opposing team.",
+    "source": "Philosopher's Stone, ch. 10–11"
+   }
+  },
+  {
+   "id": "e081",
+   "type": "single",
+   "category": "creatures",
+   "book": 3,
+   "pl": {
+    "question": "Na jakim stworzeniu polecieli Harry i Hermiona, żeby uwolnić Syriusza z wieży?",
+    "answer": "Na Hardodziobie",
+    "accept": [
+     "Hardodziób",
+     "hipogryf",
+     "hipogryfie",
+     "Buckbeak"
+    ],
+    "hint": "Dopiero co uratowali go przed egzekucją.",
+    "explanation": "Harry i Hermiona podlecieli na hipogryfie do okna, za którym zamknięto Syriusza. Syriusz odleciał na nim na wolność.",
+    "source": "Więzień Azkabanu, rozdz. 21"
+   },
+   "en": {
+    "question": "What creature did Harry and Hermione fly on to free Sirius from the tower?",
+    "answer": "Buckbeak",
+    "accept": [
+     "hippogriff"
+    ],
+    "hint": "They'd just saved him from execution.",
+    "explanation": "Harry and Hermione flew the hippogriff up to the window where Sirius was locked up. Sirius escaped on him.",
+    "source": "Prisoner of Azkaban, ch. 21"
+   }
+  },
+  {
+   "id": "e082",
+   "type": "single",
+   "category": "places",
+   "book": 4,
+   "pl": {
+    "question": "Jak nazywa się francuska szkoła magii, z której przyjechała Fleur Delacour?",
+    "answer": "Beauxbatons",
+    "accept": [
+     "Beauxbaton",
+     "Boubaton"
+    ],
+    "hint": "Uczniowie przylecieli ogromnym powozem ciągniętym przez skrzydlate konie.",
+    "explanation": "Akademia Magii Beauxbatons przyleciała do Hogwartu błękitnym powozem. Jej dyrektorką była Madame Maxime.",
+    "source": "Czara Ognia, rozdz. 15"
+   },
+   "en": {
+    "question": "What is the French wizarding school Fleur Delacour came from?",
+    "answer": "Beauxbatons",
+    "accept": [
+     "Beauxbaton"
+    ],
+    "hint": "Its students flew in on a huge carriage pulled by winged horses.",
+    "explanation": "Beauxbatons Academy arrived in a powder-blue carriage. Its headmistress was Madame Maxime.",
+    "source": "Goblet of Fire, ch. 15"
+   }
+  },
+  {
+   "id": "e083",
+   "type": "single",
+   "category": "quidditch",
+   "book": 1,
+   "pl": {
+    "question": "Co Harry prawie połknął, zdobywając zwycięstwo w swoim pierwszym meczu?",
+    "answer": "Złotego znicza",
+    "accept": [
+     "znicz",
+     "znicza",
+     "Snitch"
+    ],
+    "hint": "Złapał go ustami, a nie ręką.",
+    "explanation": "Harry spadł z miotły na czworaka, zakaszlał – i coś złotego wypadło mu na dłoń. Gryffindor wygrał.",
+    "source": "Kamień Filozoficzny, rozdz. 11"
+   },
+   "en": {
+    "question": "What did Harry almost swallow when winning his first match?",
+    "answer": "The Golden Snitch",
+    "accept": [
+     "snitch"
+    ],
+    "hint": "He caught it in his mouth, not his hand.",
+    "explanation": "Harry hit the ground on all fours, coughed – and something gold fell into his hand. Gryffindor won.",
+    "source": "Philosopher's Stone, ch. 11"
+   }
+  },
+  {
+   "id": "e084",
+   "type": "single",
+   "category": "spells",
+   "book": 4,
+   "pl": {
+    "question": "Jakim zaklęciem tworzy się niewidzialną tarczę, która odbija uroki?",
+    "answer": "Protego",
+    "accept": [],
+    "hint": "Harry ćwiczył je przed trzecim zadaniem Turnieju.",
+    "explanation": "Zaklęcie tarczy Harry opanował, przygotowując się do labiryntu. W piątym tomie uczył go Gwardię Dumbledore'a.",
+    "source": "Czara Ognia, rozdz. 31"
+   },
+   "en": {
+    "question": "Which spell creates an invisible shield that deflects jinxes?",
+    "answer": "Protego",
+    "accept": [],
+    "hint": "Harry practised it before the third Triwizard task.",
+    "explanation": "Harry mastered the Shield Charm preparing for the maze. In book five he taught it to Dumbledore's Army.",
+    "source": "Goblet of Fire, ch. 31"
+   }
+  },
+  {
+   "id": "e085",
+   "type": "single",
+   "category": "spells",
+   "book": 2,
+   "pl": {
+    "question": "Jakim zaklęciem wymazuje się komuś pamięć?",
+    "answer": "Obliviate",
+    "accept": [
+     "Obliwiate"
+    ],
+    "hint": "Lockhart używał go, żeby przypisywać sobie cudze zasługi.",
+    "explanation": "Lockhart próbował rzucić je na Harry'ego i Rona złamaną różdżką Rona – zaklęcie odbiło się i to on stracił pamięć.",
+    "source": "Komnata Tajemnic, rozdz. 16"
+   },
+   "en": {
+    "question": "Which spell wipes someone's memory?",
+    "answer": "Obliviate",
+    "accept": [],
+    "hint": "Lockhart used it to take credit for other people's deeds.",
+    "explanation": "Lockhart tried it on Harry and Ron with Ron's broken wand – it backfired and he lost his own memory.",
+    "source": "Chamber of Secrets, ch. 16"
+   }
+  },
+  {
+   "id": "e086",
+   "type": "single",
+   "category": "creatures",
+   "book": 4,
+   "pl": {
+    "question": "Jakie ogromne stworzenie żyje w jeziorze Hogwartu?",
+    "answer": "Olbrzymia kałamarnica",
+    "accept": [
+     "kałamarnica",
+     "kalmar",
+     "ośmiornica",
+     "squid",
+     "giant squid"
+    ],
+    "hint": "Pomogła wyłowić pierwszoroczniaka, który wpadł do wody.",
+    "explanation": "Gdy mały Dennis Creevey wpadł do jeziora, kałamarnica wypchnęła go z powrotem do łodzi.",
+    "source": "Czara Ognia, rozdz. 12"
+   },
+   "en": {
+    "question": "What huge creature lives in the Hogwarts lake?",
+    "answer": "The giant squid",
+    "accept": [
+     "squid",
+     "giant squid"
+    ],
+    "hint": "It helped fish out a first-year who fell into the water.",
+    "explanation": "When little Dennis Creevey fell into the lake, the giant squid pushed him back into the boat.",
+    "source": "Goblet of Fire, ch. 12"
+   }
+  },
+  {
+   "id": "e087",
+   "type": "single",
+   "category": "objects",
+   "book": 1,
+   "pl": {
+    "question": "Jak nazywają się fasolki, wśród których trafiają się smaki szpinaku, wątróbki, a nawet woskowiny?",
+    "answer": "Fasolki Wszystkich Smaków Bertiego Botta",
+    "accept": [
+     "fasolki",
+     "Bertiego Botta",
+     "wszystkich smaków",
+     "Every Flavour Beans"
+    ],
+    "hint": "Ron ostrzega, że „wszystkie smaki” znaczy naprawdę wszystkie.",
+    "explanation": "Harry i Ron próbowali ich w pociągu. Dumbledore wspomina, że kiedyś trafił na smak wymiocin i od tamtej pory stracił do nich serce.",
+    "source": "Kamień Filozoficzny, rozdz. 6 i 17"
+   },
+   "en": {
+    "question": "What are the beans that come in flavours like spinach, liver and even earwax?",
+    "answer": "Bertie Bott's Every Flavour Beans",
+    "accept": [
+     "Bertie Bott",
+     "every flavour beans",
+     "beans"
+    ],
+    "hint": "Ron warns that 'every flavour' really means every flavour.",
+    "explanation": "Harry and Ron tried them on the train. Dumbledore recalls once getting vomit flavour and losing his taste for them.",
+    "source": "Philosopher's Stone, ch. 6 and 17"
+   }
+  },
+  {
+   "id": "e088",
+   "type": "single",
+   "category": "characters",
+   "book": 3,
+   "pl": {
+    "question": "Kto uczy wróżbiarstwa w wieży Północnej?",
+    "answer": "Profesor Sybilla Trelawney",
+    "accept": [
+     "Trelawney",
+     "Sybilla"
+    ],
+    "hint": "Ogromne okulary, szale i przepowiednie śmierci Harry'ego na każdej lekcji.",
+    "explanation": "Trelawney zwykle się myli, ale dwa razy w życiu wygłosiła prawdziwe przepowiednie – o Harrym i o powrocie sługi Voldemorta.",
+    "source": "Więzień Azkabanu, rozdz. 6 i 16"
+   },
+   "en": {
+    "question": "Who teaches Divination in the North Tower?",
+    "answer": "Professor Sybill Trelawney",
+    "accept": [
+     "Trelawney",
+     "Sybill"
+    ],
+    "hint": "Huge glasses, shawls, and predictions of Harry's death every lesson.",
+    "explanation": "Trelawney is usually wrong, but twice she made real prophecies – about Harry and about the return of Voldemort's servant.",
+    "source": "Prisoner of Azkaban, ch. 6 and 16"
+   }
+  },
+  {
+   "id": "e089",
+   "type": "single",
+   "category": "objects",
+   "book": 1,
+   "pl": {
+    "question": "Czym Hagrid przywiózł małego Harry'ego na Privet Drive?",
+    "answer": "Latającym motocyklem (pożyczonym od Syriusza)",
+    "accept": [
+     "motocykl",
+     "motocyklem",
+     "motor",
+     "motorem",
+     "motorbike"
+    ],
+    "hint": "Pojazd spadł z nieba z hukiem silnika.",
+    "explanation": "Hagrid powiedział, że motocykl pożyczył od młodego Syriusza Blacka. Harry poleciał nim ponownie w siódmym tomie.",
+    "source": "Kamień Filozoficzny, rozdz. 1; Insygnia Śmierci, rozdz. 4"
+   },
+   "en": {
+    "question": "How did Hagrid bring baby Harry to Privet Drive?",
+    "answer": "On a flying motorbike (borrowed from Sirius)",
+    "accept": [
+     "motorbike",
+     "motorcycle",
+     "bike"
+    ],
+    "hint": "It dropped out of the sky with a roar.",
+    "explanation": "Hagrid said he'd borrowed the motorbike from young Sirius Black. Harry rode it again in book seven.",
+    "source": "Philosopher's Stone, ch. 1; Deathly Hallows, ch. 4"
+   }
+  },
+  {
+   "id": "e090",
+   "type": "single",
+   "category": "places",
+   "book": 3,
+   "pl": {
+    "question": "Jak nazywa się sklep ze słodyczami w Hogsmeade?",
+    "answer": "Miodowe Królestwo",
+    "accept": [
+     "Miodowe",
+     "Honeydukes"
+    ],
+    "hint": "Z jego piwnicy prowadzi tajne przejście do zamku.",
+    "explanation": "Harry dostał się tam przez tajne przejście za posągiem jednookiej czarownicy, wskazane na Mapie Huncwotów.",
+    "source": "Więzień Azkabanu, rozdz. 10"
+   },
+   "en": {
+    "question": "What is the sweet shop in Hogsmeade called?",
+    "answer": "Honeydukes",
+    "accept": [],
+    "hint": "A secret passage leads from its cellar to the castle.",
+    "explanation": "Harry got there through the passage behind the one-eyed witch statue, shown on the Marauder's Map.",
+    "source": "Prisoner of Azkaban, ch. 10"
+   }
+  },
+  {
+   "id": "e091",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Kto prowadzi szkolne skrzydło szpitalne?",
+    "answer": "Pani Pomfrey",
+    "accept": [
+     "Pomfrey",
+     "madame Pomfrey",
+     "Poppy Pomfrey"
+    ],
+    "hint": "Potrafi wyleczyć złamania w jedną noc, ale nie znosi tłumów odwiedzających.",
+    "explanation": "Pani Pomfrey odbudowała Harry'emu kości ręki, które Lockhart usunął zaklęciem. Zawsze pilnuje, żeby chorzy odpoczywali.",
+    "source": "Kamień Filozoficzny, rozdz. 17; Komnata Tajemnic, rozdz. 10"
+   },
+   "en": {
+    "question": "Who runs the school hospital wing?",
+    "answer": "Madam Pomfrey",
+    "accept": [
+     "Pomfrey",
+     "Poppy Pomfrey"
+    ],
+    "hint": "She can mend bones overnight but hates crowds of visitors.",
+    "explanation": "Madam Pomfrey regrew the arm bones Lockhart had vanished. She always makes sure patients rest.",
+    "source": "Philosopher's Stone, ch. 17; Chamber of Secrets, ch. 10"
+   }
+  },
+  {
+   "id": "e092",
+   "type": "single",
+   "category": "creatures",
+   "book": 1,
+   "pl": {
+    "question": "Jakiego koloru jest sowa Hedwiga?",
+    "answer": "Biała",
+    "accept": [
+     "białego",
+     "biały",
+     "śnieżnobiała",
+     "white"
+    ],
+    "hint": "To sowa śnieżna.",
+    "explanation": "Hedwiga była prezentem od Hagrida na jedenaste urodziny Harry'ego. Harry wybrał jej imię z podręcznika historii magii.",
+    "source": "Kamień Filozoficzny, rozdz. 5"
+   },
+   "en": {
+    "question": "What colour is Hedwig?",
+    "answer": "White",
+    "accept": [
+     "white",
+     "snowy"
+    ],
+    "hint": "She's a snowy owl.",
+    "explanation": "Hedwig was Hagrid's present for Harry's eleventh birthday. Harry found her name in a history of magic book.",
+    "source": "Philosopher's Stone, ch. 5"
+   }
+  },
+  {
+   "id": "e093",
+   "type": "single",
+   "category": "creatures",
+   "book": 1,
+   "pl": {
+    "question": "Ile głów ma Puszek, pies Hagrida?",
+    "answer": "3",
+    "accept": [
+     "trzy",
+     "trzy głowy"
+    ],
+    "hint": "Każda z głów może ugryźć osobno.",
+    "explanation": "Puszek pilnował klapy w podłodze, pod którą ukryto Kamień Filozoficzny. Zasypiał przy muzyce.",
+    "source": "Kamień Filozoficzny, rozdz. 9 i 16"
+   },
+   "en": {
+    "question": "How many heads does Fluffy, Hagrid's dog, have?",
+    "answer": "3",
+    "accept": [
+     "three",
+     "three heads"
+    ],
+    "hint": "Each head can bite on its own.",
+    "explanation": "Fluffy guarded the trapdoor hiding the Philosopher's Stone. He fell asleep to music.",
+    "source": "Philosopher's Stone, ch. 9 and 16"
+   }
+  },
+  {
+   "id": "e094",
+   "type": "single",
+   "category": "hogwarts",
+   "book": 1,
+   "pl": {
+    "question": "O jaką nagrodę rywalizują domy Hogwartu przez cały rok, zdobywając i tracąc punkty?",
+    "answer": "O Puchar Domów",
+    "accept": [
+     "Puchar Domów",
+     "puchar",
+     "House Cup"
+    ],
+    "hint": "Na koniec roku Wielką Salę przystraja się w barwy zwycięzcy.",
+    "explanation": "Na pierwszym roku Gryffindor wygrał Puchar Domów w ostatniej chwili dzięki punktom przyznanym przez Dumbledore'a.",
+    "source": "Kamień Filozoficzny, rozdz. 7 i 17"
+   },
+   "en": {
+    "question": "What prize do the Hogwarts houses compete for all year, winning and losing points?",
+    "answer": "The House Cup",
+    "accept": [
+     "House Cup",
+     "cup"
+    ],
+    "hint": "At year's end the Great Hall is decorated in the winner's colours.",
+    "explanation": "In Harry's first year Gryffindor won the House Cup at the last moment thanks to points Dumbledore awarded.",
+    "source": "Philosopher's Stone, ch. 7 and 17"
+   }
+  },
+  {
+   "id": "e095",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Kto jest opiekunem domu Gryffindor?",
+    "answer": "Profesor McGonagall",
+    "accept": [
+     "McGonagall",
+     "Minerwa McGonagall",
+     "Minerva"
+    ],
+    "hint": "Surowa nauczycielka transmutacji, która potrafi zamienić się w kota.",
+    "explanation": "Minerwa McGonagall jest też zastępczynią dyrektora. To ona prowadzi pierwszoroczniaków na ceremonię przydziału.",
+    "source": "Kamień Filozoficzny, rozdz. 7"
+   },
+   "en": {
+    "question": "Who is Head of Gryffindor house?",
+    "answer": "Professor McGonagall",
+    "accept": [
+     "McGonagall",
+     "Minerva McGonagall"
+    ],
+    "hint": "The strict Transfiguration teacher who can turn into a cat.",
+    "explanation": "Minerva McGonagall is also deputy head. She leads the first-years in to the Sorting.",
+    "source": "Philosopher's Stone, ch. 7"
+   }
+  },
+  {
+   "id": "e096",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Kto był opiekunem domu Slytherin, gdy Harry rozpoczął naukę?",
+    "answer": "Severus Snape",
+    "accept": [
+     "Snape"
+    ],
+    "hint": "Nauczyciel eliksirów, który faworyzował Ślizgonów.",
+    "explanation": "Snape był opiekunem Slytherinu przez wiele lat. Gdy w siódmym tomie został dyrektorem, opiekunem domu został Slughorn.",
+    "source": "Kamień Filozoficzny, rozdz. 7–8; Insygnia Śmierci, rozdz. 30"
+   },
+   "en": {
+    "question": "Who was Head of Slytherin house when Harry started school?",
+    "answer": "Severus Snape",
+    "accept": [
+     "Snape"
+    ],
+    "hint": "The Potions teacher who favoured Slytherins.",
+    "explanation": "Snape was Head of Slytherin for many years. When he became headmaster in book seven, Slughorn took over the house.",
+    "source": "Philosopher's Stone, ch. 7–8; Deathly Hallows, ch. 30"
+   }
+  },
+  {
+   "id": "e097",
+   "type": "single",
+   "category": "objects",
+   "book": 2,
+   "pl": {
+    "question": "Czym jest wyjec?",
+    "answer": "Listem, który po otwarciu wykrzykuje swoją treść na cały głos",
+    "accept": [
+     "krzyczy",
+     "wrzeszczy",
+     "krzyczący list",
+     "list",
+     "Howler"
+    ],
+    "hint": "Ron dostał taki od mamy przy śniadaniu w Wielkiej Sali.",
+    "explanation": "Molly Weasley wysłała Ronowi wyjca za ukradzenie latającego forda. Słyszała go cała Wielka Sala, a list na koniec stanął w płomieniach.",
+    "source": "Komnata Tajemnic, rozdz. 6"
+   },
+   "en": {
+    "question": "What is a Howler?",
+    "answer": "A letter that shouts its contents out loud when opened",
+    "accept": [
+     "shouts",
+     "screams",
+     "yells",
+     "letter"
+    ],
+    "hint": "Ron got one from his mum at breakfast in the Great Hall.",
+    "explanation": "Molly Weasley sent Ron a Howler for taking the flying car. The whole Great Hall heard it before it burst into flames.",
+    "source": "Chamber of Secrets, ch. 6"
+   }
+  },
+  {
+   "id": "e098",
+   "type": "single",
+   "category": "objects",
+   "book": 2,
+   "pl": {
+    "question": "Czego używają czarodzieje, by podróżować przez kominki?",
+    "answer": "Proszku Fiuu",
+    "accept": [
+     "Fiuu",
+     "proszek",
+     "Floo powder",
+     "floo"
+    ],
+    "hint": "Rzuca się go w ogień i wyraźnie wymawia nazwę celu.",
+    "explanation": "Harry przy pierwszej próbie źle wymówił „ulica Pokątna” i wylądował na ulicy Śmiertelnego Nokturnu.",
+    "source": "Komnata Tajemnic, rozdz. 4"
+   },
+   "en": {
+    "question": "What do wizards use to travel through fireplaces?",
+    "answer": "Floo powder",
+    "accept": [
+     "floo",
+     "powder"
+    ],
+    "hint": "You throw it into the fire and say your destination clearly.",
+    "explanation": "On his first try Harry mispronounced 'Diagon Alley' and ended up in Knockturn Alley.",
+    "source": "Chamber of Secrets, ch. 4"
+   }
+  },
+  {
+   "id": "e099",
+   "type": "single",
+   "category": "objects",
+   "book": 3,
+   "pl": {
+    "question": "Jak nazywa się fioletowy, trzypiętrowy autobus dla czarodziejów w potrzebie?",
+    "answer": "Błędny Rycerz",
+    "accept": [
+     "Bledny Rycerz",
+     "Knight Bus"
+    ],
+    "hint": "Wystarczy wyciągnąć rękę z różdżką przy drodze.",
+    "explanation": "Harry przypadkiem wezwał go po ucieczce od Dursleyów. Autobus pędzi, a reszta świata ustępuje mu z drogi.",
+    "source": "Więzień Azkabanu, rozdz. 3"
+   },
+   "en": {
+    "question": "What is the purple triple-decker bus for stranded wizards called?",
+    "answer": "The Knight Bus",
+    "accept": [
+     "Knight Bus"
+    ],
+    "hint": "Just stick out your wand hand at the roadside.",
+    "explanation": "Harry summoned it by accident after running away from the Dursleys. It speeds along while everything jumps out of its way.",
+    "source": "Prisoner of Azkaban, ch. 3"
+   }
+  },
+  {
+   "id": "e100",
+   "type": "single",
+   "category": "dark_magic",
+   "book": 4,
+   "pl": {
+    "question": "Jak nazywają się zwolennicy Voldemorta?",
+    "answer": "Śmierciożercy",
+    "accept": [
+     "śmierciożerca",
+     "smierciozercy",
+     "Death Eaters"
+    ],
+    "hint": "Noszą maski i kaptury, a na przedramieniu mają Mroczny Znak.",
+    "explanation": "Po Mistrzostwach Świata zamaskowani śmierciożercy znęcali się nad mugolami, a nad lasem pojawił się Mroczny Znak.",
+    "source": "Czara Ognia, rozdz. 9"
+   },
+   "en": {
+    "question": "What are Voldemort's followers called?",
+    "answer": "Death Eaters",
+    "accept": [
+     "Death Eater"
+    ],
+    "hint": "They wear masks and hoods and have the Dark Mark on their forearm.",
+    "explanation": "After the World Cup masked Death Eaters tormented Muggles and the Dark Mark appeared over the woods.",
+    "source": "Goblet of Fire, ch. 9"
+   }
   }
  ]
 }

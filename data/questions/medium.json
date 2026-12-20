@@ -2775,6 +2775,922 @@
     "explanation": "At the Three Broomsticks Harry, under the Cloak, overheard that Sirius Black had supposedly been his father's best friend.",
     "source": "Prisoner of Azkaban, ch. 10"
    }
+  },
+  {
+   "id": "m075",
+   "type": "single",
+   "category": "places",
+   "book": 2,
+   "pl": {
+    "question": "Jak nazywa się sklep z czarnomagicznymi przedmiotami, w którym Harry wylądował, źle wymawiając cel podróży proszkiem Fiuu?",
+    "answer": "Borgin i Burkes",
+    "accept": [
+     "Borgin",
+     "Burkes",
+     "Borgina"
+    ],
+    "hint": "Nazwa składa się z dwóch nazwisk właścicieli.",
+    "explanation": "Harry wypadł z kominka w sklepie na ulicy Śmiertelnego Nokturnu. Schował się w szafie i podsłuchał, jak Lucjusz Malfoy sprzedaje podejrzane przedmioty.",
+    "source": "Komnata Tajemnic, rozdz. 4"
+   },
+   "en": {
+    "question": "What is the Dark-objects shop where Harry ended up after mispronouncing his Floo destination?",
+    "answer": "Borgin and Burkes",
+    "accept": [
+     "Borgin",
+     "Burkes"
+    ],
+    "hint": "The name is made of two owners' surnames.",
+    "explanation": "Harry tumbled out of a fireplace in a shop in Knockturn Alley. He hid in a cabinet and overheard Lucius Malfoy selling suspicious items.",
+    "source": "Chamber of Secrets, ch. 4"
+   }
+  },
+  {
+   "id": "m076",
+   "type": "single",
+   "category": "characters",
+   "book": 6,
+   "pl": {
+    "question": "Snape złożył Narcyzie Malfoy magiczną przysięgę, której złamanie oznacza śmierć. Kto ją spajał różdżką?",
+    "answer": "Bellatriks Lestrange",
+    "accept": [
+     "Bellatriks",
+     "Bellatrix",
+     "Lestrange",
+     "siostra Narcyzy",
+     "siostra"
+    ],
+    "hint": "Siostra Narcyzy, która nie ufała Snape'owi.",
+    "explanation": "Snape przysiągł chronić Dracona i dokończyć jego zadanie, jeśli chłopakowi się nie uda. Bellatriks była zaskoczona, że Snape się zgodził.",
+    "source": "Książę Półkrwi, rozdz. 2"
+   },
+   "en": {
+    "question": "Snape made Narcissa Malfoy a magical vow that kills whoever breaks it. Who bonded it with her wand?",
+    "answer": "Bellatrix Lestrange",
+    "accept": [
+     "Bellatrix",
+     "Lestrange",
+     "sister"
+    ],
+    "hint": "Narcissa's sister, who didn't trust Snape.",
+    "explanation": "Snape swore to protect Draco and finish his task if the boy failed. Bellatrix was startled that Snape agreed.",
+    "source": "Half-Blood Prince, ch. 2"
+   }
+  },
+  {
+   "id": "m077",
+   "type": "single",
+   "category": "hogwarts",
+   "book": 5,
+   "pl": {
+    "question": "Jaki nowy tytuł nadało Umbridge Ministerstwo, żeby mogła kontrolować innych nauczycieli?",
+    "answer": "Wielki Inkwizytor Hogwartu",
+    "accept": [
+     "inkwizytor",
+     "inkwizytorem",
+     "inkwizytorka",
+     "Inquisitor"
+    ],
+    "hint": "Brzmi jak urząd z dawnych procesów.",
+    "explanation": "Na mocy dekretu edukacyjnego Umbridge zaczęła wizytować lekcje i oceniać nauczycieli. Trelawney omal przez nią nie straciła pracy.",
+    "source": "Zakon Feniksa, rozdz. 15"
+   },
+   "en": {
+    "question": "What new title did the Ministry give Umbridge so she could inspect other teachers?",
+    "answer": "Hogwarts High Inquisitor",
+    "accept": [
+     "Inquisitor",
+     "High Inquisitor"
+    ],
+    "hint": "It sounds like an office from old trials.",
+    "explanation": "Under an Educational Decree Umbridge began inspecting lessons and rating teachers. Trelawney nearly lost her job because of it.",
+    "source": "Order of the Phoenix, ch. 15"
+   }
+  },
+  {
+   "id": "m078",
+   "type": "single",
+   "category": "creatures",
+   "book": 1,
+   "pl": {
+    "question": "Czym Hermiona pokonała diabelskie sidła pod klapą w podłodze?",
+    "answer": "Ogniem (wyczarowała płomienie)",
+    "accept": [
+     "ogień",
+     "ogniem",
+     "płomienie",
+     "płomieniami",
+     "światło",
+     "światłem",
+     "lumos",
+     "fire"
+    ],
+    "hint": "Ta roślina nie znosi światła i ciepła.",
+    "explanation": "Roślina oplatała im nogi i ręce. Hermiona przypomniała sobie lekcję zielarstwa i wyczarowała swoje niebieskie płomienie – pnącza puściły. W filmie wystarczyło się rozluźnić i użyć światła.",
+    "source": "Kamień Filozoficzny, rozdz. 16"
+   },
+   "en": {
+    "question": "How did Hermione defeat the Devil's Snare under the trapdoor?",
+    "answer": "With fire (she conjured flames)",
+    "accept": [
+     "fire",
+     "flames",
+     "light",
+     "lumos"
+    ],
+    "hint": "The plant hates light and warmth.",
+    "explanation": "The plant wrapped around their arms and legs. Hermione remembered Herbology and conjured her bluebell flames – it let go. In the film, relaxing and light were enough.",
+    "source": "Philosopher's Stone, ch. 16"
+   }
+  },
+  {
+   "id": "m079",
+   "type": "single",
+   "category": "spells",
+   "book": 3,
+   "pl": {
+    "question": "Jakim zaklęciem otwiera się tajne przejście w garbie posągu jednookiej czarownicy?",
+    "answer": "Dissendium",
+    "accept": [],
+    "hint": "Hasło podsunęła Harry'emu Mapa Huncwotów.",
+    "explanation": "Harry stuknął różdżką w posąg i wypowiedział hasło. Przejście prowadziło do piwnicy Miodowego Królestwa w Hogsmeade.",
+    "source": "Więzień Azkabanu, rozdz. 10"
+   },
+   "en": {
+    "question": "Which spell opens the secret passage in the hump of the one-eyed witch statue?",
+    "answer": "Dissendium",
+    "accept": [],
+    "hint": "The Marauder's Map showed Harry the password.",
+    "explanation": "Harry tapped the statue and spoke the word. The passage led to the cellar of Honeydukes in Hogsmeade.",
+    "source": "Prisoner of Azkaban, ch. 10"
+   }
+  },
+  {
+   "id": "m080",
+   "type": "single",
+   "category": "objects",
+   "book": 1,
+   "pl": {
+    "question": "Co zobaczył Ron w Zwierciadle Ain Eingarp?",
+    "answer": "Siebie jako prefekta naczelnego i kapitana drużyny quidditcha z pucharem",
+    "accept": [
+     "prefekt",
+     "prefekta",
+     "naczelny",
+     "naczelnego",
+     "kapitan",
+     "kapitana"
+    ],
+    "hint": "Najmłodszy z braci chciał przewyższyć wszystkich starszych.",
+    "explanation": "Ron zobaczył siebie samego, starszego i wyróżnionego bardziej niż bracia. Dumbledore wyjaśnił, że lustro pokazuje najgłębsze pragnienie serca.",
+    "source": "Kamień Filozoficzny, rozdz. 12"
+   },
+   "en": {
+    "question": "What did Ron see in the Mirror of Erised?",
+    "answer": "Himself as Head Boy and Quidditch captain holding the cup",
+    "accept": [
+     "Head Boy",
+     "captain"
+    ],
+    "hint": "The youngest brother wanted to outshine all the others.",
+    "explanation": "Ron saw himself older and more successful than his brothers. Dumbledore explained the mirror shows the deepest desire of one's heart.",
+    "source": "Philosopher's Stone, ch. 12"
+   }
+  },
+  {
+   "id": "m081",
+   "type": "single",
+   "category": "objects",
+   "book": 2,
+   "pl": {
+    "question": "Co Harry wyciągnął z Tiary Przydziału w Komnacie Tajemnic?",
+    "answer": "Miecz Godryka Gryffindora",
+    "accept": [
+     "miecz",
+     "miecza",
+     "Gryffindora",
+     "sword"
+    ],
+    "hint": "Tylko prawdziwy Gryfon mógł go stamtąd wydobyć.",
+    "explanation": "Fawkes przyniósł Tiarę, a z niej wypadł srebrny miecz z rubinami. Harry zabił nim bazyliszka.",
+    "source": "Komnata Tajemnic, rozdz. 17–18"
+   },
+   "en": {
+    "question": "What did Harry pull out of the Sorting Hat in the Chamber of Secrets?",
+    "answer": "The sword of Godric Gryffindor",
+    "accept": [
+     "sword",
+     "Gryffindor"
+    ],
+    "hint": "Only a true Gryffindor could draw it out.",
+    "explanation": "Fawkes brought the Hat, and a silver sword set with rubies fell out of it. Harry used it to kill the Basilisk.",
+    "source": "Chamber of Secrets, ch. 17–18"
+   }
+  },
+  {
+   "id": "m082",
+   "type": "single",
+   "category": "dark_magic",
+   "book": 2,
+   "pl": {
+    "question": "Czym Harry zniszczył dziennik Toma Riddle'a?",
+    "answer": "Kłem bazyliszka",
+    "accept": [
+     "kieł",
+     "kłem",
+     "kla",
+     "ząb",
+     "zębem",
+     "bazyliszka",
+     "fang"
+    ],
+    "hint": "Miał to pod ręką – dosłownie, tkwiło mu w ramieniu.",
+    "explanation": "Harry wbił w dziennik jadowity kieł, który chwilę wcześniej wyrwał sobie z ramienia. Wspomnienie Riddle'a zniknęło, a Ginny się ocknęła.",
+    "source": "Komnata Tajemnic, rozdz. 17"
+   },
+   "en": {
+    "question": "What did Harry destroy Tom Riddle's diary with?",
+    "answer": "A Basilisk fang",
+    "accept": [
+     "fang",
+     "tooth",
+     "basilisk"
+    ],
+    "hint": "It was close at hand – literally stuck in his arm.",
+    "explanation": "Harry drove the venomous fang he'd just pulled from his arm into the diary. Riddle's memory vanished and Ginny woke up.",
+    "source": "Chamber of Secrets, ch. 17"
+   }
+  },
+  {
+   "id": "m083",
+   "type": "single",
+   "category": "creatures",
+   "book": 2,
+   "pl": {
+    "question": "W jaki sposób Harry uwolnił Zgredka od Malfoyów?",
+    "answer": "Podstępem sprawił, że Lucjusz dał Zgredkowi skarpetkę",
+    "accept": [
+     "skarpetka",
+     "skarpetkę",
+     "skarpeta",
+     "skarpetę",
+     "ubranie",
+     "sock"
+    ],
+    "hint": "Skrzat jest wolny, gdy pan da mu część garderoby.",
+    "explanation": "Harry włożył skarpetkę do dziennika i oddał go Lucjuszowi. Ten odrzucił ją ze złością – Zgredek ją złapał i stał się wolny.",
+    "source": "Komnata Tajemnic, rozdz. 18"
+   },
+   "en": {
+    "question": "How did Harry free Dobby from the Malfoys?",
+    "answer": "He tricked Lucius into giving Dobby a sock",
+    "accept": [
+     "sock",
+     "clothes",
+     "clothing"
+    ],
+    "hint": "An elf is freed when its master hands it a piece of clothing.",
+    "explanation": "Harry hid a sock in the diary and gave it back to Lucius, who threw it aside in anger – Dobby caught it and was free.",
+    "source": "Chamber of Secrets, ch. 18"
+   }
+  },
+  {
+   "id": "m084",
+   "type": "single",
+   "category": "characters",
+   "book": 2,
+   "pl": {
+    "question": "Kogo Tom Riddle wrobił w otwarcie Komnaty Tajemnic pięćdziesiąt lat przed Harrym?",
+    "answer": "Hagrida",
+    "accept": [
+     "Hagrid",
+     "Hagrida"
+    ],
+    "hint": "Ten uczeń trzymał w zamku młodą akromantulę.",
+    "explanation": "Riddle oskarżył Hagrida i jego pająka Aragoga. Hagrida wyrzucono ze szkoły i złamano mu różdżkę, a Riddle dostał nagrodę.",
+    "source": "Komnata Tajemnic, rozdz. 13"
+   },
+   "en": {
+    "question": "Whom did Tom Riddle frame for opening the Chamber of Secrets fifty years before Harry?",
+    "answer": "Hagrid",
+    "accept": [],
+    "hint": "This student kept a young Acromantula in the castle.",
+    "explanation": "Riddle accused Hagrid and his spider Aragog. Hagrid was expelled and his wand snapped, while Riddle got an award.",
+    "source": "Chamber of Secrets, ch. 13"
+   }
+  },
+  {
+   "id": "m085",
+   "type": "multi",
+   "category": "potions",
+   "book": 2,
+   "pl": {
+    "question": "W kogo zamienili się Harry i Ron, pijąc eliksir wielosokowy na drugim roku?",
+    "answer": "Harry w Goyle'a, Ron w Crabbe'a",
+    "items": [
+     {
+      "label": "Harry → Goyle",
+      "accept": [
+       "goyle",
+       "goyla",
+       "goyle'a"
+      ]
+     },
+     {
+      "label": "Ron → Crabbe",
+      "accept": [
+       "crabbe",
+       "crabbe'a",
+       "craba"
+      ]
+     }
+    ],
+    "hint": "Dwaj kumple Dracona, uśpieni ciastkami z eliksirem.",
+    "explanation": "Chłopcy wypytywali Dracona w pokoju wspólnym Slytherinu, kto jest dziedzicem. Hermionie nie poszło – włos w jej eliksirze był koci.",
+    "source": "Komnata Tajemnic, rozdz. 12"
+   },
+   "en": {
+    "question": "Whom did Harry and Ron turn into with Polyjuice Potion in second year?",
+    "answer": "Harry into Goyle, Ron into Crabbe",
+    "items": [
+     {
+      "label": "Harry → Goyle",
+      "accept": [
+       "goyle"
+      ]
+     },
+     {
+      "label": "Ron → Crabbe",
+      "accept": [
+       "crabbe"
+      ]
+     }
+    ],
+    "hint": "Draco's two sidekicks, knocked out with drugged cakes.",
+    "explanation": "The boys questioned Draco in the Slytherin common room about the Heir. Hermione's went wrong – her hair was a cat's.",
+    "source": "Chamber of Secrets, ch. 12"
+   }
+  },
+  {
+   "id": "m086",
+   "type": "single",
+   "category": "potions",
+   "book": 3,
+   "pl": {
+    "question": "Kto co miesiąc warzył dla Lupina eliksir, dzięki któremu podczas pełni zachowywał ludzki umysł?",
+    "answer": "Snape",
+    "accept": [
+     "Severus",
+     "Severus Snape"
+    ],
+    "hint": "Harry podejrzewał, że ten nauczyciel chce Lupina otruć.",
+    "explanation": "Eliksir był bardzo trudny i niewielu go umiało zrobić. W noc, gdy Lupin zapomniał go wypić, przemienił się przy uczniach.",
+    "source": "Więzień Azkabanu, rozdz. 8 i 20"
+   },
+   "en": {
+    "question": "Who brewed Lupin the monthly potion that let him keep his human mind at the full moon?",
+    "answer": "Snape",
+    "accept": [
+     "Severus",
+     "Severus Snape"
+    ],
+    "hint": "Harry suspected this teacher of trying to poison Lupin.",
+    "explanation": "The potion was very hard to make. The night Lupin forgot to take it, he transformed in front of the students.",
+    "source": "Prisoner of Azkaban, ch. 8 and 20"
+   }
+  },
+  {
+   "id": "m087",
+   "type": "single",
+   "category": "spells",
+   "book": 4,
+   "pl": {
+    "question": "Jak Harry poradził sobie ze smokiem w pierwszym zadaniu Turnieju?",
+    "answer": "Przywołał zaklęciem Accio swoją Błyskawicę i przeleciał nad smokiem",
+    "accept": [
+     "accio",
+     "przywołał",
+     "przywołanie",
+     "miotła",
+     "miotłę",
+     "błyskawica",
+     "błyskawicę",
+     "latał",
+     "lot",
+     "Firebolt"
+    ],
+    "hint": "Wykorzystał to, w czym jest najlepszy.",
+    "explanation": "Moody podsunął Harry'emu, żeby oparł się na swojej mocnej stronie. Harry ściągnął miotłę z zamku i zręcznie wywabił rogogona od jaj.",
+    "source": "Czara Ognia, rozdz. 20"
+   },
+   "en": {
+    "question": "How did Harry deal with the dragon in the first Triwizard task?",
+    "answer": "He summoned his Firebolt with Accio and flew past the dragon",
+    "accept": [
+     "accio",
+     "summoned",
+     "broom",
+     "Firebolt",
+     "flew",
+     "flying"
+    ],
+    "hint": "He used what he's best at.",
+    "explanation": "Moody hinted that Harry should play to his strengths. Harry summoned his broom from the castle and lured the Horntail away from the eggs.",
+    "source": "Goblet of Fire, ch. 20"
+   }
+  },
+  {
+   "id": "m088",
+   "type": "multi",
+   "category": "hogwarts",
+   "book": 4,
+   "pl": {
+    "question": "Kogo „zabrano” każdemu z reprezentantów w drugim zadaniu Turnieju?",
+    "answer": "Harry – Rona, Cedrik – Cho, Krum – Hermionę, Fleur – siostrę Gabrielle",
+    "items": [
+     {
+      "label": "Harry – Rona",
+      "accept": [
+       "ron",
+       "rona"
+      ]
+     },
+     {
+      "label": "Cedrik – Cho",
+      "accept": [
+       "cho",
+       "chang"
+      ]
+     },
+     {
+      "label": "Krum – Hermionę",
+      "accept": [
+       "hermiona",
+       "hermionę",
+       "hermione"
+      ]
+     },
+     {
+      "label": "Fleur – Gabrielle",
+      "accept": [
+       "gabrielle",
+       "siostra",
+       "siostrę"
+      ]
+     }
+    ],
+    "hint": "To byli ludzie, za którymi każdy najbardziej by tęsknił.",
+    "explanation": "Zakładników uśpiono i umieszczono na dnie jeziora u trytonów. Harry czekał, aż uwolni wszystkich, bo Fleur nie dotarła na miejsce.",
+    "source": "Czara Ognia, rozdz. 26"
+   },
+   "en": {
+    "question": "Who was 'taken' from each champion in the second Triwizard task?",
+    "answer": "Harry – Ron, Cedric – Cho, Krum – Hermione, Fleur – her sister Gabrielle",
+    "items": [
+     {
+      "label": "Harry – Ron",
+      "accept": [
+       "ron"
+      ]
+     },
+     {
+      "label": "Cedric – Cho",
+      "accept": [
+       "cho",
+       "chang"
+      ]
+     },
+     {
+      "label": "Krum – Hermione",
+      "accept": [
+       "hermione"
+      ]
+     },
+     {
+      "label": "Fleur – Gabrielle",
+      "accept": [
+       "gabrielle",
+       "sister"
+      ]
+     }
+    ],
+    "hint": "The people each would miss the most.",
+    "explanation": "The hostages were put to sleep at the bottom of the lake by the merpeople. Harry waited to free them all because Fleur never arrived.",
+    "source": "Goblet of Fire, ch. 26"
+   }
+  },
+  {
+   "id": "m089",
+   "type": "single",
+   "category": "places",
+   "book": 5,
+   "pl": {
+    "question": "W którym dziale Ministerstwa Magii przechowywano przepowiednię o Harrym i Voldemorcie?",
+    "answer": "W Departamencie Tajemnic",
+    "accept": [
+     "tajemnic",
+     "departament",
+     "Department of Mysteries",
+     "sala przepowiedni",
+     "przepowiedni"
+    ],
+    "hint": "Pracownicy tego działu nie mówią o swojej pracy.",
+    "explanation": "Voldemort zwabił tam Harry'ego fałszywą wizją, bo tylko osoby, których dotyczy przepowiednia, mogły zdjąć ją z półki.",
+    "source": "Zakon Feniksa, rozdz. 34–37"
+   },
+   "en": {
+    "question": "Which department of the Ministry of Magic held the prophecy about Harry and Voldemort?",
+    "answer": "The Department of Mysteries",
+    "accept": [
+     "mysteries",
+     "Department of Mysteries",
+     "Hall of Prophecy"
+    ],
+    "hint": "Its staff never talk about their work.",
+    "explanation": "Voldemort lured Harry there with a false vision, because only those a prophecy concerns can take it from its shelf.",
+    "source": "Order of the Phoenix, ch. 34–37"
+   }
+  },
+  {
+   "id": "m090",
+   "type": "single",
+   "category": "characters",
+   "book": 5,
+   "pl": {
+    "question": "Dlaczego Harry stanął przed Wizengamotem przed piątym rokiem?",
+    "answer": "Za użycie czarów (zaklęcia Patronusa) poza szkołą jako niepełnoletni",
+    "accept": [
+     "patronus",
+     "patronusa",
+     "czary",
+     "magia",
+     "magii",
+     "nieletni",
+     "niepełnoletni",
+     "dementorzy",
+     "dementorów"
+    ],
+    "hint": "Bronił siebie i kuzyna w przejściu między domami.",
+    "explanation": "Harry wyczarował Patronusa przeciw dwóm dementorom, którzy zaatakowali jego i Dudleya. Uniewinniono go dzięki zeznaniom sąsiadki i Dumbledore'owi.",
+    "source": "Zakon Feniksa, rozdz. 1 i 8"
+   },
+   "en": {
+    "question": "Why did Harry face the Wizengamot before fifth year?",
+    "answer": "For underage magic outside school – casting a Patronus",
+    "accept": [
+     "patronus",
+     "magic",
+     "underage",
+     "dementors"
+    ],
+    "hint": "He defended himself and his cousin in an alleyway.",
+    "explanation": "Harry cast a Patronus against two Dementors that attacked him and Dudley. He was cleared thanks to a neighbour's testimony and Dumbledore.",
+    "source": "Order of the Phoenix, ch. 1 and 8"
+   }
+  },
+  {
+   "id": "m091",
+   "type": "single",
+   "category": "characters",
+   "book": 5,
+   "pl": {
+    "question": "Kto wysłał dementorów do Little Whinging, żeby zaatakowali Harry'ego?",
+    "answer": "Dolores Umbridge",
+    "accept": [
+     "Umbridge",
+     "Dolores"
+    ],
+    "hint": "Przyznała się do tego przy ogniu w swoim gabinecie.",
+    "explanation": "Umbridge chciała uciszyć Harry'ego, który mówił o powrocie Voldemorta. Wyznała to, gdy myślała, że nikt jej nie powstrzyma.",
+    "source": "Zakon Feniksa, rozdz. 32"
+   },
+   "en": {
+    "question": "Who sent the Dementors to Little Whinging to attack Harry?",
+    "answer": "Dolores Umbridge",
+    "accept": [
+     "Umbridge",
+     "Dolores"
+    ],
+    "hint": "She admitted it by the fire in her office.",
+    "explanation": "Umbridge wanted to silence Harry, who kept saying Voldemort was back. She confessed when she thought no one could stop her.",
+    "source": "Order of the Phoenix, ch. 32"
+   }
+  },
+  {
+   "id": "m092",
+   "type": "single",
+   "category": "objects",
+   "book": 6,
+   "pl": {
+    "question": "Co przez cały szósty rok naprawiał Draco w Pokoju Życzeń?",
+    "answer": "Szafkę zniknięć",
+    "accept": [
+     "szafka",
+     "szafkę",
+     "szafa",
+     "szafę",
+     "zniknięć",
+     "Vanishing Cabinet",
+     "cabinet"
+    ],
+    "hint": "Jej bliźniacza siostra stała w sklepie Borgina i Burkesa.",
+    "explanation": "Naprawiona szafka połączyła Hogwart ze sklepem na ulicy Śmiertelnego Nokturnu. Tędy śmierciożercy weszli do zamku w noc śmierci Dumbledore'a.",
+    "source": "Książę Półkrwi, rozdz. 27"
+   },
+   "en": {
+    "question": "What did Draco spend all of sixth year mending in the Room of Requirement?",
+    "answer": "A Vanishing Cabinet",
+    "accept": [
+     "Vanishing Cabinet",
+     "cabinet",
+     "wardrobe"
+    ],
+    "hint": "Its twin stood in Borgin and Burkes.",
+    "explanation": "The mended cabinet linked Hogwarts to the shop in Knockturn Alley. Death Eaters used it to enter the castle on the night Dumbledore died.",
+    "source": "Half-Blood Prince, ch. 27"
+   }
+  },
+  {
+   "id": "m093",
+   "type": "single",
+   "category": "dark_magic",
+   "book": 6,
+   "pl": {
+    "question": "Jakiego przeklętego przedmiotu dotknęła Katie Bell, przez co trafiła do szpitala?",
+    "answer": "Naszyjnika z opalami",
+    "accept": [
+     "naszyjnik",
+     "naszyjnika",
+     "opal",
+     "opale",
+     "necklace"
+    ],
+    "hint": "Harry widział go wcześniej w sklepie Borgina i Burkesa.",
+    "explanation": "Katie miała pod wpływem klątwy Imperius dostarczyć naszyjnik Dumbledore'owi. Paczka rozdarła się i dotknęła go przez dziurę w rękawiczce.",
+    "source": "Książę Półkrwi, rozdz. 12"
+   },
+   "en": {
+    "question": "What cursed object did Katie Bell touch, putting her in hospital?",
+    "answer": "An opal necklace",
+    "accept": [
+     "necklace",
+     "opal"
+    ],
+    "hint": "Harry had seen it earlier in Borgin and Burkes.",
+    "explanation": "Under the Imperius Curse Katie was meant to deliver it to Dumbledore. The package tore and she touched it through a hole in her glove.",
+    "source": "Half-Blood Prince, ch. 12"
+   }
+  },
+  {
+   "id": "m094",
+   "type": "single",
+   "category": "dark_magic",
+   "book": 7,
+   "pl": {
+    "question": "U kogo Harry, Ron i Hermiona znaleźli prawdziwy medalion Slytherina?",
+    "answer": "U Dolores Umbridge",
+    "accept": [
+     "Umbridge",
+     "Dolores"
+    ],
+    "hint": "Dostała go od Mundungusa jako łapówkę.",
+    "explanation": "Mundungus ukradł medalion z Grimmauld Place, a potem oddał go Umbridge, żeby uniknąć kary. Trio wykradło go jej w Ministerstwie.",
+    "source": "Insygnia Śmierci, rozdz. 11 i 13"
+   },
+   "en": {
+    "question": "Whom did Harry, Ron and Hermione find wearing Slytherin's real locket?",
+    "answer": "Dolores Umbridge",
+    "accept": [
+     "Umbridge",
+     "Dolores"
+    ],
+    "hint": "She got it from Mundungus as a bribe.",
+    "explanation": "Mundungus stole the locket from Grimmauld Place, then handed it to Umbridge to avoid trouble. The trio stole it from her at the Ministry.",
+    "source": "Deathly Hallows, ch. 11 and 13"
+   }
+  },
+  {
+   "id": "m095",
+   "type": "multi",
+   "category": "potions",
+   "book": 7,
+   "pl": {
+    "question": "Pod kogo podszyło się trio eliksirem wielosokowym, wchodząc do Ministerstwa Magii?",
+    "answer": "Harry – Albert Runcorn, Ron – Reg Cattermole, Hermiona – Mafalda Hopkirk",
+    "items": [
+     {
+      "label": "Harry – Albert Runcorn",
+      "accept": [
+       "runcorn",
+       "runcorna",
+       "albert"
+      ]
+     },
+     {
+      "label": "Ron – Reg Cattermole",
+      "accept": [
+       "cattermole",
+       "reg"
+      ]
+     },
+     {
+      "label": "Hermiona – Mafalda Hopkirk",
+      "accept": [
+       "hopkirk",
+       "mafalda"
+      ]
+     }
+    ],
+    "hint": "Trzech pracowników Ministerstwa; jedna z nich wysyłała Harry'emu upomnienia za czary.",
+    "explanation": "Mafalda Hopkirk to urzędniczka, która pisała do Harry'ego o niedozwolonych czarach. Ron jako Cattermole musiał przy okazji naprawiać deszcz w czyimś gabinecie.",
+    "source": "Insygnia Śmierci, rozdz. 12–13"
+   },
+   "en": {
+    "question": "Whom did the trio impersonate with Polyjuice to get into the Ministry of Magic?",
+    "answer": "Harry – Albert Runcorn, Ron – Reg Cattermole, Hermione – Mafalda Hopkirk",
+    "items": [
+     {
+      "label": "Harry – Albert Runcorn",
+      "accept": [
+       "runcorn",
+       "albert"
+      ]
+     },
+     {
+      "label": "Ron – Reg Cattermole",
+      "accept": [
+       "cattermole",
+       "reg"
+      ]
+     },
+     {
+      "label": "Hermione – Mafalda Hopkirk",
+      "accept": [
+       "hopkirk",
+       "mafalda"
+      ]
+     }
+    ],
+    "hint": "Three Ministry workers; one used to send Harry warnings about magic.",
+    "explanation": "Mafalda Hopkirk was the official who wrote to Harry about improper use of magic. Ron, as Cattermole, had to stop it raining in someone's office.",
+    "source": "Deathly Hallows, ch. 12–13"
+   }
+  },
+  {
+   "id": "m096",
+   "type": "single",
+   "category": "places",
+   "book": 7,
+   "pl": {
+    "question": "Z czyjej skrytki w banku Gringotta trio wykradło puchar Helgi Hufflepuff?",
+    "answer": "Bellatriks Lestrange (skrytka Lestrange'ów)",
+    "accept": [
+     "Bellatriks",
+     "Bellatrix",
+     "Lestrange",
+     "Lestrange'ów"
+    ],
+    "hint": "Ta czarownica wpadła w szał, gdy zobaczyła u nich miecz, który miał być w jej skrytce.",
+    "explanation": "Hermiona przemieniona w Bellatriks wprowadziła ich do skrytki. Przedmioty mnożyły się i parzyły, a trio uciekło na smoku.",
+    "source": "Insygnia Śmierci, rozdz. 26"
+   },
+   "en": {
+    "question": "From whose Gringotts vault did the trio steal Helga Hufflepuff's cup?",
+    "answer": "Bellatrix Lestrange's (the Lestrange vault)",
+    "accept": [
+     "Bellatrix",
+     "Lestrange"
+    ],
+    "hint": "This witch went berserk when she saw a sword that was meant to be in her vault.",
+    "explanation": "Hermione, disguised as Bellatrix, got them into the vault. The treasure multiplied and burned, and they escaped on a dragon.",
+    "source": "Deathly Hallows, ch. 26"
+   }
+  },
+  {
+   "id": "m097",
+   "type": "single",
+   "category": "places",
+   "book": 5,
+   "pl": {
+    "question": "Kto wrzeszczy z portretu w holu domu przy Grimmauld Place?",
+    "answer": "Matka Syriusza (pani Black)",
+    "accept": [
+     "matka",
+     "matka Syriusza",
+     "pani Black",
+     "Walburga",
+     "Black"
+    ],
+    "hint": "Obraża każdego, kto nie jest czystej krwi.",
+    "explanation": "Portret przytwierdzono do ściany zaklęciem trwałego przylepca i nie dało się go zdjąć. Budzi się przy każdym hałasie, np. gdy Tonks potknie się o stojak na parasole.",
+    "source": "Zakon Feniksa, rozdz. 4"
+   },
+   "en": {
+    "question": "Who screams from the portrait in the hall of Grimmauld Place?",
+    "answer": "Sirius's mother (Mrs Black)",
+    "accept": [
+     "mother",
+     "Mrs Black",
+     "Walburga",
+     "Black"
+    ],
+    "hint": "She insults anyone who isn't pure-blood.",
+    "explanation": "The portrait was stuck to the wall with a Permanent Sticking Charm. Any noise wakes her – like Tonks tripping over the umbrella stand.",
+    "source": "Order of the Phoenix, ch. 4"
+   }
+  },
+  {
+   "id": "m098",
+   "type": "single",
+   "category": "creatures",
+   "book": 1,
+   "pl": {
+    "question": "Jakie stworzenie zaatakowało Hermionę w łazience w Noc Duchów na pierwszym roku?",
+    "answer": "Troll górski",
+    "accept": [
+     "troll",
+     "trolla"
+    ],
+    "hint": "Quirrell wpadł z wiadomością o nim na ucztę.",
+    "explanation": "Harry i Ron pokonali trolla, a Hermiona wzięła winę na siebie, żeby ich nie ukarano. Od tamtej pory cała trójka się przyjaźni.",
+    "source": "Kamień Filozoficzny, rozdz. 10"
+   },
+   "en": {
+    "question": "What creature attacked Hermione in the bathroom at Halloween in first year?",
+    "answer": "A mountain troll",
+    "accept": [
+     "troll"
+    ],
+    "hint": "Quirrell burst into the feast with news of it.",
+    "explanation": "Harry and Ron knocked out the troll, and Hermione took the blame to protect them. From then on the three were friends.",
+    "source": "Philosopher's Stone, ch. 10"
+   }
+  },
+  {
+   "id": "m099",
+   "type": "single",
+   "category": "characters",
+   "book": 5,
+   "pl": {
+    "question": "Kim naprawdę okazała się pani Figg, u której Dursleyowie zostawiali Harry'ego?",
+    "answer": "Charłaczką pilnującą Harry'ego z polecenia Dumbledore'a",
+    "accept": [
+     "charłak",
+     "charłaczka",
+     "charłaczką",
+     "zakon",
+     "Zakonu",
+     "Dumbledore",
+     "Squib"
+    ],
+    "hint": "Pochodzi z rodziny czarodziejów, ale sama nie potrafi czarować.",
+    "explanation": "Pani Figg widziała dementorów i zeznawała na przesłuchaniu Harry'ego. Specjalnie nudziła go zdjęciami kotów, żeby Dursleyowie dalej chętnie go do niej wysyłali.",
+    "source": "Zakon Feniksa, rozdz. 2 i 8"
+   },
+   "en": {
+    "question": "Who did Mrs Figg, the Dursleys' babysitter for Harry, turn out to be?",
+    "answer": "A Squib watching over Harry for Dumbledore",
+    "accept": [
+     "Squib",
+     "Order",
+     "Dumbledore"
+    ],
+    "hint": "She comes from a wizarding family but can't do magic.",
+    "explanation": "Mrs Figg could see the Dementors and testified at Harry's hearing. She bored him with cat photos on purpose so the Dursleys would keep sending him.",
+    "source": "Order of the Phoenix, ch. 2 and 8"
+   }
+  },
+  {
+   "id": "m100",
+   "type": "single",
+   "category": "places",
+   "book": 7,
+   "pl": {
+    "question": "Dokąd teleportowało się trio, uciekając z wesela Billa i Fleur?",
+    "answer": "Na Tottenham Court Road w Londynie",
+    "accept": [
+     "Tottenham",
+     "Tottenham Court Road",
+     "Londyn",
+     "Londynu",
+     "London"
+    ],
+    "hint": "Hermiona pomyślała o ruchliwej ulicy w mugolskim Londynie.",
+    "explanation": "W kawiarni przy tej ulicy zaatakowało ich dwóch śmierciożerców. Potem schronili się przy Grimmauld Place.",
+    "source": "Insygnia Śmierci, rozdz. 9"
+   },
+   "en": {
+    "question": "Where did the trio Disapparate to when fleeing Bill and Fleur's wedding?",
+    "answer": "Tottenham Court Road in London",
+    "accept": [
+     "Tottenham",
+     "Tottenham Court Road",
+     "London"
+    ],
+    "hint": "Hermione thought of a busy street in Muggle London.",
+    "explanation": "Two Death Eaters attacked them in a café there. Afterwards they hid at Grimmauld Place.",
+    "source": "Deathly Hallows, ch. 9"
+   }
   }
  ]
 }

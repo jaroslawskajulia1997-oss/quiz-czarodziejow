@@ -3046,6 +3046,1009 @@
     "explanation": "Hermione freed the dragon and leapt onto its back, the boys after her. It burst up through the bank and flew out over London.",
     "source": "Deathly Hallows, ch. 26"
    }
+  },
+  {
+   "id": "h075",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 3,
+   "pl": {
+    "question": "Czego o Mapie Huncwotów w ogóle nie wyjaśnia film „Więzień Azkabanu”, choć książka mówi o tym wprost?",
+    "answer": "Że jej autorami byli Lupin, Glizdogon, Syriusz i James – ojciec Harry'ego",
+    "accept": [
+     "autorzy",
+     "autorami",
+     "stworzyli",
+     "zrobili",
+     "huncwoci",
+     "Lupin",
+     "James",
+     "ojciec",
+     "Rogacz",
+     "Lunatyk",
+     "authors"
+    ],
+    "hint": "Kim byli Lunatyk, Glizdogon, Łapa i Rogacz?",
+    "explanation": "W książce Lupin opowiada, że mapę zrobiła ich czwórka w czasach szkolnych. W filmie Harry nie dowiaduje się, że jeden z twórców to jego ojciec.",
+    "source": "Więzień Azkabanu, rozdz. 18; film Więzień Azkabanu (2004)"
+   },
+   "en": {
+    "question": "What does the Prisoner of Azkaban film never explain about the Marauder's Map, though the book states it plainly?",
+    "answer": "That its makers were Lupin, Wormtail, Sirius and James – Harry's father",
+    "accept": [
+     "makers",
+     "made",
+     "authors",
+     "created",
+     "Marauders",
+     "Lupin",
+     "James",
+     "father",
+     "Prongs",
+     "Moony"
+    ],
+    "hint": "Who were Moony, Wormtail, Padfoot and Prongs?",
+    "explanation": "In the book Lupin explains the four of them made the map at school. In the film Harry never learns that one of its makers was his father.",
+    "source": "Prisoner of Azkaban, ch. 18; Prisoner of Azkaban film (2004)"
+   }
+  },
+  {
+   "id": "h076",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 3,
+   "pl": {
+    "question": "Kiedy Harry dostaje Błyskawicę w filmie „Więzień Azkabanu”, a kiedy w książce?",
+    "answer": "W filmie na samym końcu; w książce na Boże Narodzenie",
+    "hint": "Książka: prezent bez liściku pod choinką. Film: ostatnia scena.",
+    "explanation": "W książce McGonagall zabiera miotłę na kilka tygodni, by sprawdzić, czy nie ma na niej klątwy. W filmie Harry rozpakowuje ją dopiero w finałowej scenie.",
+    "source": "Więzień Azkabanu, rozdz. 11; film Więzień Azkabanu (2004)",
+    "items": [
+     {
+      "label": "Film – na samym końcu",
+      "accept": [
+       "koniec",
+       "końcu",
+       "na końcu",
+       "ostatnia scena",
+       "ostatniej scenie",
+       "finał"
+      ]
+     },
+     {
+      "label": "Książka – na Boże Narodzenie",
+      "accept": [
+       "boże narodzenie",
+       "święta",
+       "świętach",
+       "gwiazdka",
+       "wigilia"
+      ]
+     }
+    ]
+   },
+   "en": {
+    "question": "When does Harry get the Firebolt in the Prisoner of Azkaban film, and when in the book?",
+    "answer": "In the film at the very end; in the book at Christmas",
+    "hint": "Book: an unsigned present under the tree. Film: the last scene.",
+    "explanation": "In the book McGonagall confiscates the broom for weeks to check it for curses. In the film Harry unwraps it only in the final scene.",
+    "source": "Prisoner of Azkaban, ch. 11; Prisoner of Azkaban film (2004)",
+    "items": [
+     {
+      "label": "Film – at the very end",
+      "accept": [
+       "end",
+       "final scene",
+       "last scene"
+      ]
+     },
+     {
+      "label": "Book – at Christmas",
+      "accept": [
+       "christmas"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "h077",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 4,
+   "pl": {
+    "question": "Którzy bohaterowie, obecni na początku książki „Czara Ognia”, jako jedyni nie pojawiają się w tym filmie wcale?",
+    "answer": "Dursleyowie",
+    "accept": [
+     "Dursley",
+     "Dursleyowie",
+     "Dursleyów",
+     "Vernon",
+     "Petunia",
+     "Dudley",
+     "wujostwo"
+    ],
+    "hint": "W książce pan Weasley rozwala im kominek.",
+    "explanation": "Czara Ognia to jedyny film serii bez Dursleyów. W książce Weasleyowie przybywają po Harry'ego przez zamurowany kominek, a Dudley zjada toffi Freda.",
+    "source": "Czara Ognia, rozdz. 3–4; film Czara Ognia (2005)"
+   },
+   "en": {
+    "question": "Which characters, present at the start of the Goblet of Fire book, are the only ones not to appear in that film at all?",
+    "answer": "The Dursleys",
+    "accept": [
+     "Dursley",
+     "Dursleys",
+     "Vernon",
+     "Petunia",
+     "Dudley"
+    ],
+    "hint": "In the book Mr Weasley blows up their fireplace.",
+    "explanation": "Goblet of Fire is the only film without the Dursleys. In the book the Weasleys arrive through the boarded-up fireplace and Dudley eats Fred's toffee.",
+    "source": "Goblet of Fire, ch. 3–4; Goblet of Fire film (2005)"
+   }
+  },
+  {
+   "id": "h078",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 4,
+   "pl": {
+    "question": "Kogo film „Czara Ognia” pokazuje już w pierwszej scenie w domu Riddle'ów, choć książka ujawnia jego rolę dopiero pod koniec?",
+    "answer": "Barty'ego Croucha juniora",
+    "accept": [
+     "Crouch",
+     "Croucha",
+     "Barty",
+     "Bartemiusz",
+     "junior"
+    ],
+    "hint": "Później przez cały rok udawał kogoś innego.",
+    "explanation": "W książce w domu Riddle'ów są tylko Voldemort i Glizdogon, a o „wiernym słudze” w Hogwarcie wiadomo jedynie z rozmowy. Film pokazuje widzom Croucha od razu.",
+    "source": "Czara Ognia, rozdz. 1 i 35; film Czara Ognia (2005)"
+   },
+   "en": {
+    "question": "Whom does the Goblet of Fire film show in the very first Riddle House scene, though the book reveals his role only near the end?",
+    "answer": "Barty Crouch Junior",
+    "accept": [
+     "Crouch",
+     "Barty",
+     "junior"
+    ],
+    "hint": "He later spent a whole year pretending to be someone else.",
+    "explanation": "In the book only Voldemort and Wormtail are in the Riddle House; the 'faithful servant' at Hogwarts is just mentioned. The film shows Crouch straight away.",
+    "source": "Goblet of Fire, ch. 1 and 35; Goblet of Fire film (2005)"
+   }
+  },
+  {
+   "id": "h079",
+   "type": "multi",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Wymień cztery domy amerykańskiej szkoły Ilvermorny.",
+    "answer": "Horned Serpent (Rogaty Wąż), Wampus, Thunderbird (Ptak Gromu), Pukwudgie",
+    "items": [
+     {
+      "label": "Horned Serpent (Rogaty Wąż)",
+      "accept": [
+       "horned serpent",
+       "serpent",
+       "rogaty wąż",
+       "rogaty waz",
+       "wąż",
+       "waz"
+      ]
+     },
+     {
+      "label": "Wampus",
+      "accept": [
+       "wampus"
+      ]
+     },
+     {
+      "label": "Thunderbird (Ptak Gromu)",
+      "accept": [
+       "thunderbird",
+       "ptak gromu",
+       "gromoptak",
+       "grom"
+      ]
+     },
+     {
+      "label": "Pukwudgie",
+      "accept": [
+       "pukwudgie",
+       "pukwudż",
+       "pukwudz"
+      ]
+     }
+    ],
+    "hint": "Każdy dom nosi imię magicznego stworzenia z Ameryki Północnej.",
+    "explanation": "Według tekstu Rowling domy nazwali założyciele szkoły na cześć ulubionych stworzeń. Nazwy nie mają oficjalnych polskich odpowiedników, dlatego podajemy angielskie.",
+    "source": "Wizarding World, J.K. Rowling: Ilvermorny School of Witchcraft and Wizardry"
+   },
+   "en": {
+    "question": "Name the four houses of the American school Ilvermorny.",
+    "answer": "Horned Serpent, Wampus, Thunderbird, Pukwudgie",
+    "items": [
+     {
+      "label": "Horned Serpent",
+      "accept": [
+       "horned serpent",
+       "serpent"
+      ]
+     },
+     {
+      "label": "Wampus",
+      "accept": [
+       "wampus"
+      ]
+     },
+     {
+      "label": "Thunderbird",
+      "accept": [
+       "thunderbird"
+      ]
+     },
+     {
+      "label": "Pukwudgie",
+      "accept": [
+       "pukwudgie"
+      ]
+     }
+    ],
+    "hint": "Each is named after a magical creature of North America.",
+    "explanation": "According to Rowling's text the founders named the houses after their favourite creatures.",
+    "source": "Wizarding World, J.K. Rowling: Ilvermorny School of Witchcraft and Wizardry"
+   }
+  },
+  {
+   "id": "h080",
+   "type": "single",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Jak nazywa się amerykański odpowiednik Ministerstwa Magii?",
+    "answer": "MACUSA (Magiczny Kongres Stanów Zjednoczonych Ameryki)",
+    "accept": [
+     "MACUSA",
+     "makusa",
+     "kongres",
+     "Magiczny Kongres"
+    ],
+    "hint": "Skrót od angielskiej nazwy Kongresu.",
+    "explanation": "Rowling opisała jego powstanie w XVII wieku w tekstach o historii magii w Ameryce Północnej. Siedzibę w Nowym Jorku pokazuje film „Fantastyczne zwierzęta”.",
+    "source": "Wizarding World, J.K. Rowling: History of Magic in North America"
+   },
+   "en": {
+    "question": "What is the American equivalent of the Ministry of Magic called?",
+    "answer": "MACUSA (Magical Congress of the United States of America)",
+    "accept": [
+     "MACUSA",
+     "Magical Congress",
+     "Congress"
+    ],
+    "hint": "An abbreviation of the Congress's name.",
+    "explanation": "Rowling described its founding in the 17th century in her texts on magic in North America. Its New York headquarters appear in Fantastic Beasts.",
+    "source": "Wizarding World, J.K. Rowling: History of Magic in North America"
+   }
+  },
+  {
+   "id": "h081",
+   "type": "single",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Jak amerykańscy czarodzieje nazywają mugoli?",
+    "answer": "No-Maj (nie-magowie)",
+    "accept": [
+     "no-maj",
+     "nomaj",
+     "no maj",
+     "niemag",
+     "nie-mag",
+     "niemagowie",
+     "nie-magowie"
+    ],
+    "hint": "Skrót od „no magic”.",
+    "explanation": "Termin pojawia się w tekstach Rowling o Ameryce i w filmie „Fantastyczne zwierzęta i jak je znaleźć”.",
+    "source": "Wizarding World, J.K. Rowling: History of Magic in North America; film Fantastyczne zwierzęta (2016)"
+   },
+   "en": {
+    "question": "What do American wizards call Muggles?",
+    "answer": "No-Maj",
+    "accept": [
+     "no-maj",
+     "nomaj",
+     "no maj"
+    ],
+    "hint": "Short for 'no magic'.",
+    "explanation": "The term appears in Rowling's texts on America and in Fantastic Beasts and Where to Find Them.",
+    "source": "Wizarding World, J.K. Rowling: History of Magic in North America; Fantastic Beasts film (2016)"
+   }
+  },
+  {
+   "id": "h082",
+   "type": "single",
+   "category": "hogwarts",
+   "book": 4,
+   "pl": {
+    "question": "Do którego z założycieli Hogwartu należała pierwotnie Tiara Przydziału?",
+    "answer": "Do Godryka Gryffindora",
+    "accept": [
+     "Gryffindor",
+     "Gryffindora",
+     "Godryk",
+     "Godryka",
+     "Godric"
+    ],
+    "hint": "Zdjął ją z własnej głowy, żeby wybierała za założycieli.",
+    "explanation": "Tiara śpiewa o tym w Czarze Ognia, a Rowling potwierdza w tekście o Tiarze, że był to kapelusz Gryffindora zaczarowany przez wszystkich czworo.",
+    "source": "Czara Ognia, rozdz. 12; Wizarding World, J.K. Rowling: The Sorting Hat"
+   },
+   "en": {
+    "question": "To which Hogwarts founder did the Sorting Hat originally belong?",
+    "answer": "Godric Gryffindor",
+    "accept": [
+     "Gryffindor",
+     "Godric"
+    ],
+    "hint": "He took it off his own head so it could choose for the founders.",
+    "explanation": "The Hat sings about it in Goblet of Fire, and Rowling's text confirms it was Gryffindor's hat, enchanted by all four.",
+    "source": "Goblet of Fire, ch. 12; Wizarding World, J.K. Rowling: The Sorting Hat"
+   }
+  },
+  {
+   "id": "h083",
+   "type": "single",
+   "category": "wizarding_world",
+   "book": 5,
+   "pl": {
+    "question": "Jaką prawdę o swojej rodzinie ukrywała Dolores Umbridge, chwaląc się czystą krwią?",
+    "answer": "Jej matka była mugolką (a brat charłakiem)",
+    "accept": [
+     "mugolka",
+     "mugolką",
+     "mugol",
+     "matka",
+     "półkrwi",
+     "polkrwi",
+     "charłak",
+     "Muggle"
+    ],
+    "hint": "Chodzi o jej matkę.",
+    "explanation": "Według tekstu Rowling ojciec Dolores był czarodziejem, matka mugolką, a młodszy brat charłakiem. Dolores zerwała z nimi kontakt i zmyślała szlachetnych przodków.",
+    "source": "Wizarding World, J.K. Rowling: Dolores Umbridge"
+   },
+   "en": {
+    "question": "What truth about her family did Dolores Umbridge hide while boasting of pure blood?",
+    "answer": "Her mother was a Muggle (and her brother a Squib)",
+    "accept": [
+     "muggle",
+     "mother",
+     "half-blood",
+     "squib"
+    ],
+    "hint": "It's about her mother.",
+    "explanation": "According to Rowling's text her father was a wizard, her mother a Muggle and her younger brother a Squib. Dolores cut them off and invented grand ancestors.",
+    "source": "Wizarding World, J.K. Rowling: Dolores Umbridge"
+   }
+  },
+  {
+   "id": "h084",
+   "type": "single",
+   "category": "characters",
+   "book": 7,
+   "pl": {
+    "question": "O co mała Petunia prosiła w liście do Dumbledore'a?",
+    "answer": "O przyjęcie do Hogwartu",
+    "accept": [
+     "Hogwart",
+     "Hogwartu",
+     "przyjęcie",
+     "przyjęli",
+     "Hogwarts"
+    ],
+    "hint": "Zazdrościła siostrze.",
+    "explanation": "Harry zobaczył to we wspomnieniach Snape'a: Dumbledore uprzejmie odmówił, a Petunia od tej pory nazywała siostrę dziwadłem.",
+    "source": "Insygnia Śmierci, rozdz. 33"
+   },
+   "en": {
+    "question": "What did young Petunia ask for in her letter to Dumbledore?",
+    "answer": "To be let into Hogwarts",
+    "accept": [
+     "Hogwarts",
+     "admission",
+     "let in"
+    ],
+    "hint": "She envied her sister.",
+    "explanation": "Harry saw it in Snape's memories: Dumbledore kindly refused, and Petunia went on calling her sister a freak.",
+    "source": "Deathly Hallows, ch. 33"
+   }
+  },
+  {
+   "id": "h085",
+   "type": "single",
+   "category": "characters",
+   "book": 5,
+   "pl": {
+    "question": "Jakie motto rodu Blacków widnieje na rodzinnym gobelinie?",
+    "answer": "„Toujours pur” (zawsze czysty)",
+    "accept": [
+     "toujours pur",
+     "toujours",
+     "zawsze czysty",
+     "zawsze czyści",
+     "always pure"
+    ],
+    "hint": "Po francusku, o czystości krwi.",
+    "explanation": "Syriusz pokazał Harry'emu gobelin z drzewem rodu, na którym jego imię wypalono, gdy uciekł z domu w wieku szesnastu lat.",
+    "source": "Zakon Feniksa, rozdz. 6"
+   },
+   "en": {
+    "question": "What is the Black family motto on the family tapestry?",
+    "answer": "'Toujours pur' (always pure)",
+    "accept": [
+     "toujours pur",
+     "toujours",
+     "always pure"
+    ],
+    "hint": "In French, about pure blood.",
+    "explanation": "Sirius showed Harry the family-tree tapestry, where his name had been burned off when he ran away at sixteen.",
+    "source": "Order of the Phoenix, ch. 6"
+   }
+  },
+  {
+   "id": "h086",
+   "type": "single",
+   "category": "characters",
+   "book": 4,
+   "pl": {
+    "question": "Jak miała na imię matka Hagrida?",
+    "answer": "Fridwulfa",
+    "accept": [
+     "Fridwulfa",
+     "Fridwulfy"
+    ],
+    "hint": "Była olbrzymką.",
+    "explanation": "Rita Skeeter ujawniła w gazecie, że matką Hagrida była olbrzymka. Odeszła, gdy był mały, a wychował go ojciec-czarodziej.",
+    "source": "Czara Ognia, rozdz. 23–24"
+   },
+   "en": {
+    "question": "What was the name of Hagrid's mother?",
+    "answer": "Fridwulfa",
+    "accept": [],
+    "hint": "She was a giantess.",
+    "explanation": "Rita Skeeter revealed in the paper that Hagrid's mother was a giantess. She left when he was small and his wizard father raised him.",
+    "source": "Goblet of Fire, ch. 23–24"
+   }
+  },
+  {
+   "id": "h087",
+   "type": "single",
+   "category": "creatures",
+   "book": 7,
+   "pl": {
+    "question": "Kto udawał Rona leżącego w łóżku w Norze, gdy Ron wyruszył z Harrym?",
+    "answer": "Ghul z poddasza",
+    "accept": [
+     "ghul",
+     "ghula",
+     "upiór",
+     "upiora",
+     "ghoul"
+    ],
+    "hint": "Mieszkał na strychu Nory od lat i zwykle hałasował rurami.",
+    "explanation": "Weasleyowie ubrali ghula w piżamę Rona i ogłosili, że chłopiec ma bardzo zaraźliwą chorobę. Dzięki temu nikt nie szukał Rona.",
+    "source": "Insygnia Śmierci, rozdz. 6"
+   },
+   "en": {
+    "question": "Who pretended to be Ron sick in bed at the Burrow while Ron was away with Harry?",
+    "answer": "The ghoul from the attic",
+    "accept": [
+     "ghoul"
+    ],
+    "hint": "It had lived in the Burrow's attic for years, banging on the pipes.",
+    "explanation": "The Weasleys dressed the ghoul in Ron's pyjamas and said he had a highly contagious disease, so no one looked for Ron.",
+    "source": "Deathly Hallows, ch. 6"
+   }
+  },
+  {
+   "id": "h088",
+   "type": "single",
+   "category": "spells",
+   "book": 4,
+   "pl": {
+    "question": "Jak nazywa się zjawisko, gdy różdżki Harry'ego i Voldemorta połączyły się złotą nicią na cmentarzu?",
+    "answer": "Priori Incantatem",
+    "accept": [
+     "priori",
+     "incantatem"
+    ],
+    "hint": "Dwie różdżki z piórami tego samego feniksa.",
+    "explanation": "Różdżka Voldemorta wyrzuciła echa ostatnich zaklęć. Dumbledore wyjaśnił, że to skutek bliźniaczych rdzeni z piór Fawkesa.",
+    "source": "Czara Ognia, rozdz. 34 i 36"
+   },
+   "en": {
+    "question": "What is the effect called when Harry's and Voldemort's wands connected with a golden thread in the graveyard?",
+    "answer": "Priori Incantatem",
+    "accept": [
+     "priori",
+     "incantatem"
+    ],
+    "hint": "Two wands with feathers from the same phoenix.",
+    "explanation": "Voldemort's wand regurgitated echoes of its last spells. Dumbledore explained it was due to the twin cores from Fawkes's feathers.",
+    "source": "Goblet of Fire, ch. 34 and 36"
+   }
+  },
+  {
+   "id": "h089",
+   "type": "multi",
+   "category": "dark_magic",
+   "book": 4,
+   "pl": {
+    "question": "Czyje echa wyszły z różdżki Voldemorta podczas Priori Incantatem?",
+    "answer": "Cedrika, Franka Bryce'a, Berty Jorkins, Lily i Jamesa Potterów",
+    "items": [
+     {
+      "label": "Cedrik Diggory",
+      "accept": [
+       "cedrik",
+       "cedric",
+       "diggory"
+      ]
+     },
+     {
+      "label": "Frank Bryce",
+      "accept": [
+       "frank",
+       "bryce"
+      ]
+     },
+     {
+      "label": "Berta Jorkins",
+      "accept": [
+       "berta",
+       "bertha",
+       "jorkins"
+      ]
+     },
+     {
+      "label": "Lily Potter",
+      "accept": [
+       "lily",
+       "matka",
+       "mama"
+      ]
+     },
+     {
+      "label": "James Potter",
+      "accept": [
+       "james",
+       "ojciec",
+       "tata"
+      ]
+     }
+    ],
+    "hint": "Ofiary Voldemorta, od najnowszej do najstarszej.",
+    "explanation": "Echa pojawiały się w odwrotnej kolejności niż zabójstwa. Osłoniły Harry'ego, a James powiedział mu, by puścił połączenie i biegł do świstoklika.",
+    "source": "Czara Ognia, rozdz. 34"
+   },
+   "en": {
+    "question": "Whose echoes came out of Voldemort's wand during Priori Incantatem?",
+    "answer": "Cedric, Frank Bryce, Bertha Jorkins, Lily and James Potter",
+    "items": [
+     {
+      "label": "Cedric Diggory",
+      "accept": [
+       "cedric",
+       "diggory"
+      ]
+     },
+     {
+      "label": "Frank Bryce",
+      "accept": [
+       "frank",
+       "bryce"
+      ]
+     },
+     {
+      "label": "Bertha Jorkins",
+      "accept": [
+       "bertha",
+       "jorkins"
+      ]
+     },
+     {
+      "label": "Lily Potter",
+      "accept": [
+       "lily",
+       "mother",
+       "mum"
+      ]
+     },
+     {
+      "label": "James Potter",
+      "accept": [
+       "james",
+       "father",
+       "dad"
+      ]
+     }
+    ],
+    "hint": "Voldemort's victims, from most recent to oldest.",
+    "explanation": "The echoes came out in reverse order of the killings. They shielded Harry, and James told him to break the connection and run for the Portkey.",
+    "source": "Goblet of Fire, ch. 34"
+   }
+  },
+  {
+   "id": "h090",
+   "type": "multi",
+   "category": "objects",
+   "book": 1,
+   "pl": {
+    "question": "Ile sykli ma galeon i ile knutów ma sykl?",
+    "answer": "Galeon = 17 sykli, sykl = 29 knutów",
+    "items": [
+     {
+      "label": "17 sykli w galeonie",
+      "accept": [
+       "17",
+       "siedemnaście"
+      ]
+     },
+     {
+      "label": "29 knutów w syklu",
+      "accept": [
+       "29",
+       "dwadzieścia dziewięć"
+      ]
+     }
+    ],
+    "hint": "Hagrid tłumaczy to Harry'emu w drodze do banku.",
+    "explanation": "Galeony są złote, sykle srebrne, a knuty brązowe. Liczby są celowo „dziwne” – w przeciwieństwie do dziesiętnych pieniędzy mugoli.",
+    "source": "Kamień Filozoficzny, rozdz. 5"
+   },
+   "en": {
+    "question": "How many Sickles in a Galleon, and how many Knuts in a Sickle?",
+    "answer": "Galleon = 17 Sickles, Sickle = 29 Knuts",
+    "items": [
+     {
+      "label": "17 Sickles to a Galleon",
+      "accept": [
+       "17",
+       "seventeen"
+      ]
+     },
+     {
+      "label": "29 Knuts to a Sickle",
+      "accept": [
+       "29",
+       "twenty-nine",
+       "twenty nine"
+      ]
+     }
+    ],
+    "hint": "Hagrid explains it to Harry on the way to the bank.",
+    "explanation": "Galleons are gold, Sickles silver, Knuts bronze. The numbers are deliberately odd compared with decimal Muggle money.",
+    "source": "Philosopher's Stone, ch. 5"
+   }
+  },
+  {
+   "id": "h091",
+   "type": "single",
+   "category": "hogwarts",
+   "book": 1,
+   "pl": {
+    "question": "Jak brzmiało pierwsze hasło do wieży Gryffindoru, które poznał Harry?",
+    "answer": "Caput Draconis",
+    "accept": [
+     "caput",
+     "draconis"
+    ],
+    "hint": "Łacina – „głowa smoka”.",
+    "explanation": "Percy podał je pierwszorocznym, prowadząc ich do portretu Grubej Damy pierwszego wieczoru.",
+    "source": "Kamień Filozoficzny, rozdz. 7"
+   },
+   "en": {
+    "question": "What was the first Gryffindor Tower password Harry learned?",
+    "answer": "Caput Draconis",
+    "accept": [
+     "caput",
+     "draconis"
+    ],
+    "hint": "Latin – 'dragon's head'.",
+    "explanation": "Percy gave it to the first-years as he led them to the Fat Lady's portrait on the first evening.",
+    "source": "Philosopher's Stone, ch. 7"
+   }
+  },
+  {
+   "id": "h092",
+   "type": "single",
+   "category": "hogwarts",
+   "book": 1,
+   "pl": {
+    "question": "Ile klatek schodowych jest w Hogwarcie?",
+    "answer": "142",
+    "accept": [
+     "sto czterdzieści dwie",
+     "sto czterdziesci dwie"
+    ],
+    "hint": "Ponad sto czterdzieści.",
+    "explanation": "Niektóre schody w piątki prowadzą gdzie indziej, a inne mają znikający stopień, przez który trzeba przeskakiwać.",
+    "source": "Kamień Filozoficzny, rozdz. 8"
+   },
+   "en": {
+    "question": "How many staircases are there at Hogwarts?",
+    "answer": "142",
+    "accept": [
+     "one hundred and forty-two",
+     "hundred forty two"
+    ],
+    "hint": "Over a hundred and forty.",
+    "explanation": "Some lead somewhere different on Fridays, others have a vanishing step you have to jump.",
+    "source": "Philosopher's Stone, ch. 8"
+   }
+  },
+  {
+   "id": "h093",
+   "type": "single",
+   "category": "hogwarts",
+   "book": 2,
+   "pl": {
+    "question": "Ile razy uderzono tępym toporem Prawie Bezgłowego Nicka, a głowa i tak nie odpadła całkiem?",
+    "answer": "45",
+    "accept": [
+     "czterdzieści pięć",
+     "czterdziesci piec"
+    ],
+    "hint": "Ponad czterdzieści.",
+    "explanation": "Dlatego Nick nie mógł dołączyć do Polowania Bezgłowych – jego głowa trzyma się na skrawku skóry szyi.",
+    "source": "Komnata Tajemnic, rozdz. 8"
+   },
+   "en": {
+    "question": "How many times was Nearly Headless Nick hit with a blunt axe without his head coming fully off?",
+    "answer": "45",
+    "accept": [
+     "forty-five",
+     "forty five"
+    ],
+    "hint": "More than forty.",
+    "explanation": "That's why Nick couldn't join the Headless Hunt – his head hangs on by a bit of neck skin.",
+    "source": "Chamber of Secrets, ch. 8"
+   }
+  },
+  {
+   "id": "h094",
+   "type": "single",
+   "category": "quidditch",
+   "book": null,
+   "pl": {
+    "question": "Ile fauli wymienia się w quidditchu, które według legendy popełniono wszystkie w jednym meczu – finale pierwszych Mistrzostw Świata w 1473 r.?",
+    "answer": "700",
+    "accept": [
+     "siedemset"
+    ],
+    "hint": "Okrągła liczba w setkach.",
+    "explanation": "Książka „Quidditch przez wieki” podaje, że lista fauli nigdy nie została upubliczniona w całości, by czarodzieje nie podłapali pomysłów.",
+    "source": "Quidditch przez wieki, rozdz. 6"
+   },
+   "en": {
+    "question": "How many fouls are there in Quidditch – all said to have been committed in one match, the first World Cup final of 1473?",
+    "answer": "700",
+    "accept": [
+     "seven hundred"
+    ],
+    "hint": "A round number in the hundreds.",
+    "explanation": "Quidditch Through the Ages says the full list was never made public, so that wizards wouldn't 'get ideas'.",
+    "source": "Quidditch Through the Ages, ch. 6"
+   }
+  },
+  {
+   "id": "h095",
+   "type": "single",
+   "category": "quidditch",
+   "book": null,
+   "pl": {
+    "question": "Kto wynalazł złotego znicza?",
+    "answer": "Bowman Wright",
+    "accept": [
+     "Bowman",
+     "Wright"
+    ],
+    "hint": "Mistrz zaklinania metali z Doliny Godryka.",
+    "explanation": "Znicz zastąpił w grze żywego, chronionego ptaszka, którego wcześniej łapano. Opisuje to „Quidditch przez wieki”.",
+    "source": "Quidditch przez wieki, rozdz. 4"
+   },
+   "en": {
+    "question": "Who invented the Golden Snitch?",
+    "answer": "Bowman Wright",
+    "accept": [
+     "Bowman",
+     "Wright"
+    ],
+    "hint": "A metal-charmer from Godric's Hollow.",
+    "explanation": "The Snitch replaced a live, protected bird that used to be caught in the game, as told in Quidditch Through the Ages.",
+    "source": "Quidditch Through the Ages, ch. 4"
+   }
+  },
+  {
+   "id": "h096",
+   "type": "single",
+   "category": "characters",
+   "book": 5,
+   "pl": {
+    "question": "Który inny chłopiec pasował do przepowiedni Trelawney, zanim Voldemort wybrał Harry'ego?",
+    "answer": "Neville Longbottom",
+    "accept": [
+     "Neville",
+     "Longbottom"
+    ],
+    "hint": "Urodził się dzień wcześniej niż Harry, pod koniec lipca.",
+    "explanation": "Obaj urodzili się pod koniec lipca, a ich rodzice trzykrotnie przeciwstawili się Voldemortowi. Voldemort wybrał półkrwi chłopca, podobnego do siebie.",
+    "source": "Zakon Feniksa, rozdz. 37"
+   },
+   "en": {
+    "question": "Which other boy fitted Trelawney's prophecy before Voldemort chose Harry?",
+    "answer": "Neville Longbottom",
+    "accept": [
+     "Neville",
+     "Longbottom"
+    ],
+    "hint": "Born the day before Harry, at the end of July.",
+    "explanation": "Both were born at the end of July to parents who had thrice defied Voldemort. Voldemort chose the half-blood boy, like himself.",
+    "source": "Order of the Phoenix, ch. 37"
+   }
+  },
+  {
+   "id": "h097",
+   "type": "single",
+   "category": "places",
+   "book": 7,
+   "pl": {
+    "question": "W co zamienia się pomnik poległych w Dolinie Godryka, gdy przechodzi obok niego czarodziej?",
+    "answer": "W posąg Lily i Jamesa z małym Harrym",
+    "accept": [
+     "posąg",
+     "posag",
+     "Potterów",
+     "Potter",
+     "rodzice",
+     "rodziców",
+     "Harry",
+     "Harrym",
+     "statue"
+    ],
+    "hint": "Mugole widzą zwykły obelisk.",
+    "explanation": "Harry i Hermiona przeszli obok pomnika w Wigilię i zobaczyli rodzinę Harry'ego wyrzeźbioną w kamieniu.",
+    "source": "Insygnia Śmierci, rozdz. 16"
+   },
+   "en": {
+    "question": "What does the war memorial in Godric's Hollow turn into when a wizard passes?",
+    "answer": "A statue of Lily and James holding baby Harry",
+    "accept": [
+     "statue",
+     "Potters",
+     "parents",
+     "Harry"
+    ],
+    "hint": "Muggles see an ordinary obelisk.",
+    "explanation": "Harry and Hermione passed it on Christmas Eve and saw his family carved in stone.",
+    "source": "Deathly Hallows, ch. 16"
+   }
+  },
+  {
+   "id": "h098",
+   "type": "single",
+   "category": "places",
+   "book": 5,
+   "pl": {
+    "question": "Która sala w Departamencie Tajemnic jest zawsze zamknięta?",
+    "answer": "Ta, w której badana jest miłość",
+    "accept": [
+     "miłość",
+     "milosc",
+     "miłości",
+     "love"
+    ],
+    "hint": "Dumbledore twierdzi, że w niej kryje się moc, której Voldemort nie zna.",
+    "explanation": "Harry nie zdołał otworzyć tych drzwi nawet nożem Syriusza. Dumbledore wyjaśnił potem, że to właśnie miłość ocaliła Harry'ego.",
+    "source": "Zakon Feniksa, rozdz. 34 i 37"
+   },
+   "en": {
+    "question": "Which room in the Department of Mysteries is always kept locked?",
+    "answer": "The one where love is studied",
+    "accept": [
+     "love"
+    ],
+    "hint": "Dumbledore says it holds a power Voldemort doesn't know.",
+    "explanation": "Harry couldn't open the door even with Sirius's knife. Dumbledore later explained that love was what had saved Harry.",
+    "source": "Order of the Phoenix, ch. 34 and 37"
+   }
+  },
+  {
+   "id": "h099",
+   "type": "single",
+   "category": "characters",
+   "book": 7,
+   "pl": {
+    "question": "Kto spanikował i deportował się w akcji siedmiu Potterów, przez co Szalonooki został bez ochrony?",
+    "answer": "Mundungus Fletcher",
+    "accept": [
+     "Mundungus",
+     "Fletcher",
+     "Dung"
+    ],
+    "hint": "Ten drobny złodziejaszek namówił też Zakon na plan z eliksirem wielosokowym.",
+    "explanation": "Gdy pojawił się Voldemort, Mundungus zniknął, a klątwa trafiła Moody'ego w twarz. Bill i Lupin nie zdołali odnaleźć ciała.",
+    "source": "Insygnia Śmierci, rozdz. 5"
+   },
+   "en": {
+    "question": "Who panicked and Disapparated during the Seven Potters, leaving Mad-Eye unprotected?",
+    "answer": "Mundungus Fletcher",
+    "accept": [
+     "Mundungus",
+     "Fletcher",
+     "Dung"
+    ],
+    "hint": "This petty thief had also suggested the Polyjuice plan.",
+    "explanation": "When Voldemort appeared Mundungus vanished and a curse hit Moody in the face. Bill and Lupin couldn't recover the body.",
+    "source": "Deathly Hallows, ch. 5"
+   }
+  },
+  {
+   "id": "h100",
+   "type": "multi",
+   "category": "characters",
+   "book": 7,
+   "pl": {
+    "question": "Pod jakimi nazwiskami i dokąd Hermiona wysłała rodziców, zmieniając im pamięć?",
+    "answer": "Jako Wendell i Monica Wilkinsowie do Australii",
+    "items": [
+     {
+      "label": "Wendell i Monica Wilkins",
+      "accept": [
+       "wilkins",
+       "wilkinsowie",
+       "wendell",
+       "monica"
+      ]
+     },
+     {
+      "label": "Australia",
+      "accept": [
+       "australia",
+       "australii"
+      ]
+     }
+    ],
+    "hint": "Kraj daleko, na drugiej półkuli.",
+    "explanation": "Hermiona sprawiła, że rodzice uwierzyli, iż nigdy nie mieli córki i marzą o przeprowadzce. W filmie widać tylko, jak znika ze zdjęć.",
+    "source": "Insygnia Śmierci, rozdz. 6"
+   },
+   "en": {
+    "question": "Under what names and where did Hermione send her parents after modifying their memories?",
+    "answer": "As Wendell and Monica Wilkins, to Australia",
+    "items": [
+     {
+      "label": "Wendell and Monica Wilkins",
+      "accept": [
+       "wilkins",
+       "wendell",
+       "monica"
+      ]
+     },
+     {
+      "label": "Australia",
+      "accept": [
+       "australia"
+      ]
+     }
+    ],
+    "hint": "A country far away, in the other hemisphere.",
+    "explanation": "Hermione made her parents believe they never had a daughter and longed to move. The film only shows her vanishing from photos.",
+    "source": "Deathly Hallows, ch. 6"
+   }
   }
  ]
 }
