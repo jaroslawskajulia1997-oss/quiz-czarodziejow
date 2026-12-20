@@ -158,11 +158,12 @@ async function startGame(players, level, category = ms.draft ? ms.draft.category
     const me = profiles.nickKey(app.getProfile().nick);
     const others = players.filter((p) => profiles.nickKey(p.nick) !== me);
     const merged = [...others, ...ms.recent.filter((r) => !others.some((o) => profiles.nickKey(o.nick) === profiles.nickKey(r.nick)))].slice(0, 8);
-    await storage.set('recentPlayers', merged);
+    try { await storage.set('recentPlayers', merged); } catch (e) { console.error(e); }
     showHandover();
   } catch (e) {
     console.error(e);
-    showError('multi');
+    if (e && e.code === 'no-questions') return renderSetup(t('multi.errNoQuestions'));
+    showError('multi', e);
   }
 }
 

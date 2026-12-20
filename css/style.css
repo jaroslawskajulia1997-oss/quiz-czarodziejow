@@ -373,3 +373,4 @@ ul.plain { list-style: none; margin: 0; padding: 0; }
 .proposal .pq { font-weight: 700; margin: 6px 0; }
 .proposal p + p { margin-top: 4px; }
 .btn + .scoreboard, .hand + .scoreboard { margin-top: 16px; }
+.err-code { margin-top: 18px; word-break: break-word; opacity: .7; }

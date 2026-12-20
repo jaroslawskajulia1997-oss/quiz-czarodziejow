@@ -185,6 +185,7 @@
     "errNick": "Every player needs a nickname (at least 2 characters).",
     "errHouse": "Choose a house for every player.",
     "errDup": "Players' nicknames must be different.",
+    "errNoQuestions": "There are no questions in this category at this level yet.",
     "turn": "Turn {n} of {total}",
     "handTitle": "Pass the phone to",
     "asks": "asks a question to",

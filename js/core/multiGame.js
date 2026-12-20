@@ -4,7 +4,7 @@
 // Stan gry to zwykły JSON zapisywany po każdej turze (pauza i wznawianie),
 // a w kolejnej wersji posłuży też do gry na osobnych telefonach.
 import { QUESTIONS_PER_ROUND, maxPoints } from './scoring.js';
-import { drawQuestionIds } from './questionBank.js';
+import { drawQuestionIds, countInCategory } from './questionBank.js';
 import { gradeFromVerdict, gradeFromFound } from './soloGame.js';
 import * as repo from './repository.js';
 
@@ -14,7 +14,13 @@ import * as repo from './repository.js';
  */
 export async function createMultiGame(opts) {
   const game = await buildMultiGame(opts);
-  await repo.saveGame(game);
+  try {
+    await repo.saveGame(game);
+  } catch (e) {
+    // Gra na jednym telefonie działa i bez zapisu – tracimy tylko możliwość wznowienia.
+    console.error('Nie udało się zapisać nowej gry', e);
+    game.unsaved = true;
+  }
   return game;
 }
 
@@ -22,15 +28,26 @@ export async function createMultiGame(opts) {
 export async function buildMultiGame({ players, level, category = 'all', transport = 'local', ownerNick, id }) {
   if (players.length < 2 || players.length > 3) throw new Error('Gra wieloosobowa wymaga 2 lub 3 graczy');
   const n = players.length;
+  const poolSize = await countInCategory(level, category);
+  if (!poolSize) throw Object.assign(new Error('Brak pytań w tej kategorii'), { code: 'no-questions' });
+  // Każdy gracz dostaje tyle samo pytań: 10 albo mniej, gdy kategoria jest mała.
+  const count = Math.min(QUESTIONS_PER_ROUND, poolSize);
   const perPlayer = [];
   const taken = [];
-  // Każdy gracz dostaje pytania, których jeszcze nie widział (i nie dostał nikt inny w tej grze).
   for (const p of players) {
-    const seen = await repo.getSeen(p.nick, level);
-    const draw = await drawQuestionIds({ level, category, count: QUESTIONS_PER_ROUND, seen, exclude: taken });
+    // Historia pytań jest pomocnicza – błąd bazy nie może zablokować gry.
+    let seen = [];
+    try { seen = await repo.getSeen(p.nick, level); } catch (e) { console.error('getSeen', e); }
+    // Najpierw pytania, których nikt inny w tej grze nie dostał…
+    let draw = await drawQuestionIds({ level, category, count, seen, exclude: taken });
+    // …a w małej kategorii dobieramy brakujące, nawet jeśli dostał je już ktoś inny.
+    if (draw.ids.length < count) {
+      const more = await drawQuestionIds({ level, category, count, seen: draw.seen, exclude: draw.ids });
+      draw = { ids: [...draw.ids, ...more.ids].slice(0, count), seen: more.seen };
+    }
     perPlayer.push(draw.ids);
     taken.push(...draw.ids);
-    await repo.setSeen(p.nick, p.house, level, draw.seen);
+    try { await repo.setSeen(p.nick, p.house, level, draw.seen); } catch (e) { console.error('setSeen', e); }
   }
   // Kolejność tur: A odpowiada (pyta B), B odpowiada (pyta C lub A), …
   const turns = [];

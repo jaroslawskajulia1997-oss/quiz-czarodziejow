@@ -185,6 +185,7 @@
     "errNick": "Każdy gracz musi mieć nick (co najmniej 2 znaki).",
     "errHouse": "Wybierz dom dla każdego gracza.",
     "errDup": "Nicki graczy muszą się różnić.",
+    "errNoQuestions": "W tej kategorii nie ma jeszcze pytań na tym poziomie.",
     "turn": "Tura {n} z {total}",
     "handTitle": "Przekaż telefon graczowi",
     "asks": "zadaje pytanie graczowi",

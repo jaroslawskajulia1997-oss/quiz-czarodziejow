@@ -19,9 +19,12 @@ export function topBar({ title = '', back = null, right = '' } = {}) {
   return `<header class="top">${left}<div class="title">${esc(title)}</div>${right || '<span class="spacer"></span>'}</header>`;
 }
 
-export function showError(retry) {
+/** Ekran błędu. `err` (opcjonalny) – krótki kod techniczny na dole, do zgłoszenia problemu. */
+export function showError(retry, err = null) {
+  const code = err ? String(err.code || err.name || 'error') + (err.message ? ': ' + err.message : '') : '';
   render(`<div class="error"><p>${esc(t('app.loadError'))}</p>
-    <button class="btn" data-action="${retry}">${esc(t('app.retry'))}</button></div>`);
+    <button class="btn" data-action="${retry}">${esc(t('app.retry'))}</button>
+    ${code ? `<p class="muted small err-code">${esc(code.slice(0, 160))}</p>` : ''}</div>`);
 }
 
 export function loading(text) {

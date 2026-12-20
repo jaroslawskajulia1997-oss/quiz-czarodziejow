@@ -628,5 +628,5 @@ root.addEventListener('click', (ev) => {
   if (!fn) return;
   if (el.type === 'checkbox') { fn(el); return; } // nie blokujemy zaznaczania
   ev.preventDefault();
-  Promise.resolve(fn(el)).catch((e) => { console.error(e); showError('restart'); });
+  Promise.resolve(fn(el)).catch((e) => { console.error(e); showError('restart', e); });
 });
