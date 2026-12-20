@@ -1283,6 +1283,764 @@
     "explanation": "McGonagall called Wood out of a lesson to introduce him to his new Seeker.",
     "source": "Philosopher's Stone, ch. 9"
    }
+  },
+  {
+   "id": "e049",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Jak ma na imię kuzyn Harry'ego, syn Dursleyów?",
+    "answer": "Dudley",
+    "accept": [],
+    "hint": "Rozpieszczony jedynak, który co roku dostaje stos prezentów.",
+    "explanation": "Dudley dostawał od rodziców wszystko, czego chciał, a z Harrym obchodził się okropnie. Pod koniec serii obaj żegnają się w zgodzie.",
+    "source": "Kamień Filozoficzny, rozdz. 1–2"
+   },
+   "en": {
+    "question": "What is the name of Harry's cousin, the Dursleys' son?",
+    "answer": "Dudley",
+    "accept": [
+     "Dudders",
+     "Diddy"
+    ],
+    "hint": "A spoiled only child who gets a mountain of presents every year.",
+    "explanation": "Dudley's parents gave him everything he wanted while he treated Harry horribly. By the end of the series they part on decent terms.",
+    "source": "Philosopher's Stone, ch. 1–2"
+   }
+  },
+  {
+   "id": "e050",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Jak ma na imię ciotka Harry'ego, siostra jego matki?",
+    "answer": "Petunia",
+    "accept": [
+     "Petunia Dursley"
+    ],
+    "hint": "Chuda pani z długą szyją, idealna do podglądania sąsiadów.",
+    "explanation": "Petunia jest siostrą Lily. Przyjęła osieroconego Harry'ego, ale przez lata ukrywała przed nim, kim byli jego rodzice.",
+    "source": "Kamień Filozoficzny, rozdz. 1"
+   },
+   "en": {
+    "question": "What is the name of Harry's aunt, his mother's sister?",
+    "answer": "Petunia",
+    "accept": [
+     "Petunia Dursley"
+    ],
+    "hint": "A thin woman with a long neck, handy for spying on the neighbours.",
+    "explanation": "Petunia is Lily's sister. She took in orphaned Harry but for years hid from him who his parents really were.",
+    "source": "Philosopher's Stone, ch. 1"
+   }
+  },
+  {
+   "id": "e051",
+   "type": "single",
+   "category": "hogwarts",
+   "book": 1,
+   "pl": {
+    "question": "Jakiego przedmiotu uczy profesor McGonagall?",
+    "answer": "Transmutacji",
+    "accept": [
+     "transmutacja",
+     "Transfiguration"
+    ],
+    "hint": "Zamienianie jednych rzeczy w inne, np. zapałki w igłę.",
+    "explanation": "Na pierwszej lekcji uczniowie zamieniali zapałkę w igłę – udało się to tylko Hermionie.",
+    "source": "Kamień Filozoficzny, rozdz. 8"
+   },
+   "en": {
+    "question": "What subject does Professor McGonagall teach?",
+    "answer": "Transfiguration",
+    "accept": [],
+    "hint": "Turning one thing into another, like a match into a needle.",
+    "explanation": "In the first lesson students tried to turn a match into a needle – only Hermione managed it.",
+    "source": "Philosopher's Stone, ch. 8"
+   }
+  },
+  {
+   "id": "e052",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Kto uczy zielarstwa w Hogwarcie?",
+    "answer": "Profesor Sprout",
+    "accept": [
+     "Sprout",
+     "Pomona Sprout"
+    ],
+    "hint": "Niska czarownica w połatanym kapeluszu, opiekunka Hufflepuffu.",
+    "explanation": "Pomona Sprout prowadzi zajęcia w cieplarniach i jest opiekunką domu Hufflepuff. To ona wyhodowała mandragory, które odczarowały spetryfikowanych.",
+    "source": "Kamień Filozoficzny, rozdz. 8; Komnata Tajemnic, rozdz. 6"
+   },
+   "en": {
+    "question": "Who teaches Herbology at Hogwarts?",
+    "answer": "Professor Sprout",
+    "accept": [
+     "Sprout",
+     "Pomona Sprout"
+    ],
+    "hint": "A small witch in a patched hat, Head of Hufflepuff.",
+    "explanation": "Pomona Sprout teaches in the greenhouses and is Head of Hufflepuff. She grew the Mandrakes that revived the Petrified students.",
+    "source": "Philosopher's Stone, ch. 8; Chamber of Secrets, ch. 6"
+   }
+  },
+  {
+   "id": "e053",
+   "type": "single",
+   "category": "hogwarts",
+   "book": 1,
+   "pl": {
+    "question": "Jak nazywa się duch Gryffindoru?",
+    "answer": "Prawie Bezgłowy Nick",
+    "accept": [
+     "Prawie Bezglowy Nick",
+     "Nick",
+     "Nearly Headless Nick"
+    ],
+    "hint": "Jego głowa trzyma się na kawałku skóry.",
+    "explanation": "Sir Nicholas de Mimsy-Porpington został ścięty tępym toporem – głowa nie odpadła do końca.",
+    "source": "Kamień Filozoficzny, rozdz. 7"
+   },
+   "en": {
+    "question": "What is the name of the Gryffindor ghost?",
+    "answer": "Nearly Headless Nick",
+    "accept": [
+     "Nick",
+     "Sir Nicholas"
+    ],
+    "hint": "His head hangs on by a flap of skin.",
+    "explanation": "Sir Nicholas de Mimsy-Porpington was beheaded with a blunt axe – his head never came all the way off.",
+    "source": "Philosopher's Stone, ch. 7"
+   }
+  },
+  {
+   "id": "e054",
+   "type": "single",
+   "category": "hogwarts",
+   "book": 2,
+   "pl": {
+    "question": "Jak nazywa się duch dziewczyny, który straszy w łazience na pierwszym piętrze?",
+    "answer": "Jęcząca Marta",
+    "accept": [
+     "Jeczaca Marta",
+     "Marta",
+     "Moaning Myrtle"
+    ],
+    "hint": "Stale płacze i zalewa łazienkę wodą.",
+    "explanation": "Marta zginęła w tej łazience pięćdziesiąt lat wcześniej, gdy spojrzała w oczy bazyliszka. W jej łazience jest wejście do Komnaty Tajemnic.",
+    "source": "Komnata Tajemnic, rozdz. 8 i 16"
+   },
+   "en": {
+    "question": "What is the name of the ghost who haunts the first-floor girls' bathroom?",
+    "answer": "Moaning Myrtle",
+    "accept": [
+     "Myrtle"
+    ],
+    "hint": "She cries constantly and floods the bathroom.",
+    "explanation": "Myrtle died in that bathroom fifty years earlier, looking into the Basilisk's eyes. The entrance to the Chamber of Secrets is in her bathroom.",
+    "source": "Chamber of Secrets, ch. 8 and 16"
+   }
+  },
+  {
+   "id": "e055",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Jaki kolor włosów mają wszyscy Weasleyowie?",
+    "answer": "Rudy",
+    "accept": [
+     "rude",
+     "rudy kolor",
+     "ruda",
+     "red",
+     "ginger"
+    ],
+    "hint": "Ten sam kolor co płomienie.",
+    "explanation": "Po rudych włosach Draco od razu rozpoznał w Ronie Weasleya – razem z piegami i używaną szatą.",
+    "source": "Kamień Filozoficzny, rozdz. 6"
+   },
+   "en": {
+    "question": "What colour hair do all the Weasleys have?",
+    "answer": "Red",
+    "accept": [
+     "red",
+     "ginger"
+    ],
+    "hint": "The colour of flames.",
+    "explanation": "Draco recognised Ron as a Weasley at once by his red hair, freckles and second-hand robes.",
+    "source": "Philosopher's Stone, ch. 6"
+   }
+  },
+  {
+   "id": "e056",
+   "type": "single",
+   "category": "quidditch",
+   "book": 1,
+   "pl": {
+    "question": "Kto uczył latania na miotle pierwszoroczniaków?",
+    "answer": "Pani Hooch",
+    "accept": [
+     "Hooch",
+     "madame Hooch"
+    ],
+    "hint": "Krótko obcięte siwe włosy i żółte oczy jak u jastrzębia. Sędziuje też mecze.",
+    "explanation": "Podczas jej pierwszej lekcji Neville spadł z miotły, a Harry złapał w locie jego przypominajkę – co skończyło się miejscem w drużynie.",
+    "source": "Kamień Filozoficzny, rozdz. 9"
+   },
+   "en": {
+    "question": "Who taught first-years to fly on broomsticks?",
+    "answer": "Madam Hooch",
+    "accept": [
+     "Hooch"
+    ],
+    "hint": "Short grey hair and yellow eyes like a hawk. She also referees matches.",
+    "explanation": "In her first lesson Neville fell off his broom and Harry caught his Remembrall in mid-air – which earned him a place on the team.",
+    "source": "Philosopher's Stone, ch. 9"
+   }
+  },
+  {
+   "id": "e057",
+   "type": "single",
+   "category": "creatures",
+   "book": 1,
+   "pl": {
+    "question": "Jakie stworzenie wykluło się z jaja, które Hagrid wygrał w karty?",
+    "answer": "Smok",
+    "accept": [
+     "smoka",
+     "smoczek",
+     "Norbert",
+     "dragon"
+    ],
+    "hint": "Hagrid nazwał go Norbertem.",
+    "explanation": "Z jaja wykluł się smok norweski kolczasty. Trzymanie go w drewnianej chacie było nielegalne i niebezpieczne, więc przyjaciele pomogli go wywieźć.",
+    "source": "Kamień Filozoficzny, rozdz. 14"
+   },
+   "en": {
+    "question": "What creature hatched from the egg Hagrid won at cards?",
+    "answer": "A dragon",
+    "accept": [
+     "dragon",
+     "Norbert"
+    ],
+    "hint": "Hagrid named it Norbert.",
+    "explanation": "A Norwegian Ridgeback hatched. Keeping it in a wooden hut was illegal and dangerous, so the friends helped send it away.",
+    "source": "Philosopher's Stone, ch. 14"
+   }
+  },
+  {
+   "id": "e058",
+   "type": "multi",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Jak nazywają się dwaj osiłki, którzy wszędzie chodzą za Draconem Malfoyem?",
+    "answer": "Crabbe i Goyle",
+    "items": [
+     {
+      "label": "Crabbe",
+      "accept": [
+       "crabbe",
+       "vincent"
+      ]
+     },
+     {
+      "label": "Goyle",
+      "accept": [
+       "goyle",
+       "gregory"
+      ]
+     }
+    ],
+    "hint": "Krępi i nierozgarnięci; poznajemy ich już w pociągu.",
+    "explanation": "Crabbe i Goyle pełnią rolę ochroniarzy Dracona. Na drugim roku Harry i Ron przyjęli ich postać dzięki eliksirowi wielosokowemu.",
+    "source": "Kamień Filozoficzny, rozdz. 6; Komnata Tajemnic, rozdz. 12"
+   },
+   "en": {
+    "question": "What are the names of the two thugs who follow Draco Malfoy everywhere?",
+    "answer": "Crabbe and Goyle",
+    "items": [
+     {
+      "label": "Crabbe",
+      "accept": [
+       "crabbe",
+       "vincent"
+      ]
+     },
+     {
+      "label": "Goyle",
+      "accept": [
+       "goyle",
+       "gregory"
+      ]
+     }
+    ],
+    "hint": "Thickset and slow; we meet them on the train.",
+    "explanation": "Crabbe and Goyle act as Draco's bodyguards. In second year Harry and Ron took their form with Polyjuice Potion.",
+    "source": "Philosopher's Stone, ch. 6; Chamber of Secrets, ch. 12"
+   }
+  },
+  {
+   "id": "e059",
+   "type": "single",
+   "category": "characters",
+   "book": 2,
+   "pl": {
+    "question": "Jak ma na imię ojciec Dracona Malfoya?",
+    "answer": "Lucjusz",
+    "accept": [
+     "Lucjusz Malfoy",
+     "Lucius"
+    ],
+    "hint": "Długie jasne włosy i laska z wężową głową.",
+    "explanation": "Lucjusz Malfoy podrzucił Ginny dziennik Toma Riddle'a w księgarni Esy i Floresy. Harry podstępem uwolnił przez niego Zgredka.",
+    "source": "Komnata Tajemnic, rozdz. 4 i 18"
+   },
+   "en": {
+    "question": "What is the name of Draco Malfoy's father?",
+    "answer": "Lucius",
+    "accept": [
+     "Lucius Malfoy"
+    ],
+    "hint": "Long pale hair and a cane with a snake's head.",
+    "explanation": "Lucius Malfoy slipped Tom Riddle's diary to Ginny in Flourish and Blotts. Harry tricked him into freeing Dobby.",
+    "source": "Chamber of Secrets, ch. 4 and 18"
+   }
+  },
+  {
+   "id": "e060",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Kto zabił rodziców Harry'ego?",
+    "answer": "Lord Voldemort",
+    "accept": [
+     "Voldemort",
+     "Sam-Wiesz-Kto",
+     "Tom Riddle",
+     "Czarny Pan"
+    ],
+    "hint": "Większość czarodziejów boi się wymówić jego imię.",
+    "explanation": "Voldemort zabił Jamesa i Lily w Dolinie Godryka. Jego zaklęcie odbiło się od Harry'ego, którego chroniła ofiara matki.",
+    "source": "Kamień Filozoficzny, rozdz. 4"
+   },
+   "en": {
+    "question": "Who killed Harry's parents?",
+    "answer": "Lord Voldemort",
+    "accept": [
+     "Voldemort",
+     "You-Know-Who",
+     "Tom Riddle",
+     "the Dark Lord"
+    ],
+    "hint": "Most wizards are afraid to say his name.",
+    "explanation": "Voldemort killed James and Lily in Godric's Hollow. His curse rebounded off Harry, protected by his mother's sacrifice.",
+    "source": "Philosopher's Stone, ch. 4"
+   }
+  },
+  {
+   "id": "e061",
+   "type": "single",
+   "category": "spells",
+   "book": 3,
+   "pl": {
+    "question": "Jakim zaklęciem zmienia się bogina w coś śmiesznego?",
+    "answer": "Riddikulus",
+    "accept": [
+     "Ridikulus"
+    ],
+    "hint": "Formuła brzmi jak słowo „śmieszny” po łacinie. Trzeba się przy niej roześmiać.",
+    "explanation": "Bogina pokonuje śmiech. Neville przebrał bogina-Snape'a w ubrania swojej babci.",
+    "source": "Więzień Azkabanu, rozdz. 7"
+   },
+   "en": {
+    "question": "Which spell turns a Boggart into something funny?",
+    "answer": "Riddikulus",
+    "accept": [],
+    "hint": "It sounds like the word 'ridiculous'. You have to laugh while casting it.",
+    "explanation": "Laughter defeats a Boggart. Neville dressed his Boggart-Snape in his grandmother's clothes.",
+    "source": "Prisoner of Azkaban, ch. 7"
+   }
+  },
+  {
+   "id": "e062",
+   "type": "single",
+   "category": "objects",
+   "book": 1,
+   "pl": {
+    "question": "Jak nazywa się najważniejsza gazeta czarodziejów?",
+    "answer": "Prorok Codzienny",
+    "accept": [
+     "Prorok",
+     "Daily Prophet"
+    ],
+    "hint": "Zdjęcia w niej się ruszają, a sowa przynosi ją co rano.",
+    "explanation": "Hagrid czytał ją w drodze do Londynu. W piątym tomie gazeta wyśmiewała Harry'ego na życzenie Ministerstwa.",
+    "source": "Kamień Filozoficzny, rozdz. 5"
+   },
+   "en": {
+    "question": "What is the main wizarding newspaper called?",
+    "answer": "The Daily Prophet",
+    "accept": [
+     "Daily Prophet",
+     "Prophet"
+    ],
+    "hint": "Its pictures move and an owl delivers it every morning.",
+    "explanation": "Hagrid read it on the way to London. In book five it mocked Harry at the Ministry's bidding.",
+    "source": "Philosopher's Stone, ch. 5"
+   }
+  },
+  {
+   "id": "e063",
+   "type": "single",
+   "category": "creatures",
+   "book": 2,
+   "pl": {
+    "question": "Jakim stworzeniem jest Aragog, przyjaciel Hagrida z Zakazanego Lasu?",
+    "answer": "Olbrzymim pająkiem (akromantulą)",
+    "accept": [
+     "pająk",
+     "pająkiem",
+     "akromantula",
+     "akromantulą",
+     "spider",
+     "acromantula"
+    ],
+    "hint": "Ma osiem oczu i wielu potomków. Ron bardzo by go nie chciał spotkać.",
+    "explanation": "Hagrid wychował Aragoga jako uczeń. Harry i Ron poszli „za pająkami” i dowiedzieli się od niego, że to nie on był potworem z Komnaty.",
+    "source": "Komnata Tajemnic, rozdz. 15"
+   },
+   "en": {
+    "question": "What kind of creature is Aragog, Hagrid's friend in the Forbidden Forest?",
+    "answer": "A giant spider (Acromantula)",
+    "accept": [
+     "spider",
+     "acromantula"
+    ],
+    "hint": "Eight eyes and many children. Ron would rather not meet him.",
+    "explanation": "Hagrid raised Aragog as a student. Harry and Ron 'followed the spiders' and learned from him that he wasn't the monster of the Chamber.",
+    "source": "Chamber of Secrets, ch. 15"
+   }
+  },
+  {
+   "id": "e064",
+   "type": "single",
+   "category": "hogwarts",
+   "book": 1,
+   "pl": {
+    "question": "Do którego domu należy Draco Malfoy?",
+    "answer": "Slytherin",
+    "accept": [
+     "Slytherinu",
+     "Slitherin"
+    ],
+    "hint": "Dom węża, opiekunem jest Snape.",
+    "explanation": "Tiara przydzieliła Dracona do Slytherinu, gdy tylko dotknęła jego głowy – jak całą jego rodzinę.",
+    "source": "Kamień Filozoficzny, rozdz. 7"
+   },
+   "en": {
+    "question": "Which house is Draco Malfoy in?",
+    "answer": "Slytherin",
+    "accept": [
+     "Slitherin"
+    ],
+    "hint": "The serpent house, with Snape as Head.",
+    "explanation": "The Hat put Draco in Slytherin the moment it touched his head – like the rest of his family.",
+    "source": "Philosopher's Stone, ch. 7"
+   }
+  },
+  {
+   "id": "e065",
+   "type": "single",
+   "category": "hogwarts",
+   "book": 5,
+   "pl": {
+    "question": "Do którego domu należy Luna Lovegood?",
+    "answer": "Ravenclaw",
+    "accept": [
+     "Ravenclawu",
+     "Rawenclaw"
+    ],
+    "hint": "Dom ceniący mądrość i oryginalność.",
+    "explanation": "Luna jest w Ravenclawie. Przyjaciele z domu dokuczali jej, chowając jej rzeczy – co ona przyjmowała z zadziwiającym spokojem.",
+    "source": "Zakon Feniksa, rozdz. 10 i 38"
+   },
+   "en": {
+    "question": "Which house is Luna Lovegood in?",
+    "answer": "Ravenclaw",
+    "accept": [
+     "Rawenclaw"
+    ],
+    "hint": "The house that values wisdom and originality.",
+    "explanation": "Luna is a Ravenclaw. Housemates teased her by hiding her things, which she took with surprising calm.",
+    "source": "Order of the Phoenix, ch. 10 and 38"
+   }
+  },
+  {
+   "id": "e066",
+   "type": "single",
+   "category": "hogwarts",
+   "book": 3,
+   "pl": {
+    "question": "Do którego domu należał Cedrik Diggory?",
+    "answer": "Hufflepuff",
+    "accept": [
+     "Hufflepuffu",
+     "Hufelpuff"
+    ],
+    "hint": "Dom lojalności, symbolem jest borsuk.",
+    "explanation": "Cedrik był kapitanem i szukającym Hufflepuffu, a potem reprezentantem Hogwartu w Turnieju Trójmagicznym.",
+    "source": "Więzień Azkabanu, rozdz. 9; Czara Ognia, rozdz. 16"
+   },
+   "en": {
+    "question": "Which house was Cedric Diggory in?",
+    "answer": "Hufflepuff",
+    "accept": [
+     "Hufelpuff"
+    ],
+    "hint": "The house of loyalty; its symbol is a badger.",
+    "explanation": "Cedric was Hufflepuff's captain and Seeker, and later the Hogwarts champion in the Triwizard Tournament.",
+    "source": "Prisoner of Azkaban, ch. 9; Goblet of Fire, ch. 16"
+   }
+  },
+  {
+   "id": "e067",
+   "type": "single",
+   "category": "places",
+   "book": 1,
+   "pl": {
+    "question": "Gdzie spał Harry w domu Dursleyów, zanim dostał list z Hogwartu?",
+    "answer": "W komórce pod schodami",
+    "accept": [
+     "komórka",
+     "komórce",
+     "pod schodami",
+     "cupboard"
+    ],
+    "hint": "Małe, ciemne pomieszczenie pełne pająków.",
+    "explanation": "Dursleyowie przenieśli go do drugiej sypialni Dudleya dopiero wtedy, gdy przyszły listy zaadresowane na „komórkę pod schodami”.",
+    "source": "Kamień Filozoficzny, rozdz. 2–3"
+   },
+   "en": {
+    "question": "Where did Harry sleep at the Dursleys' before his Hogwarts letter came?",
+    "answer": "In the cupboard under the stairs",
+    "accept": [
+     "cupboard",
+     "under the stairs"
+    ],
+    "hint": "A small, dark space full of spiders.",
+    "explanation": "The Dursleys only moved him to Dudley's second bedroom when letters arrived addressed to 'the Cupboard under the Stairs'.",
+    "source": "Philosopher's Stone, ch. 2–3"
+   }
+  },
+  {
+   "id": "e068",
+   "type": "single",
+   "category": "places",
+   "book": 1,
+   "pl": {
+    "question": "Jak nazywa się wioska, w której mieszkali Potterowie, gdy zginęli?",
+    "answer": "Dolina Godryka",
+    "accept": [
+     "Dolinie Godryka",
+     "Godryk",
+     "Godric's Hollow"
+    ],
+    "hint": "Nazwa pochodzi od jednego z założycieli Hogwartu.",
+    "explanation": "W Dolinie Godryka Voldemort zabił Jamesa i Lily. Harry wrócił tam w siódmym tomie i odwiedził ich grób.",
+    "source": "Kamień Filozoficzny, rozdz. 1; Insygnia Śmierci, rozdz. 16"
+   },
+   "en": {
+    "question": "What is the name of the village where the Potters lived when they were killed?",
+    "answer": "Godric's Hollow",
+    "accept": [
+     "Godrics Hollow",
+     "Godric"
+    ],
+    "hint": "It's named after one of the Hogwarts founders.",
+    "explanation": "Voldemort killed James and Lily in Godric's Hollow. Harry returned in book seven and visited their grave.",
+    "source": "Philosopher's Stone, ch. 1; Deathly Hallows, ch. 16"
+   }
+  },
+  {
+   "id": "e069",
+   "type": "single",
+   "category": "places",
+   "book": 5,
+   "pl": {
+    "question": "Jak nazywa się londyński szpital dla czarodziejów?",
+    "answer": "Szpital Świętego Munga",
+    "accept": [
+     "Święty Mungo",
+     "Świętego Munga",
+     "Munga",
+     "Mungo",
+     "St Mungo"
+    ],
+    "hint": "Wejście ukryto w starym, zamkniętym domu towarowym.",
+    "explanation": "Do Świętego Munga trafił Artur Weasley po ataku węża. Tam też leżą rodzice Neville'a i Gilderoy Lockhart.",
+    "source": "Zakon Feniksa, rozdz. 22–23"
+   },
+   "en": {
+    "question": "What is the wizarding hospital in London called?",
+    "answer": "St Mungo's Hospital",
+    "accept": [
+     "St Mungo's",
+     "St Mungos",
+     "Mungo"
+    ],
+    "hint": "Its entrance is hidden in an old, closed-down department store.",
+    "explanation": "Arthur Weasley was taken to St Mungo's after the snake attack. Neville's parents and Gilderoy Lockhart are patients there too.",
+    "source": "Order of the Phoenix, ch. 22–23"
+   }
+  },
+  {
+   "id": "e070",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Kto jest woźnym w Hogwarcie?",
+    "answer": "Argus Filch",
+    "accept": [
+     "Filch",
+     "Argus"
+    ],
+    "hint": "Ma kotkę Panią Norris i marzy o przywróceniu kar cielesnych.",
+    "explanation": "Filch zna zamek na wylot i nie znosi uczniów. Później wychodzi na jaw, że jest charłakiem – nie potrafi czarować.",
+    "source": "Kamień Filozoficzny, rozdz. 7–8; Komnata Tajemnic, rozdz. 8"
+   },
+   "en": {
+    "question": "Who is the caretaker at Hogwarts?",
+    "answer": "Argus Filch",
+    "accept": [
+     "Filch",
+     "Argus"
+    ],
+    "hint": "He has a cat called Mrs Norris and longs to bring back old punishments.",
+    "explanation": "Filch knows the castle inside out and hates students. It later turns out he's a Squib – he can't do magic.",
+    "source": "Philosopher's Stone, ch. 7–8; Chamber of Secrets, ch. 8"
+   }
+  },
+  {
+   "id": "e071",
+   "type": "single",
+   "category": "objects",
+   "book": 4,
+   "pl": {
+    "question": "Czym jest świstoklik?",
+    "answer": "Zaczarowanym przedmiotem, który po dotknięciu przenosi w inne miejsce",
+    "accept": [
+     "przenosi",
+     "przeniesienie",
+     "przenoszący",
+     "teleportuje",
+     "przedmiot przenoszący",
+     "Portkey"
+    ],
+    "hint": "Zwykle wygląda jak śmieć – np. stary but – żeby mugole go nie podnieśli.",
+    "explanation": "Weasleyowie i Harry dostali się na Mistrzostwa Świata dzięki staremu butowi. Puchar Trójmagiczny zamieniony w świstoklik przeniósł Harry'ego i Cedrika na cmentarz.",
+    "source": "Czara Ognia, rozdz. 6 i 31"
+   },
+   "en": {
+    "question": "What is a Portkey?",
+    "answer": "An enchanted object that transports you somewhere when you touch it",
+    "accept": [
+     "transports",
+     "takes you",
+     "teleport",
+     "transport"
+    ],
+    "hint": "It usually looks like rubbish – an old boot, say – so Muggles won't pick it up.",
+    "explanation": "The Weasleys and Harry reached the World Cup with an old boot. The Triwizard Cup, made into a Portkey, took Harry and Cedric to the graveyard.",
+    "source": "Goblet of Fire, ch. 6 and 31"
+   }
+  },
+  {
+   "id": "e072",
+   "type": "single",
+   "category": "spells",
+   "book": 4,
+   "pl": {
+    "question": "Jak brzmi zaklęcie uśmiercające?",
+    "answer": "Avada Kedavra",
+    "accept": [
+     "Avada",
+     "Kedavra"
+    ],
+    "hint": "Daje zielony błysk. Przeżył je tylko Harry.",
+    "explanation": "To jedno z trzech Zaklęć Niewybaczalnych. Fałszywy Moody pokazał jego działanie na pająku.",
+    "source": "Czara Ognia, rozdz. 14"
+   },
+   "en": {
+    "question": "What is the Killing Curse incantation?",
+    "answer": "Avada Kedavra",
+    "accept": [
+     "Avada",
+     "Kedavra"
+    ],
+    "hint": "A flash of green light. Only Harry has survived it.",
+    "explanation": "It's one of the three Unforgivable Curses. The fake Moody demonstrated it on a spider.",
+    "source": "Goblet of Fire, ch. 14"
+   }
+  },
+  {
+   "id": "e073",
+   "type": "single",
+   "category": "places",
+   "book": 3,
+   "pl": {
+    "question": "Jaki napój podają w gospodzie Trzy Miotły i uwielbiają go uczniowie?",
+    "answer": "Kremowe piwo",
+    "accept": [
+     "kremowe",
+     "piwo kremowe",
+     "Butterbeer"
+    ],
+    "hint": "Ciepłe, słodkie i rozgrzewające od środka.",
+    "explanation": "Uczniowie piją kremowe piwo w Trzech Miotłach w Hogsmeade. Tam właśnie Harry podsłuchał rozmowę o Syriuszu Blacku.",
+    "source": "Więzień Azkabanu, rozdz. 10"
+   },
+   "en": {
+    "question": "What drink is served at the Three Broomsticks and loved by students?",
+    "answer": "Butterbeer",
+    "accept": [],
+    "hint": "Warm, sweet and heats you up from the inside.",
+    "explanation": "Students drink Butterbeer at the Three Broomsticks in Hogsmeade, where Harry overheard the conversation about Sirius Black.",
+    "source": "Prisoner of Azkaban, ch. 10"
+   }
+  },
+  {
+   "id": "e074",
+   "type": "single",
+   "category": "characters",
+   "book": 2,
+   "pl": {
+    "question": "Jak ma na imię mama Rona?",
+    "answer": "Molly",
+    "accept": [
+     "Molly Weasley"
+    ],
+    "hint": "Robi Harry'emu swetry na Boże Narodzenie.",
+    "explanation": "Molly Weasley traktuje Harry'ego jak syna. W bitwie o Hogwart pokonała Bellatriks Lestrange.",
+    "source": "Komnata Tajemnic, rozdz. 3; Insygnia Śmierci, rozdz. 36"
+   },
+   "en": {
+    "question": "What is the name of Ron's mother?",
+    "answer": "Molly",
+    "accept": [
+     "Molly Weasley"
+    ],
+    "hint": "She knits Harry jumpers for Christmas.",
+    "explanation": "Molly Weasley treats Harry like a son. In the Battle of Hogwarts she defeated Bellatrix Lestrange.",
+    "source": "Chamber of Secrets, ch. 3; Deathly Hallows, ch. 36"
+   }
   }
  ]
 }

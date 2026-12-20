@@ -1977,6 +1977,1075 @@
     "explanation": "Bathilda was already dead; Voldemort had hidden Nagini inside her body. When Harry was alone with her upstairs, the snake burst out and attacked.",
     "source": "Deathly Hallows, ch. 17"
    }
+  },
+  {
+   "id": "h049",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 5,
+   "pl": {
+    "question": "Kto zdradził Gwardię Dumbledore'a Umbridge w książce, a kogo o to obwinia film?",
+    "answer": "Książka: Marietta Edgecombe. Film: Cho Chang (zmuszona Veritaserum).",
+    "items": [
+     {
+      "label": "Książka: Marietta Edgecombe",
+      "accept": [
+       "marietta",
+       "edgecombe"
+      ]
+     },
+     {
+      "label": "Film: Cho Chang",
+      "accept": [
+       "cho",
+       "chang"
+      ]
+     }
+    ],
+    "hint": "W książce zdrajczynię naznaczył napis z pryszczy, a w filmie winę zrzucono na dziewczynę Harry'ego.",
+    "explanation": "W książce Umbridge doniosła przyjaciółka Cho, Marietta – i zaklęty przez Hermionę pergamin wypisał jej na twarzy pryszczami słowo piętnujące donosiciela. W filmie wydała ich Cho pod wpływem Veritaserum.",
+    "source": "Zakon Feniksa, rozdz. 27; film „Zakon Feniksa”"
+   },
+   "en": {
+    "question": "Who betrayed Dumbledore's Army to Umbridge in the book – and who gets the blame in the film?",
+    "answer": "Book: Marietta Edgecombe. Film: Cho Chang (forced by Veritaserum).",
+    "items": [
+     {
+      "label": "Book: Marietta Edgecombe",
+      "accept": [
+       "marietta",
+       "edgecombe"
+      ]
+     },
+     {
+      "label": "Film: Cho Chang",
+      "accept": [
+       "cho",
+       "chang"
+      ]
+     }
+    ],
+    "hint": "In the book the traitor was marked by pimples; the film shifts the blame to Harry's girlfriend.",
+    "explanation": "In the book Cho's friend Marietta told Umbridge, and Hermione's jinxed parchment spelled SNEAK in pimples across her face. In the film Cho gives them away under Veritaserum.",
+    "source": "Order of the Phoenix, ch. 27; film \"Order of the Phoenix\""
+   }
+  },
+  {
+   "id": "h050",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 6,
+   "pl": {
+    "question": "Gdzie Harry i Ginny pocałowali się po raz pierwszy w książce, a gdzie w filmie?",
+    "answer": "Książka: w pokoju wspólnym Gryffindoru po zwycięstwie w quidditchu. Film: w Pokoju Życzeń.",
+    "items": [
+     {
+      "label": "Książka: pokój wspólny Gryffindoru, po wygranym meczu",
+      "accept": [
+       "pokój wspólny",
+       "pokoju wspólnym",
+       "mecz",
+       "meczu",
+       "quidditch",
+       "zwycięstwie"
+      ]
+     },
+     {
+      "label": "Film: Pokój Życzeń",
+      "accept": [
+       "pokój życzeń",
+       "pokoju życzeń",
+       "życzeń"
+      ]
+     }
+    ],
+    "hint": "W książce świętowała cała drużyna; w filmie byli sami, chowając podręcznik Księcia.",
+    "explanation": "W książce Harry całuje Ginny na oczach wszystkich po zdobyciu Pucharu Quidditcha. W filmie dzieje się to w Pokoju Życzeń, gdy Ginny pomaga mu ukryć podręcznik Księcia Półkrwi.",
+    "source": "Książę Półkrwi, rozdz. 24; film „Książę Półkrwi”"
+   },
+   "en": {
+    "question": "Where did Harry and Ginny first kiss in the book, and where in the film?",
+    "answer": "Book: in the Gryffindor common room after winning at Quidditch. Film: in the Room of Requirement.",
+    "items": [
+     {
+      "label": "Book: Gryffindor common room after the match",
+      "accept": [
+       "common room",
+       "match",
+       "quidditch",
+       "celebration"
+      ]
+     },
+     {
+      "label": "Film: the Room of Requirement",
+      "accept": [
+       "room of requirement",
+       "requirement"
+      ]
+     }
+    ],
+    "hint": "In the book the whole team was celebrating; in the film they were alone, hiding the Prince's book.",
+    "explanation": "In the book Harry kisses Ginny in front of everyone after winning the Quidditch Cup. In the film it happens in the Room of Requirement as she helps him hide the Half-Blood Prince's book.",
+    "source": "Half-Blood Prince, ch. 24; film \"Half-Blood Prince\""
+   }
+  },
+  {
+   "id": "h051",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 4,
+   "pl": {
+    "question": "Jaki sekret Rity Skeeter – wyjaśniający, skąd znała cudze rozmowy – nie zostaje ujawniony w filmie „Czara Ognia”?",
+    "answer": "Że jest nielegalną animagiczką i zmienia się w żuka",
+    "accept": [
+     "animag",
+     "animagiczką",
+     "żuk",
+     "żuka",
+     "chrząszcz",
+     "owad",
+     "beetle"
+    ],
+    "hint": "Hermiona złapała ją w słoik.",
+    "explanation": "W książce Hermiona odkrywa, że Rita podsłuchiwała jako żuk, i trzyma ją w słoiku aż do wyjazdu z Hogwartu. W filmie ten wątek nie zostaje wyjaśniony.",
+    "source": "Czara Ognia, rozdz. 37; film „Czara Ognia”"
+   },
+   "en": {
+    "question": "Which secret of Rita Skeeter's – explaining how she knew private conversations – is never revealed in the Goblet of Fire film?",
+    "answer": "That she's an unregistered Animagus who turns into a beetle",
+    "accept": [
+     "animagus",
+     "beetle",
+     "bug",
+     "insect"
+    ],
+    "hint": "Hermione caught her in a jar.",
+    "explanation": "In the book Hermione discovers Rita eavesdropped as a beetle and keeps her in a jar until they leave Hogwarts. The film never explains it.",
+    "source": "Goblet of Fire, ch. 37; film \"Goblet of Fire\""
+   }
+  },
+  {
+   "id": "h052",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 4,
+   "pl": {
+    "question": "Kto wygrał finał Mistrzostw Świata w quidditchu i kto złapał znicza? (sam mecz pominięto w filmie)",
+    "answer": "Wygrała Irlandia, a znicza złapał Wiktor Krum z Bułgarii",
+    "items": [
+     {
+      "label": "Wygrała Irlandia",
+      "accept": [
+       "irlandia",
+       "irlandii",
+       "irlandczycy",
+       "ireland"
+      ]
+     },
+     {
+      "label": "Znicza złapał Krum",
+      "accept": [
+       "krum",
+       "wiktor"
+      ]
+     }
+    ],
+    "hint": "Drużyna, która złapała znicza, przegrała mecz.",
+    "explanation": "Krum złapał znicza, choć wiedział, że Bułgaria i tak przegra – wolał zakończyć mecz na własnych warunkach. Irlandia wygrała 170:160. W filmie widzimy tylko wejście na stadion i to, co działo się po meczu.",
+    "source": "Czara Ognia, rozdz. 8; film „Czara Ognia”"
+   },
+   "en": {
+    "question": "Who won the Quidditch World Cup final and who caught the Snitch? (the match itself is skipped in the film)",
+    "answer": "Ireland won; Viktor Krum of Bulgaria caught the Snitch",
+    "items": [
+     {
+      "label": "Ireland won",
+      "accept": [
+       "ireland",
+       "irish"
+      ]
+     },
+     {
+      "label": "Krum caught the Snitch",
+      "accept": [
+       "krum",
+       "viktor"
+      ]
+     }
+    ],
+    "hint": "The team that caught the Snitch lost the match.",
+    "explanation": "Krum caught the Snitch knowing Bulgaria would lose anyway – he chose to end it on his terms. Ireland won 170–160. The film shows only the arrival and the aftermath.",
+    "source": "Goblet of Fire, ch. 8; film \"Goblet of Fire\""
+   }
+  },
+  {
+   "id": "h053",
+   "type": "single",
+   "category": "film_vs_book",
+   "book": 6,
+   "pl": {
+    "question": "Wspomnienia o której rodzinie przodków Voldemorta, oglądane w książce w myślodsiewni, pominięto w filmie „Książę Półkrwi”?",
+    "answer": "Gauntów (Marvolo, Morfin i Merope)",
+    "accept": [
+     "Gauntów",
+     "Gaunt",
+     "Gauntowie",
+     "Marvolo",
+     "Morfin",
+     "Merope"
+    ],
+    "hint": "Ubogi, dumny ród potomków Slytherina, mieszkający w ruderze w Little Hangleton.",
+    "explanation": "W książce Harry ogląda wizytę urzędnika Ministerstwa u Gauntów i poznaje historię matki Voldemorta. W filmie z tych wspomnień zostały głównie sceny z młodym Tomem.",
+    "source": "Książę Półkrwi, rozdz. 10; film „Książę Półkrwi”"
+   },
+   "en": {
+    "question": "Memories of which family of Voldemort's ancestors, seen in the Pensieve in the book, were left out of the Half-Blood Prince film?",
+    "answer": "The Gaunts (Marvolo, Morfin and Merope)",
+    "accept": [
+     "Gaunts",
+     "Gaunt",
+     "Marvolo",
+     "Morfin",
+     "Merope"
+    ],
+    "hint": "A poor, proud family descended from Slytherin, living in a hovel in Little Hangleton.",
+    "explanation": "In the book Harry watches a Ministry official's visit to the Gaunts and learns about Voldemort's mother. The film keeps mainly the scenes with young Tom.",
+    "source": "Half-Blood Prince, ch. 10; film \"Half-Blood Prince\""
+   }
+  },
+  {
+   "id": "h054",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 7,
+   "pl": {
+    "question": "Gdzie ginie Snape w książce, a gdzie w filmie?",
+    "answer": "Książka: we Wrzeszczącej Chacie. Film: w szopie na łodzie nad jeziorem.",
+    "items": [
+     {
+      "label": "Książka: Wrzeszcząca Chata",
+      "accept": [
+       "wrzeszcząca",
+       "wrzeszczącej",
+       "chata",
+       "chacie"
+      ]
+     },
+     {
+      "label": "Film: szopa na łodzie (przystań)",
+      "accept": [
+       "łodzie",
+       "łodzi",
+       "przystań",
+       "przystani",
+       "szopa",
+       "szopie",
+       "hangar"
+      ]
+     }
+    ],
+    "hint": "W książce Harry podsłuchuje przez tunel spod Wierzby Bijącej.",
+    "explanation": "W książce Voldemort każe Nagini zabić Snape'a we Wrzeszczącej Chacie. W filmie scena rozgrywa się w drewnianej przystani nad jeziorem.",
+    "source": "Insygnia Śmierci, rozdz. 32; film „Insygnia Śmierci: Część II”"
+   },
+   "en": {
+    "question": "Where does Snape die in the book, and where in the film?",
+    "answer": "Book: in the Shrieking Shack. Film: in the boathouse by the lake.",
+    "items": [
+     {
+      "label": "Book: the Shrieking Shack",
+      "accept": [
+       "shrieking",
+       "shack"
+      ]
+     },
+     {
+      "label": "Film: the boathouse",
+      "accept": [
+       "boathouse",
+       "boat house",
+       "boat"
+      ]
+     }
+    ],
+    "hint": "In the book Harry listens from the tunnel under the Whomping Willow.",
+    "explanation": "In the book Voldemort has Nagini kill Snape in the Shrieking Shack. In the film the scene takes place in a wooden boathouse by the lake.",
+    "source": "Deathly Hallows, ch. 32; film \"Deathly Hallows – Part 2\""
+   }
+  },
+  {
+   "id": "h055",
+   "type": "multi",
+   "category": "film_vs_book",
+   "book": 4,
+   "pl": {
+    "question": "Jakiego koloru suknię miała Hermiona na Balu Bożonarodzeniowym w książce, a jakiego w filmie?",
+    "answer": "Książka: niebieską (barwinkową). Film: różową.",
+    "items": [
+     {
+      "label": "Książka: niebieska",
+      "accept": [
+       "niebieska",
+       "niebieską",
+       "niebieskie",
+       "barwinkowa",
+       "barwinkową",
+       "błękitna",
+       "błękitną",
+       "blue"
+      ]
+     },
+     {
+      "label": "Film: różowa",
+      "accept": [
+       "różowa",
+       "różową",
+       "różowe",
+       "pink"
+      ]
+     }
+    ],
+    "hint": "W książce kolor przypomina kwiat barwinka.",
+    "explanation": "W książce Hermiona ma zwiewną szatę w kolorze barwinkowego błękitu i wygładzone włosy. W filmie wystąpiła w różowej sukni.",
+    "source": "Czara Ognia, rozdz. 23; film „Czara Ognia”"
+   },
+   "en": {
+    "question": "What colour was Hermione's dress at the Yule Ball in the book, and in the film?",
+    "answer": "Book: periwinkle blue. Film: pink.",
+    "items": [
+     {
+      "label": "Book: blue (periwinkle)",
+      "accept": [
+       "blue",
+       "periwinkle"
+      ]
+     },
+     {
+      "label": "Film: pink",
+      "accept": [
+       "pink"
+      ]
+     }
+    ],
+    "hint": "In the book the colour is named after a small flower.",
+    "explanation": "In the book Hermione wears floaty periwinkle-blue robes and sleek hair. In the film she wears a pink dress.",
+    "source": "Goblet of Fire, ch. 23; film \"Goblet of Fire\""
+   }
+  },
+  {
+   "id": "h056",
+   "type": "single",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Kto był pierwszym Ministrem Magii według tekstów Rowling?",
+    "answer": "Ulick Gamp",
+    "accept": [
+     "Gamp",
+     "Ulick"
+    ],
+    "hint": "Objął urząd na początku XVIII wieku, po wprowadzeniu Kodeksu Tajności.",
+    "explanation": "Według listy ministrów na Wizarding World pierwszym ministrem był Ulick Gamp, wcześniej szef Wizengamotu. Ministerstwo powstało, by pilnować Kodeksu Tajności.",
+    "source": "Wizarding World (J.K. Rowling): „Ministers for Magic”"
+   },
+   "en": {
+    "question": "According to Rowling's writing, who was the first Minister for Magic?",
+    "answer": "Ulick Gamp",
+    "accept": [
+     "Gamp",
+     "Ulick"
+    ],
+    "hint": "He took office in the early 18th century, after the Statute of Secrecy.",
+    "explanation": "According to the list of Ministers on Wizarding World, the first was Ulick Gamp, previously head of the Wizengamot. The Ministry was set up to enforce the Statute of Secrecy.",
+    "source": "Wizarding World (J.K. Rowling): \"Ministers for Magic\""
+   }
+  },
+  {
+   "id": "h057",
+   "type": "single",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Kto założył amerykańską szkołę magii Ilvermorny?",
+    "answer": "Isolt Sayre (razem z mężem, mugolem Jamesem Stewardem)",
+    "accept": [
+     "Isolt",
+     "Sayre",
+     "Isolt Sayre"
+    ],
+    "hint": "Irlandzka czarownica, która uciekła do Ameryki przed złą ciotką.",
+    "explanation": "Isolt Sayre przypłynęła do Ameryki na „Mayflower” i założyła szkołę z mężem-mugolem. Opowieść o Ilvermorny Rowling opublikowała na Wizarding World.",
+    "source": "Wizarding World (J.K. Rowling): „Ilvermorny School of Witchcraft and Wizardry”"
+   },
+   "en": {
+    "question": "Who founded Ilvermorny, the American wizarding school?",
+    "answer": "Isolt Sayre (with her No-Maj husband James Steward)",
+    "accept": [
+     "Isolt",
+     "Sayre",
+     "Isolt Sayre"
+    ],
+    "hint": "An Irish witch who fled to America from her wicked aunt.",
+    "explanation": "Isolt Sayre sailed to America on the Mayflower and founded the school with her No-Maj husband. Rowling published the story on Wizarding World.",
+    "source": "Wizarding World (J.K. Rowling): \"Ilvermorny School of Witchcraft and Wizardry\""
+   }
+  },
+  {
+   "id": "h058",
+   "type": "multi",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Gdzie leży szkoła magii Uagadou i z czego słyną jej uczniowie?",
+    "answer": "W Afryce, w Górach Księżycowych; uczniowie czarują bez różdżek",
+    "items": [
+     {
+      "label": "W Afryce (Góry Księżycowe)",
+      "accept": [
+       "afryka",
+       "afryce",
+       "afrykańska",
+       "góry księżycowe",
+       "górach księżycowych",
+       "uganda",
+       "ugandzie"
+      ]
+     },
+     {
+      "label": "Czarują bez różdżek",
+      "accept": [
+       "bez różdżek",
+       "bez różdżki",
+       "gestami",
+       "palcami",
+       "wandless"
+      ]
+     }
+    ],
+    "hint": "Największa szkoła magii na świecie; różdżki to dla nich nowinka z Europy.",
+    "explanation": "Rowling opisała Uagadou jako największą szkołę magii, położoną w Górach Księżycowych. Jej uczniowie czarują gestami i wskazaniem palca.",
+    "source": "Wizarding World (J.K. Rowling): „Uagadou”"
+   },
+   "en": {
+    "question": "Where is the wizarding school Uagadou, and what are its students known for?",
+    "answer": "In Africa, in the Mountains of the Moon; its students do magic without wands",
+    "items": [
+     {
+      "label": "In Africa (Mountains of the Moon)",
+      "accept": [
+       "africa",
+       "african",
+       "mountains of the moon",
+       "uganda"
+      ]
+     },
+     {
+      "label": "Magic without wands",
+      "accept": [
+       "wandless",
+       "without wands",
+       "without a wand",
+       "gestures",
+       "fingers"
+      ]
+     }
+    ],
+    "hint": "The largest wizarding school in the world; wands are a European import to them.",
+    "explanation": "Rowling described Uagadou as the largest wizarding school, in the Mountains of the Moon. Its students cast spells by gesturing and pointing.",
+    "source": "Wizarding World (J.K. Rowling): \"Uagadou\""
+   }
+  },
+  {
+   "id": "h059",
+   "type": "multi",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Za kogo wyszła Minerwa McGonagall i jak skończyło się to małżeństwo?",
+    "answer": "Za Elphinstone'a Urquarta; po kilku latach zmarł od ukąszenia jadowitej tentakuli",
+    "items": [
+     {
+      "label": "Elphinstone Urquart",
+      "accept": [
+       "elphinstone",
+       "urquart",
+       "urquhart"
+      ]
+     },
+     {
+      "label": "Zmarł od ukąszenia jadowitej tentakuli",
+      "accept": [
+       "tentakula",
+       "tentakuli",
+       "ukąszenie",
+       "ukąszenia",
+       "roślina",
+       "zmarł",
+       "śmierć"
+      ]
+     }
+    ],
+    "hint": "Był jej dawnym szefem z Ministerstwa. Zginął przez groźną roślinę.",
+    "explanation": "Elphinstone oświadczał się Minerwie wiele razy, zanim się zgodziła. Byli szczęśliwi, ale po kilku latach zmarł od ukąszenia jadowitej tentakuli, a ona wróciła do Hogwartu.",
+    "source": "Wizarding World (J.K. Rowling): „Professor McGonagall”"
+   },
+   "en": {
+    "question": "Who did Minerva McGonagall marry, and how did the marriage end?",
+    "answer": "Elphinstone Urquart; a few years later he died from a Venomous Tentacula bite",
+    "items": [
+     {
+      "label": "Elphinstone Urquart",
+      "accept": [
+       "elphinstone",
+       "urquart",
+       "urquhart"
+      ]
+     },
+     {
+      "label": "Died from a Venomous Tentacula bite",
+      "accept": [
+       "tentacula",
+       "bite",
+       "plant",
+       "died",
+       "death"
+      ]
+     }
+    ],
+    "hint": "He was her former boss at the Ministry. A dangerous plant killed him.",
+    "explanation": "Elphinstone proposed many times before Minerva accepted. They were happy, but a few years later he died from a Venomous Tentacula bite and she returned to Hogwarts.",
+    "source": "Wizarding World (J.K. Rowling): \"Professor McGonagall\""
+   }
+  },
+  {
+   "id": "h060",
+   "type": "multi",
+   "category": "wizarding_world",
+   "book": null,
+   "pl": {
+    "question": "Między którymi domami wahała się Tiara Przydziału przy Hermionie?",
+    "answer": "Między Ravenclawem a Gryffindorem",
+    "items": [
+     {
+      "label": "Ravenclaw",
+      "accept": [
+       "ravenclaw",
+       "ravenclawem",
+       "ravenclawu"
+      ]
+     },
+     {
+      "label": "Gryffindor",
+      "accept": [
+       "gryffindor",
+       "gryffindorem",
+       "gryffindoru"
+      ]
+     }
+    ],
+    "hint": "Jeden dom ceni mądrość, drugi odwagę. Ostatecznie wygrała odwaga.",
+    "explanation": "Rowling pisze, że Hermiona była bliska przypadku „Hatstall” – Tiara długo się wahała, zanim wybrała Gryffindor zamiast Ravenclawu.",
+    "source": "Wizarding World (J.K. Rowling): tekst o Tiarze Przydziału / Hatstall"
+   },
+   "en": {
+    "question": "Between which two houses was the Sorting Hat torn when it sorted Hermione?",
+    "answer": "Ravenclaw and Gryffindor",
+    "items": [
+     {
+      "label": "Ravenclaw",
+      "accept": [
+       "ravenclaw"
+      ]
+     },
+     {
+      "label": "Gryffindor",
+      "accept": [
+       "gryffindor"
+      ]
+     }
+    ],
+    "hint": "One house values wisdom, the other courage. Courage won.",
+    "explanation": "Rowling wrote that Hermione came close to being a Hatstall – the Hat deliberated before choosing Gryffindor over Ravenclaw.",
+    "source": "Wizarding World (J.K. Rowling): the Sorting Hat / Hatstall"
+   }
+  },
+  {
+   "id": "h061",
+   "type": "single",
+   "category": "quidditch",
+   "book": 1,
+   "pl": {
+    "question": "Kto jest autorem książki „Quidditch przez wieki”, którą Hermiona pożyczyła Harry'emu przed jego pierwszym meczem?",
+    "answer": "Kennilworthy Whisp",
+    "accept": [
+     "Whisp",
+     "Kennilworthy"
+    ],
+    "hint": "Nazwisko brzmi jak lekki powiew – w sam raz dla autora o miotłach.",
+    "explanation": "Książka pochodziła z biblioteki – Snape zabrał ją Harry'emu na dziedzińcu. Rowling wydała ją później naprawdę, na cele charytatywne.",
+    "source": "Kamień Filozoficzny, rozdz. 11; „Quidditch przez wieki”"
+   },
+   "en": {
+    "question": "Who wrote Quidditch Through the Ages, the book Hermione lent Harry before his first match?",
+    "answer": "Kennilworthy Whisp",
+    "accept": [
+     "Whisp",
+     "Kennilworthy"
+    ],
+    "hint": "The surname sounds like a light breeze – fitting for an author on broomsticks.",
+    "explanation": "It was a library book – Snape confiscated it from Harry in the courtyard. Rowling later published it for real, for charity.",
+    "source": "Philosopher's Stone, ch. 11; Quidditch Through the Ages"
+   }
+  },
+  {
+   "id": "h062",
+   "type": "single",
+   "category": "dark_magic",
+   "book": 6,
+   "pl": {
+    "question": "Dlaczego ręka Dumbledore'a była poczerniała i martwa w szóstym tomie?",
+    "answer": "Założył pierścień Marvola Gaunta – horkruks obłożony klątwą",
+    "accept": [
+     "pierścień",
+     "pierscien",
+     "horkruks",
+     "klątwa",
+     "ring",
+     "gaunt"
+    ],
+    "hint": "Skusił go kamień w oprawie – jedno z Insygniów Śmierci.",
+    "explanation": "Dumbledore założył pierścień, bo chciał użyć Kamienia Wskrzeszenia. Snape powstrzymał klątwę w ręce, ale dawał mu najwyżej rok życia.",
+    "source": "Książę Półkrwi, rozdz. 3 i 23; Insygnia Śmierci, rozdz. 33 i 35"
+   },
+   "en": {
+    "question": "Why was Dumbledore's hand blackened and dead in book six?",
+    "answer": "He put on Marvolo Gaunt's ring – a cursed Horcrux",
+    "accept": [
+     "ring",
+     "horcrux",
+     "curse",
+     "gaunt"
+    ],
+    "hint": "He was tempted by the stone set in it – one of the Deathly Hallows.",
+    "explanation": "Dumbledore put on the ring hoping to use the Resurrection Stone. Snape contained the curse in his hand but gave him a year at most.",
+    "source": "Half-Blood Prince, ch. 3 and 23; Deathly Hallows, ch. 33 and 35"
+   }
+  },
+  {
+   "id": "h063",
+   "type": "multi",
+   "category": "objects",
+   "book": 7,
+   "pl": {
+    "question": "Kto był prawdziwym panem Czarnej Różdżki tuż przed Harrym – i dlaczego?",
+    "answer": "Draco Malfoy, bo rozbroił Dumbledore'a na Wieży Astronomicznej",
+    "items": [
+     {
+      "label": "Draco Malfoy",
+      "accept": [
+       "draco",
+       "malfoy"
+      ]
+     },
+     {
+      "label": "Rozbroił Dumbledore'a na wieży",
+      "accept": [
+       "rozbroił",
+       "rozbrojenie",
+       "expelliarmus",
+       "wieży",
+       "wieża"
+      ]
+     }
+    ],
+    "hint": "Voldemort sądził, że to Snape – i dlatego go zabił.",
+    "explanation": "Różdżka przechodzi na tego, kto pokona poprzedniego właściciela. Draco rozbroił Dumbledore'a, a Harry później wyrwał Draconowi różdżkę w dworze Malfoyów.",
+    "source": "Insygnia Śmierci, rozdz. 36"
+   },
+   "en": {
+    "question": "Who was the true master of the Elder Wand just before Harry – and why?",
+    "answer": "Draco Malfoy, because he disarmed Dumbledore on the Astronomy Tower",
+    "items": [
+     {
+      "label": "Draco Malfoy",
+      "accept": [
+       "draco",
+       "malfoy"
+      ]
+     },
+     {
+      "label": "He disarmed Dumbledore on the tower",
+      "accept": [
+       "disarmed",
+       "disarm",
+       "expelliarmus",
+       "tower"
+      ]
+     }
+    ],
+    "hint": "Voldemort thought it was Snape – and killed him for it.",
+    "explanation": "The wand passes to whoever defeats its previous master. Draco disarmed Dumbledore, and Harry later wrested Draco's wand from him at Malfoy Manor.",
+    "source": "Deathly Hallows, ch. 36"
+   }
+  },
+  {
+   "id": "h064",
+   "type": "single",
+   "category": "objects",
+   "book": 1,
+   "pl": {
+    "question": "Co według Dumbledore'a widział on sam w Zwierciadle Ain Eingarp, gdy Harry go o to zapytał?",
+    "answer": "Siebie z parą grubych, wełnianych skarpet",
+    "accept": [
+     "skarpety",
+     "skarpet",
+     "skarpetki",
+     "skarpetek",
+     "socks"
+    ],
+    "hint": "Narzekał, że na każde święta dostaje tylko książki.",
+    "explanation": "Dumbledore odpowiedział żartem – i Harry podejrzewał, że niezupełnie szczerze. W siódmym tomie widać, że naprawdę pragnął zobaczyć swoją rodzinę żywą i pogodzoną.",
+    "source": "Kamień Filozoficzny, rozdz. 12"
+   },
+   "en": {
+    "question": "What did Dumbledore say he saw in the Mirror of Erised when Harry asked?",
+    "answer": "Himself holding a pair of thick, woollen socks",
+    "accept": [
+     "socks",
+     "sock"
+    ],
+    "hint": "He complained he only ever got books for Christmas.",
+    "explanation": "Dumbledore answered with a joke – and Harry suspected he wasn't being entirely honest. Book seven suggests he really longed to see his family alive and reconciled.",
+    "source": "Philosopher's Stone, ch. 12"
+   }
+  },
+  {
+   "id": "h065",
+   "type": "single",
+   "category": "places",
+   "book": 7,
+   "pl": {
+    "question": "Jak wygląda miejsce, w którym Harry rozmawia z Dumbledore'em po przyjęciu zaklęcia Voldemorta w Zakazanym Lesie?",
+    "answer": "Jak jasny, pusty i czysty dworzec King's Cross",
+    "accept": [
+     "King's Cross",
+     "Kings Cross",
+     "dworzec",
+     "stacja"
+    ],
+    "hint": "To miejsce, z którego co roku zaczynała się jego droga do szkoły.",
+    "explanation": "Harry sam zauważa, że miejsce przypomina dworzec King's Cross, tylko czystszy i pusty. Dumbledore wyjaśnia mu, że może wybrać, czy wraca.",
+    "source": "Insygnia Śmierci, rozdz. 35"
+   },
+   "en": {
+    "question": "What does the place where Harry talks to Dumbledore after taking Voldemort's curse in the Forest look like?",
+    "answer": "A bright, empty, clean King's Cross station",
+    "accept": [
+     "King's Cross",
+     "Kings Cross",
+     "station"
+    ],
+    "hint": "It's where his journey to school began every year.",
+    "explanation": "Harry himself notes it looks like King's Cross, only cleaner and empty. Dumbledore tells him he can choose whether to go back.",
+    "source": "Deathly Hallows, ch. 35"
+   }
+  },
+  {
+   "id": "h066",
+   "type": "single",
+   "category": "objects",
+   "book": 7,
+   "pl": {
+    "question": "Czyją różdżką Harry walczył w ostatnim pojedynku z Voldemortem?",
+    "answer": "Różdżką Dracona Malfoya (z głogu)",
+    "accept": [
+     "Dracona",
+     "Draco",
+     "Malfoya",
+     "głóg",
+     "głogu",
+     "hawthorn"
+    ],
+    "hint": "Zdobył ją w dworze Malfoyów, a Ollivander rozpoznał jej drewno.",
+    "explanation": "Harry wyrwał różdżki Draconowi podczas ucieczki z dworu Malfoyów. Ollivander potwierdził, że to różdżka z głogu z włosem jednorożca, która zmieniła lojalność.",
+    "source": "Insygnia Śmierci, rozdz. 23, 24 i 36"
+   },
+   "en": {
+    "question": "Whose wand did Harry use in his final duel with Voldemort?",
+    "answer": "Draco Malfoy's (hawthorn)",
+    "accept": [
+     "Draco",
+     "Malfoy",
+     "hawthorn"
+    ],
+    "hint": "He won it at Malfoy Manor, and Ollivander identified its wood.",
+    "explanation": "Harry wrested wands from Draco while escaping Malfoy Manor. Ollivander confirmed it was hawthorn and unicorn hair, and that its allegiance had changed.",
+    "source": "Deathly Hallows, ch. 23, 24 and 36"
+   }
+  },
+  {
+   "id": "h067",
+   "type": "single",
+   "category": "objects",
+   "book": 7,
+   "pl": {
+    "question": "Kto złamał ostrokrzewową różdżkę Harry'ego w siódmym tomie?",
+    "answer": "Hermiona – jej zaklęcie odbiło się w domu Bathildy w Dolinie Godryka",
+    "accept": [
+     "Hermiona",
+     "Hermione"
+    ],
+    "hint": "Stało się to przypadkiem, podczas ucieczki przed Nagini.",
+    "explanation": "Uciekając przed Nagini, Hermiona rzuciła zaklęcie wybuchające, które odbiło się po pokoju i trafiło różdżkę Harry'ego. Harry naprawił ją dopiero Czarną Różdżką.",
+    "source": "Insygnia Śmierci, rozdz. 17–18 i 36"
+   },
+   "en": {
+    "question": "Who broke Harry's holly wand in book seven?",
+    "answer": "Hermione – her spell rebounded in Bathilda's house in Godric's Hollow",
+    "accept": [
+     "Hermione"
+    ],
+    "hint": "It happened by accident, while fleeing Nagini.",
+    "explanation": "Fleeing Nagini, Hermione cast a Blasting Curse that ricocheted round the room and hit Harry's wand. He only repaired it with the Elder Wand.",
+    "source": "Deathly Hallows, ch. 17–18 and 36"
+   }
+  },
+  {
+   "id": "h068",
+   "type": "single",
+   "category": "characters",
+   "book": 7,
+   "pl": {
+    "question": "Od którego wytwórcy różdżek Grindelwald ukradł Czarną Różdżkę?",
+    "answer": "Od Gregorowicza",
+    "accept": [
+     "Gregorowicz",
+     "Gregorovitch"
+    ],
+    "hint": "Słynny wytwórca z Europy Wschodniej, którego Voldemort szukał w wizjach Harry'ego.",
+    "explanation": "Gregorowicz chwalił się, że ma niezwykłą różdżkę, i próbował odkryć jej sekret. Młody Grindelwald ukradł ją z jego warsztatu.",
+    "source": "Insygnia Śmierci, rozdz. 14 i 24"
+   },
+   "en": {
+    "question": "From which wandmaker did Grindelwald steal the Elder Wand?",
+    "answer": "Gregorovitch",
+    "accept": [
+     "Gregorovitch"
+    ],
+    "hint": "A famous Eastern European wandmaker Voldemort hunted in Harry's visions.",
+    "explanation": "Gregorovitch boasted of owning a remarkable wand and tried to copy its secret. Young Grindelwald stole it from his workshop.",
+    "source": "Deathly Hallows, ch. 14 and 24"
+   }
+  },
+  {
+   "id": "h069",
+   "type": "single",
+   "category": "places",
+   "book": 7,
+   "pl": {
+    "question": "Gdzie był ukryty diadem Roweny Ravenclaw?",
+    "answer": "W Pokoju Życzeń, wśród rzeczy ukrytych tam przez pokolenia uczniów",
+    "accept": [
+     "Pokój Życzeń",
+     "Pokoju Życzeń",
+     "pokoju rzeczy ukrytych",
+     "Room of Requirement"
+    ],
+    "hint": "Harry widział go wcześniej, ukrywając podręcznik Księcia Półkrwi.",
+    "explanation": "Voldemort sądził, że tylko on zna ten pokój. Harry przypomniał sobie zakurzony diadem na popiersiu, przy którym schował podręcznik.",
+    "source": "Książę Półkrwi, rozdz. 24; Insygnia Śmierci, rozdz. 31"
+   },
+   "en": {
+    "question": "Where was Rowena Ravenclaw's diadem hidden?",
+    "answer": "In the Room of Requirement, among things hidden there by generations of students",
+    "accept": [
+     "Room of Requirement",
+     "Room of Hidden Things"
+    ],
+    "hint": "Harry had seen it before, while hiding the Half-Blood Prince's book.",
+    "explanation": "Voldemort thought only he knew of the room. Harry remembered a dusty diadem on a bust, where he had hidden the book.",
+    "source": "Half-Blood Prince, ch. 24; Deathly Hallows, ch. 31"
+   }
+  },
+  {
+   "id": "h070",
+   "type": "single",
+   "category": "characters",
+   "book": 7,
+   "pl": {
+    "question": "Jakie hasło łączyło młodego Dumbledore'a i Grindelwalda, a później stało się sloganem Grindelwalda?",
+    "answer": "„Dla większego dobra”",
+    "accept": [
+     "większego dobra",
+     "dla większego dobra",
+     "greater good",
+     "for the greater good"
+    ],
+    "hint": "Usprawiedliwiało panowanie czarodziejów nad mugolami.",
+    "explanation": "Hasło pochodzi z listu młodego Dumbledore'a do Grindelwalda. Grindelwald kazał je potem wyryć nad wejściem do swojego więzienia Nurmengard.",
+    "source": "Insygnia Śmierci, rozdz. 18"
+   },
+   "en": {
+    "question": "What phrase did young Dumbledore and Grindelwald share, which later became Grindelwald's slogan?",
+    "answer": "For the Greater Good",
+    "accept": [
+     "greater good",
+     "for the greater good"
+    ],
+    "hint": "It justified wizards ruling over Muggles.",
+    "explanation": "The phrase comes from young Dumbledore's letter to Grindelwald. Grindelwald later had it carved over the entrance to his prison, Nurmengard.",
+    "source": "Deathly Hallows, ch. 18"
+   }
+  },
+  {
+   "id": "h071",
+   "type": "multi",
+   "category": "characters",
+   "book": 7,
+   "pl": {
+    "question": "Jak mieli na imię trzej bracia Peverellowie – pierwowzory braci z baśni?",
+    "answer": "Antioch, Cadmus i Ignotus",
+    "items": [
+     {
+      "label": "Antioch",
+      "accept": [
+       "antioch",
+       "antiochus"
+      ]
+     },
+     {
+      "label": "Cadmus",
+      "accept": [
+       "cadmus",
+       "kadmus"
+      ]
+     },
+     {
+      "label": "Ignotus",
+      "accept": [
+       "ignotus"
+      ]
+     }
+    ],
+    "hint": "Najstarszy dostał różdżkę, średni kamień, najmłodszy pelerynę.",
+    "explanation": "Hermiona i ojciec Luny sugerują, że baśń opowiada o prawdziwych braciach Peverellach. Grób Ignotusa jest w Dolinie Godryka.",
+    "source": "Insygnia Śmierci, rozdz. 21–22"
+   },
+   "en": {
+    "question": "What were the names of the three Peverell brothers, on whom the tale was based?",
+    "answer": "Antioch, Cadmus and Ignotus",
+    "items": [
+     {
+      "label": "Antioch",
+      "accept": [
+       "antioch"
+      ]
+     },
+     {
+      "label": "Cadmus",
+      "accept": [
+       "cadmus"
+      ]
+     },
+     {
+      "label": "Ignotus",
+      "accept": [
+       "ignotus"
+      ]
+     }
+    ],
+    "hint": "The eldest got the wand, the middle one the stone, the youngest the cloak.",
+    "explanation": "Hermione and Xenophilius Lovegood suggest the tale is about the real Peverell brothers. Ignotus's grave is in Godric's Hollow.",
+    "source": "Deathly Hallows, ch. 21–22"
+   }
+  },
+  {
+   "id": "h072",
+   "type": "single",
+   "category": "characters",
+   "book": 7,
+   "pl": {
+    "question": "Od którego z braci Peverellów pochodzi Harry?",
+    "answer": "Od Ignotusa – najmłodszego, który dostał pelerynę",
+    "accept": [
+     "Ignotus",
+     "Ignotusa",
+     "najmłodszego"
+    ],
+    "hint": "Peleryna przechodziła z ojca na syna aż do Jamesa Pottera.",
+    "explanation": "Peleryna-niewidka Harry'ego to to samo Insygnium, które należało do Ignotusa. Voldemort pochodził od Cadmusa – przez Gauntów i pierścień z kamieniem.",
+    "source": "Insygnia Śmierci, rozdz. 22 i 35"
+   },
+   "en": {
+    "question": "Which of the Peverell brothers is Harry descended from?",
+    "answer": "Ignotus – the youngest, who received the cloak",
+    "accept": [
+     "Ignotus",
+     "youngest"
+    ],
+    "hint": "The cloak passed from father to son down to James Potter.",
+    "explanation": "Harry's Invisibility Cloak is the very Hallow that belonged to Ignotus. Voldemort descended from Cadmus – through the Gaunts and the ring with the stone.",
+    "source": "Deathly Hallows, ch. 22 and 35"
+   }
+  },
+  {
+   "id": "h073",
+   "type": "single",
+   "category": "places",
+   "book": 7,
+   "pl": {
+    "question": "Jaki werset wyryto na grobie Kendry i Ariany Dumbledore?",
+    "answer": "„Gdzie jest twój skarb, tam będzie i twoje serce” (Mt 6,21)",
+    "accept": [
+     "skarb serce",
+     "gdzie twój skarb",
+     "skarb tam serce",
+     "treasure heart"
+    ],
+    "hint": "Cytat z Biblii o tym, co najbardziej kochamy.",
+    "explanation": "Harry i Hermiona znaleźli grób matki i siostry Dumbledore'a na cmentarzu w Dolinie Godryka. Werset sugeruje, ile rodzina znaczyła dla Albusa.",
+    "source": "Insygnia Śmierci, rozdz. 16"
+   },
+   "en": {
+    "question": "Which verse is carved on the grave of Kendra and Ariana Dumbledore?",
+    "answer": "\"Where your treasure is, there will your heart be also\" (Matthew 6:21)",
+    "accept": [
+     "treasure heart",
+     "where your treasure is"
+    ],
+    "hint": "A Bible verse about what we love most.",
+    "explanation": "Harry and Hermione found the grave of Dumbledore's mother and sister in the Godric's Hollow churchyard. The verse hints at how much his family meant to Albus.",
+    "source": "Deathly Hallows, ch. 16"
+   }
+  },
+  {
+   "id": "h074",
+   "type": "single",
+   "category": "places",
+   "book": 7,
+   "pl": {
+    "question": "Jak Harry, Ron i Hermiona uciekli z Banku Gringotta po zdobyciu pucharu Hufflepuff?",
+    "answer": "Na grzbiecie ślepego smoka, który strzegł skrytek",
+    "accept": [
+     "smok",
+     "smoku",
+     "smoka",
+     "dragon"
+    ],
+    "hint": "Strażnik podziemi przez lata był trzymany w niewoli i bity.",
+    "explanation": "Hermiona uwolniła smoka i wskoczyła mu na grzbiet, a chłopcy za nią. Smok przebił się przez strop banku i wyleciał nad Londyn.",
+    "source": "Insygnia Śmierci, rozdz. 26"
+   },
+   "en": {
+    "question": "How did Harry, Ron and Hermione escape Gringotts after taking Hufflepuff's cup?",
+    "answer": "On the back of the blind dragon that guarded the vaults",
+    "accept": [
+     "dragon"
+    ],
+    "hint": "The guardian of the depths had been kept captive and mistreated for years.",
+    "explanation": "Hermione freed the dragon and leapt onto its back, the boys after her. It burst up through the bank and flew out over London.",
+    "source": "Deathly Hallows, ch. 26"
+   }
   }
  ]
 }

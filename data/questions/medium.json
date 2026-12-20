@@ -1875,6 +1875,906 @@
     "explanation": "Dying in the Shrieking Shack, Snape gave Harry his memories. In the headmaster's Pensieve Harry learned about Lily, Dumbledore's plan and that he himself had to die.",
     "source": "Deathly Hallows, ch. 32–33"
    }
+  },
+  {
+   "id": "m049",
+   "type": "single",
+   "category": "places",
+   "book": 2,
+   "pl": {
+    "question": "W jakiej księgarni na Pokątnej Lockhart podpisywał swoje książki?",
+    "answer": "Esy i Floresy",
+    "accept": [
+     "Esy Floresy",
+     "Flourish and Blotts"
+    ],
+    "hint": "Nazwa brzmi jak zawijasy w piśmie.",
+    "explanation": "Tam doszło do bójki Artura Weasleya z Lucjuszem Malfoyem, a Lucjusz podrzucił Ginny dziennik Toma Riddle'a.",
+    "source": "Komnata Tajemnic, rozdz. 4"
+   },
+   "en": {
+    "question": "In which Diagon Alley bookshop did Lockhart sign his books?",
+    "answer": "Flourish and Blotts",
+    "accept": [
+     "Flourish",
+     "Blotts"
+    ],
+    "hint": "The name sounds like curly handwriting and ink stains.",
+    "explanation": "That's where Arthur Weasley and Lucius Malfoy came to blows, and Lucius slipped Tom Riddle's diary to Ginny.",
+    "source": "Chamber of Secrets, ch. 4"
+   }
+  },
+  {
+   "id": "m050",
+   "type": "single",
+   "category": "potions",
+   "book": 2,
+   "pl": {
+    "question": "Co stało się z Hermioną, gdy wypiła eliksir wielosokowy na drugim roku?",
+    "answer": "Zamieniła się częściowo w kota – włos, który dodała, był kocią sierścią",
+    "accept": [
+     "kota",
+     "kot",
+     "kotkę",
+     "kocia",
+     "kocią",
+     "cat"
+    ],
+    "hint": "Włos zebrany z szaty Ślizgonki nie należał do niej, tylko do jej zwierzaka.",
+    "explanation": "Eliksir wielosokowy nie służy do przemiany w zwierzęta. Hermiona spędziła kilka tygodni w skrzydle szpitalnym, zanim pozbyła się sierści i ogona.",
+    "source": "Komnata Tajemnic, rozdz. 12 i 13"
+   },
+   "en": {
+    "question": "What happened to Hermione when she drank Polyjuice Potion in her second year?",
+    "answer": "She partly turned into a cat – the hair she used was cat hair",
+    "accept": [
+     "cat"
+    ],
+    "hint": "The hair from the Slytherin girl's robes wasn't hers, but her pet's.",
+    "explanation": "Polyjuice isn't meant for animal transformations. Hermione spent weeks in the hospital wing before losing the fur and tail.",
+    "source": "Chamber of Secrets, ch. 12 and 13"
+   }
+  },
+  {
+   "id": "m051",
+   "type": "single",
+   "category": "objects",
+   "book": 3,
+   "pl": {
+    "question": "Jaki przedmiot pozwalał Hermionie chodzić na kilka lekcji jednocześnie na trzecim roku?",
+    "answer": "Zmieniacz Czasu",
+    "accept": [
+     "zmieniacz",
+     "Time-Turner"
+    ],
+    "hint": "Mała klepsydra na łańcuszku; każdy obrót cofa o godzinę.",
+    "explanation": "McGonagall załatwiła Hermionie zmieniacz w Ministerstwie. Pod koniec roku Harry i Hermiona użyli go, by uratować Hardodzioba i Syriusza.",
+    "source": "Więzień Azkabanu, rozdz. 21"
+   },
+   "en": {
+    "question": "Which object let Hermione attend several lessons at once in her third year?",
+    "answer": "A Time-Turner",
+    "accept": [
+     "Time-Turner",
+     "time turner"
+    ],
+    "hint": "A small hourglass on a chain; each turn goes back an hour.",
+    "explanation": "McGonagall got Hermione the Time-Turner from the Ministry. At the end of the year Harry and Hermione used it to save Buckbeak and Sirius.",
+    "source": "Prisoner of Azkaban, ch. 21"
+   }
+  },
+  {
+   "id": "m052",
+   "type": "single",
+   "category": "objects",
+   "book": 3,
+   "pl": {
+    "question": "O ile godzin cofnęli się Harry i Hermiona, by uratować Hardodzioba i Syriusza?",
+    "answer": "O 3 godziny",
+    "accept": [
+     "3",
+     "trzy",
+     "trzy godziny"
+    ],
+    "hint": "Dumbledore poradził: tyle obrotów, ile trzeba.",
+    "explanation": "Hermiona obróciła klepsydrę trzy razy. Wrócili do chwili przed egzekucją Hardodzioba i zdążyli uwolnić hipogryfa, a potem Syriusza.",
+    "source": "Więzień Azkabanu, rozdz. 21"
+   },
+   "en": {
+    "question": "How many hours did Harry and Hermione go back to save Buckbeak and Sirius?",
+    "answer": "3 hours",
+    "accept": [
+     "3",
+     "three",
+     "three hours"
+    ],
+    "hint": "Dumbledore hinted at how many turns would do it.",
+    "explanation": "Hermione turned the hourglass three times. They arrived before Buckbeak's execution and freed the hippogriff, then Sirius.",
+    "source": "Prisoner of Azkaban, ch. 21"
+   }
+  },
+  {
+   "id": "m053",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Kto jest autorem podręcznika „Fantastyczne zwierzęta i jak je znaleźć” z listy na pierwszy rok?",
+    "answer": "Newt Skamander",
+    "accept": [
+     "Skamander",
+     "Scamander",
+     "Newt Scamander"
+    ],
+    "hint": "Magizoolog; jego imię znaczy po angielsku „traszka”.",
+    "explanation": "Książka Newta Skamandera była na liście podręczników Harry'ego. Wiele lat później powstała o nim osobna seria filmów.",
+    "source": "Kamień Filozoficzny, rozdz. 5"
+   },
+   "en": {
+    "question": "Who wrote Fantastic Beasts and Where to Find Them, from the first-year book list?",
+    "answer": "Newt Scamander",
+    "accept": [
+     "Scamander",
+     "Newt"
+    ],
+    "hint": "A magizoologist whose first name is a small amphibian.",
+    "explanation": "Newt Scamander's book was on Harry's list. Years later a separate film series was made about him.",
+    "source": "Philosopher's Stone, ch. 5"
+   }
+  },
+  {
+   "id": "m054",
+   "type": "single",
+   "category": "objects",
+   "book": 1,
+   "pl": {
+    "question": "Jak Harry zdobył Kamień Filozoficzny na końcu pierwszego tomu?",
+    "answer": "Kamień trafił do jego kieszeni ze Zwierciadła Ain Eingarp",
+    "accept": [
+     "zwierciadło",
+     "zwierciadła",
+     "lustro",
+     "kieszeni",
+     "kieszeń",
+     "mirror"
+    ],
+    "hint": "Dumbledore ukrył go tak, że mógł go zdobyć tylko ktoś, kto chciał go znaleźć, a nie użyć.",
+    "explanation": "Harry pragnął tylko znaleźć Kamień, nie korzystać z niego – dlatego zobaczył w lustrze, jak wkłada go do kieszeni, i poczuł go tam naprawdę.",
+    "source": "Kamień Filozoficzny, rozdz. 17"
+   },
+   "en": {
+    "question": "How did Harry get the Philosopher's Stone at the end of book one?",
+    "answer": "It dropped into his pocket from the Mirror of Erised",
+    "accept": [
+     "mirror",
+     "pocket"
+    ],
+    "hint": "Dumbledore hid it so only someone who wanted to find it – not use it – could get it.",
+    "explanation": "Harry only wanted to find the Stone, not use it – so he saw himself in the mirror putting it in his pocket and felt it there for real.",
+    "source": "Philosopher's Stone, ch. 17"
+   }
+  },
+  {
+   "id": "m055",
+   "type": "single",
+   "category": "characters",
+   "book": 1,
+   "pl": {
+    "question": "Kto rzucał urok na miotłę Harry'ego podczas jego pierwszego meczu quidditcha?",
+    "answer": "Quirrell",
+    "accept": [
+     "profesor Quirrell",
+     "Quirinus Quirrell"
+    ],
+    "hint": "Wszyscy podejrzewali Snape'a, który w rzeczywistości mamrotał przeciwzaklęcie.",
+    "explanation": "Hermiona podpaliła szatę Snape'a, przez co potrąciła Quirrella i przerwała urok. Quirrell sam się do tego przyznał na końcu roku.",
+    "source": "Kamień Filozoficzny, rozdz. 11 i 17"
+   },
+   "en": {
+    "question": "Who was jinxing Harry's broom during his first Quidditch match?",
+    "answer": "Quirrell",
+    "accept": [
+     "Professor Quirrell",
+     "Quirinus Quirrell"
+    ],
+    "hint": "Everyone suspected Snape, who was actually muttering a counter-curse.",
+    "explanation": "Hermione set Snape's robes on fire, knocking into Quirrell and breaking the jinx. Quirrell admitted it himself at the end of the year.",
+    "source": "Philosopher's Stone, ch. 11 and 17"
+   }
+  },
+  {
+   "id": "m056",
+   "type": "single",
+   "category": "creatures",
+   "book": 5,
+   "pl": {
+    "question": "Jak ma na imię stary skrzat domowy rodziny Blacków?",
+    "answer": "Stworek",
+    "accept": [
+     "Stworka",
+     "Kreacher"
+    ],
+    "hint": "Mamrocze obelgi pod nosem i kłania się portretowi pani Black.",
+    "explanation": "Stworek zdradził Syriusza, wysyłając Harry'ego do Departamentu Tajemnic. Zmienił się, gdy Harry opowiedział mu, jak naprawdę zginął Regulus.",
+    "source": "Zakon Feniksa, rozdz. 6 i 37; Insygnia Śmierci, rozdz. 10"
+   },
+   "en": {
+    "question": "What is the name of the Black family's old house-elf?",
+    "answer": "Kreacher",
+    "accept": [],
+    "hint": "He mutters insults and bows to Mrs Black's portrait.",
+    "explanation": "Kreacher betrayed Sirius by luring Harry to the Department of Mysteries. He changed after Harry honoured the truth about Regulus.",
+    "source": "Order of the Phoenix, ch. 6 and 37; Deathly Hallows, ch. 10"
+   }
+  },
+  {
+   "id": "m057",
+   "type": "single",
+   "category": "creatures",
+   "book": 1,
+   "pl": {
+    "question": "Komu przekazano smoka Norberta, żeby wywieźć go z Hogwartu?",
+    "answer": "Przyjaciołom Charliego Weasleya, którzy zabrali go do Rumunii",
+    "accept": [
+     "Charlie",
+     "Charliemu",
+     "Charlie Weasley",
+     "Rumunii",
+     "Rumunia"
+    ],
+    "hint": "Brat Rona pracuje ze smokami za granicą.",
+    "explanation": "Harry i Hermiona wnieśli skrzynię na Wieżę Astronomiczną, skąd o północy zabrali ją przyjaciele Charliego. W drodze powrotnej złapał ich Filch.",
+    "source": "Kamień Filozoficzny, rozdz. 14–15"
+   },
+   "en": {
+    "question": "Who was Norbert the dragon handed over to, to get him out of Hogwarts?",
+    "answer": "Charlie Weasley's friends, who took him to Romania",
+    "accept": [
+     "Charlie",
+     "Charlie Weasley",
+     "Romania"
+    ],
+    "hint": "Ron's brother works with dragons abroad.",
+    "explanation": "Harry and Hermione carried the crate up the Astronomy Tower, where Charlie's friends collected it at midnight. Filch caught them on the way back.",
+    "source": "Philosopher's Stone, ch. 14–15"
+   }
+  },
+  {
+   "id": "m058",
+   "type": "single",
+   "category": "characters",
+   "book": 3,
+   "pl": {
+    "question": "W jakie zwierzę zmienia się Syriusz Black jako animag?",
+    "answer": "W wielkiego czarnego psa",
+    "accept": [
+     "pies",
+     "psa",
+     "czarny pies",
+     "dog"
+    ],
+    "hint": "Harry wziął go za Ponuraka – zapowiedź śmierci.",
+    "explanation": "Syriusz uciekł z Azkabanu w psiej postaci, bo dementorzy słabiej wyczuwają zwierzęce emocje. Stąd przezwisko Łapa.",
+    "source": "Więzień Azkabanu, rozdz. 3, 17 i 19"
+   },
+   "en": {
+    "question": "What animal does Sirius Black turn into as an Animagus?",
+    "answer": "A big black dog",
+    "accept": [
+     "dog",
+     "black dog"
+    ],
+    "hint": "Harry took him for the Grim – an omen of death.",
+    "explanation": "Sirius escaped Azkaban as a dog, since Dementors sense animal emotions less clearly. Hence the nickname Padfoot.",
+    "source": "Prisoner of Azkaban, ch. 3, 17 and 19"
+   }
+  },
+  {
+   "id": "m059",
+   "type": "single",
+   "category": "places",
+   "book": 4,
+   "pl": {
+    "question": "W jakiej wiosce stoi dom Riddle'ów i cmentarz, na którym odrodził się Voldemort?",
+    "answer": "Little Hangleton",
+    "accept": [
+     "Hangleton"
+    ],
+    "hint": "Pierwszy rozdział czwartego tomu dzieje się w tamtejszym starym dworze.",
+    "explanation": "W domu Riddle'ów Voldemort zabił ogrodnika Franka Bryce'a, a na pobliskim cmentarzu odzyskał ciało dzięki kości ojca, ciału sługi i krwi wroga.",
+    "source": "Czara Ognia, rozdz. 1 i 32"
+   },
+   "en": {
+    "question": "In which village are the Riddle House and the graveyard where Voldemort returned?",
+    "answer": "Little Hangleton",
+    "accept": [
+     "Hangleton"
+    ],
+    "hint": "The first chapter of book four is set in its old manor.",
+    "explanation": "At the Riddle House Voldemort killed the gardener Frank Bryce; in the nearby graveyard he regained a body with his father's bone, his servant's flesh and his enemy's blood.",
+    "source": "Goblet of Fire, ch. 1 and 32"
+   }
+  },
+  {
+   "id": "m060",
+   "type": "single",
+   "category": "characters",
+   "book": 6,
+   "pl": {
+    "question": "Który nauczyciel eliksirów wrócił do Hogwartu z emerytury na szóstym roku Harry'ego?",
+    "answer": "Horacy Slughorn",
+    "accept": [
+     "Slughorn",
+     "Horacy",
+     "Horace"
+    ],
+    "hint": "Dumbledore namówił go, udając się z Harrym do domu, w którym przebrał się za fotel.",
+    "explanation": "Slughorn wrócił, bo zależało mu na „kolekcjonowaniu” Harry'ego. Dumbledore liczył na jego wspomnienie o horkruksach.",
+    "source": "Książę Półkrwi, rozdz. 4"
+   },
+   "en": {
+    "question": "Which Potions master came out of retirement to teach at Hogwarts in Harry's sixth year?",
+    "answer": "Horace Slughorn",
+    "accept": [
+     "Slughorn",
+     "Horace"
+    ],
+    "hint": "Dumbledore took Harry to persuade him at a house where he'd disguised himself as an armchair.",
+    "explanation": "Slughorn came back because he wanted to 'collect' Harry. Dumbledore wanted his memory about Horcruxes.",
+    "source": "Half-Blood Prince, ch. 4"
+   }
+  },
+  {
+   "id": "m061",
+   "type": "single",
+   "category": "characters",
+   "book": 6,
+   "pl": {
+    "question": "Jak nazywał się klub ulubionych, utalentowanych uczniów Slughorna?",
+    "answer": "Klub Ślimaka",
+    "accept": [
+     "Klub Slimaka",
+     "Slug Club"
+    ],
+    "hint": "Nazwa pochodzi od nazwiska nauczyciela.",
+    "explanation": "Slughorn zapraszał do klubu uczniów zdolnych albo dobrze ustosunkowanych i liczył, że w przyszłości odwdzięczą się znajomościami.",
+    "source": "Książę Półkrwi, rozdz. 7"
+   },
+   "en": {
+    "question": "What was Slughorn's club of favourite, talented students called?",
+    "answer": "The Slug Club",
+    "accept": [
+     "Slug Club"
+    ],
+    "hint": "It's named after the teacher.",
+    "explanation": "Slughorn invited gifted or well-connected students, hoping they'd return the favour with useful connections later.",
+    "source": "Half-Blood Prince, ch. 7"
+   }
+  },
+  {
+   "id": "m062",
+   "type": "single",
+   "category": "places",
+   "book": 6,
+   "pl": {
+    "question": "Gdzie Dumbledore i Harry szukali medalionu-horkruksa w szóstym tomie?",
+    "answer": "W jaskini nad morzem",
+    "accept": [
+     "jaskinia",
+     "jaskini",
+     "grota",
+     "cave"
+    ],
+    "hint": "Miejsce z sierocińcowej wycieczki młodego Toma Riddle'a.",
+    "explanation": "W jaskini nad jeziorem pełnym inferiusów Dumbledore wypił truciznę z misy, by dostać się do medalionu – który okazał się podróbką.",
+    "source": "Książę Półkrwi, rozdz. 26"
+   },
+   "en": {
+    "question": "Where did Dumbledore and Harry look for the locket Horcrux in book six?",
+    "answer": "In a cave by the sea",
+    "accept": [
+     "cave"
+    ],
+    "hint": "A place young Tom Riddle visited on an orphanage outing.",
+    "explanation": "In the cave by a lake full of Inferi, Dumbledore drank the poison in the basin to reach the locket – which turned out to be a fake.",
+    "source": "Half-Blood Prince, ch. 26"
+   }
+  },
+  {
+   "id": "m063",
+   "type": "single",
+   "category": "creatures",
+   "book": 1,
+   "pl": {
+    "question": "Z jakim zwierzęciem w zoo rozmawiał Harry w dniu urodzin Dudleya?",
+    "answer": "Z boa dusicielem",
+    "accept": [
+     "boa",
+     "wąż",
+     "węża",
+     "wężem",
+     "snake",
+     "boa constrictor"
+    ],
+    "hint": "Szyba zniknęła, a zwierzę ruszyło do Brazylii.",
+    "explanation": "Harry nie wiedział jeszcze, że mówi językiem węży. Zniknięcie szyby było jego pierwszym niekontrolowanym czarem w zoo.",
+    "source": "Kamień Filozoficzny, rozdz. 2"
+   },
+   "en": {
+    "question": "What animal did Harry talk to at the zoo on Dudley's birthday?",
+    "answer": "A boa constrictor",
+    "accept": [
+     "boa",
+     "snake"
+    ],
+    "hint": "The glass vanished and the animal set off for Brazil.",
+    "explanation": "Harry didn't yet know he could speak Parseltongue. The vanishing glass was his first uncontrolled magic at the zoo.",
+    "source": "Philosopher's Stone, ch. 2"
+   }
+  },
+  {
+   "id": "m064",
+   "type": "multi",
+   "category": "hogwarts",
+   "book": 4,
+   "pl": {
+    "question": "Które trzy szkoły magii biorą udział w Turnieju Trójmagicznym?",
+    "answer": "Hogwart, Beauxbatons i Durmstrang",
+    "items": [
+     {
+      "label": "Hogwart",
+      "accept": [
+       "hogwart",
+       "hogwartu",
+       "hogwarts"
+      ]
+     },
+     {
+      "label": "Beauxbatons",
+      "accept": [
+       "beauxbatons",
+       "boubaton",
+       "francuska"
+      ]
+     },
+     {
+      "label": "Durmstrang",
+      "accept": [
+       "durmstrang",
+       "durmstrangu"
+      ]
+     }
+    ],
+    "hint": "Jedna z Wielkiej Brytanii, jedna z Francji i jedna z północy Europy.",
+    "explanation": "Turniej wznowiono po stuleciach przerwy. Każda szkoła wystawiała jednego reprezentanta – w tamtym roku Czara wybrała czworo.",
+    "source": "Czara Ognia, rozdz. 12 i 15"
+   },
+   "en": {
+    "question": "Which three wizarding schools take part in the Triwizard Tournament?",
+    "answer": "Hogwarts, Beauxbatons and Durmstrang",
+    "items": [
+     {
+      "label": "Hogwarts",
+      "accept": [
+       "hogwarts"
+      ]
+     },
+     {
+      "label": "Beauxbatons",
+      "accept": [
+       "beauxbatons"
+      ]
+     },
+     {
+      "label": "Durmstrang",
+      "accept": [
+       "durmstrang"
+      ]
+     }
+    ],
+    "hint": "One from Britain, one from France, one from northern Europe.",
+    "explanation": "The Tournament was revived after centuries. Each school had one champion – that year the Goblet chose four.",
+    "source": "Goblet of Fire, ch. 12 and 15"
+   }
+  },
+  {
+   "id": "m065",
+   "type": "multi",
+   "category": "characters",
+   "book": null,
+   "pl": {
+    "question": "Wymień nauczycieli obrony przed czarną magią od pierwszego do szóstego roku Harry'ego.",
+    "answer": "Quirrell, Lockhart, Lupin, Moody (fałszywy – Barty Crouch junior), Umbridge, Snape",
+    "items": [
+     {
+      "label": "Quirrell (1. rok)",
+      "accept": [
+       "quirrell"
+      ]
+     },
+     {
+      "label": "Lockhart (2. rok)",
+      "accept": [
+       "lockhart"
+      ]
+     },
+     {
+      "label": "Lupin (3. rok)",
+      "accept": [
+       "lupin",
+       "remus"
+      ]
+     },
+     {
+      "label": "Moody – w rzeczywistości Barty Crouch junior (4. rok)",
+      "accept": [
+       "moody",
+       "szalonooki",
+       "crouch"
+      ]
+     },
+     {
+      "label": "Umbridge (5. rok)",
+      "accept": [
+       "umbridge",
+       "dolores"
+      ]
+     },
+     {
+      "label": "Snape (6. rok)",
+      "accept": [
+       "snape",
+       "severus"
+      ]
+     }
+    ],
+    "hint": "Co roku ktoś inny – podobno stanowisko jest przeklęte.",
+    "explanation": "Dumbledore podejrzewał, że Voldemort przeklął to stanowisko, gdy mu go odmówiono. Żaden nauczyciel nie utrzymał się dłużej niż rok.",
+    "source": "Kamień Filozoficzny – Książę Półkrwi; Książę Półkrwi, rozdz. 20"
+   },
+   "en": {
+    "question": "Name Harry's Defence Against the Dark Arts teachers from first to sixth year.",
+    "answer": "Quirrell, Lockhart, Lupin, Moody (really Barty Crouch Junior), Umbridge, Snape",
+    "items": [
+     {
+      "label": "Quirrell (1st year)",
+      "accept": [
+       "quirrell"
+      ]
+     },
+     {
+      "label": "Lockhart (2nd year)",
+      "accept": [
+       "lockhart"
+      ]
+     },
+     {
+      "label": "Lupin (3rd year)",
+      "accept": [
+       "lupin",
+       "remus"
+      ]
+     },
+     {
+      "label": "Moody – really Barty Crouch Junior (4th year)",
+      "accept": [
+       "moody",
+       "mad-eye",
+       "crouch"
+      ]
+     },
+     {
+      "label": "Umbridge (5th year)",
+      "accept": [
+       "umbridge",
+       "dolores"
+      ]
+     },
+     {
+      "label": "Snape (6th year)",
+      "accept": [
+       "snape",
+       "severus"
+      ]
+     }
+    ],
+    "hint": "A different one every year – the job is said to be jinxed.",
+    "explanation": "Dumbledore suspected Voldemort jinxed the post after being refused it. No teacher lasted more than a year.",
+    "source": "Philosopher's Stone – Half-Blood Prince; Half-Blood Prince, ch. 20"
+   }
+  },
+  {
+   "id": "m066",
+   "type": "single",
+   "category": "characters",
+   "book": 5,
+   "pl": {
+    "question": "Jaką karę wymierzała Harry'emu Umbridge na szlabanach?",
+    "answer": "Kazała mu pisać specjalnym piórem, które wycinało słowa na jego dłoni",
+    "accept": [
+     "pióro",
+     "piórem",
+     "dłoni",
+     "dłoń",
+     "ręce",
+     "ręka",
+     "krew",
+     "krwią"
+    ],
+    "hint": "Pisało się bez atramentu.",
+    "explanation": "Harry pisał zdanie o tym, że nie wolno mu kłamać, a pióro wycinało je na grzbiecie jego dłoni. Blizna została mu na zawsze.",
+    "source": "Zakon Feniksa, rozdz. 13"
+   },
+   "en": {
+    "question": "What punishment did Umbridge give Harry in detention?",
+    "answer": "Writing lines with a special quill that cut the words into his hand",
+    "accept": [
+     "quill",
+     "hand",
+     "blood"
+    ],
+    "hint": "It wrote without ink.",
+    "explanation": "Harry wrote a line about not telling lies and the quill carved it into the back of his hand. He kept the scar for life.",
+    "source": "Order of the Phoenix, ch. 13"
+   }
+  },
+  {
+   "id": "m067",
+   "type": "single",
+   "category": "characters",
+   "book": 5,
+   "pl": {
+    "question": "Jaką niezwykłą zdolność ma Nimfadora Tonks?",
+    "answer": "Jest metamorfomagiem – zmienia wygląd na zawołanie",
+    "accept": [
+     "metamorfomag",
+     "metamorfomagiem",
+     "zmienia wygląd",
+     "zmienia twarz",
+     "metamorphmagus"
+    ],
+    "hint": "Lubi włosy w kolorze gumy balonowej i zabawia innych, zmieniając nos.",
+    "explanation": "Tonks urodziła się z tą zdolnością, nie musiała się jej uczyć. Przydała się jej w szkoleniu aurorskim z kamuflażu.",
+    "source": "Zakon Feniksa, rozdz. 3 i 5"
+   },
+   "en": {
+    "question": "What unusual ability does Nymphadora Tonks have?",
+    "answer": "She's a Metamorphmagus – she can change her appearance at will",
+    "accept": [
+     "metamorphmagus",
+     "change appearance",
+     "changes her appearance",
+     "change her looks"
+    ],
+    "hint": "She likes bubblegum-pink hair and entertains people by changing her nose.",
+    "explanation": "Tonks was born with the gift and never had to learn it. It helped her in Auror training for concealment.",
+    "source": "Order of the Phoenix, ch. 3 and 5"
+   }
+  },
+  {
+   "id": "m068",
+   "type": "single",
+   "category": "spells",
+   "book": 5,
+   "pl": {
+    "question": "Jak nazywa się sztuka wydobywania myśli i wspomnień z cudzego umysłu?",
+    "answer": "Legilimencja",
+    "accept": [
+     "legilimencji",
+     "Legilimens",
+     "Legilimency"
+    ],
+    "hint": "Przeciwieństwo oklumencji. Snape i Voldemort są w niej mistrzami.",
+    "explanation": "Snape używał jej na lekcjach z Harrym, wołając zaklęcie Legilimens. Voldemort wykorzystał więź z Harrym, by podsunąć mu fałszywą wizję Syriusza.",
+    "source": "Zakon Feniksa, rozdz. 24"
+   },
+   "en": {
+    "question": "What is the art of extracting thoughts and memories from another person's mind?",
+    "answer": "Legilimency",
+    "accept": [
+     "Legilimens"
+    ],
+    "hint": "The opposite of Occlumency. Snape and Voldemort are masters of it.",
+    "explanation": "Snape used it in Harry's lessons, casting 'Legilimens'. Voldemort exploited his link with Harry to plant a false vision of Sirius.",
+    "source": "Order of the Phoenix, ch. 24"
+   }
+  },
+  {
+   "id": "m069",
+   "type": "single",
+   "category": "characters",
+   "book": 2,
+   "pl": {
+    "question": "Kto był dyrektorem Hogwartu, gdy Tom Riddle był uczniem?",
+    "answer": "Armando Dippet",
+    "accept": [
+     "Dippet",
+     "Armando"
+    ],
+    "hint": "Pokazuje go wspomnienie w dzienniku z Komnaty Tajemnic.",
+    "explanation": "Riddle przekonał Dippeta, że to Hagrid otworzył Komnatę. Dumbledore był wtedy nauczycielem transmutacji i nie dał się zwieść.",
+    "source": "Komnata Tajemnic, rozdz. 13"
+   },
+   "en": {
+    "question": "Who was headmaster of Hogwarts when Tom Riddle was a student?",
+    "answer": "Armando Dippet",
+    "accept": [
+     "Dippet",
+     "Armando"
+    ],
+    "hint": "We see him in the diary memory in Chamber of Secrets.",
+    "explanation": "Riddle convinced Dippet that Hagrid had opened the Chamber. Dumbledore, then the Transfiguration teacher, wasn't fooled.",
+    "source": "Chamber of Secrets, ch. 13"
+   }
+  },
+  {
+   "id": "m070",
+   "type": "single",
+   "category": "objects",
+   "book": 4,
+   "pl": {
+    "question": "Czym jest myślodsiewnia?",
+    "answer": "Kamienną misą, w której przechowuje się i ogląda wspomnienia",
+    "accept": [
+     "misa",
+     "misą",
+     "wspomnienia",
+     "wspomnień",
+     "pensieve"
+    ],
+    "hint": "Dumbledore przelewa do niej srebrzyste nitki myśli.",
+    "explanation": "Harry trafił do myślodsiewni przypadkiem w gabinecie Dumbledore'a i zobaczył proces Karkarowa przed Wizengamotem.",
+    "source": "Czara Ognia, rozdz. 30"
+   },
+   "en": {
+    "question": "What is a Pensieve?",
+    "answer": "A stone basin for storing and viewing memories",
+    "accept": [
+     "basin",
+     "memories",
+     "bowl"
+    ],
+    "hint": "Dumbledore pours silvery strands of thought into it.",
+    "explanation": "Harry fell into Dumbledore's Pensieve by accident and watched Karkaroff's trial before the Wizengamot.",
+    "source": "Goblet of Fire, ch. 30"
+   }
+  },
+  {
+   "id": "m071",
+   "type": "multi",
+   "category": "characters",
+   "book": 6,
+   "pl": {
+    "question": "Jak nazywali się rodzice Voldemorta?",
+    "answer": "Merope Gaunt i Tom Riddle (senior, mugol)",
+    "items": [
+     {
+      "label": "Merope Gaunt",
+      "accept": [
+       "merope",
+       "gaunt"
+      ]
+     },
+     {
+      "label": "Tom Riddle senior (mugol)",
+      "accept": [
+       "tom",
+       "riddle",
+       "senior",
+       "mugol"
+      ]
+     }
+    ],
+    "hint": "Matka była czarownicą z rodu Slytherina, ojciec – bogatym mugolem z Little Hangleton.",
+    "explanation": "Merope prawdopodobnie zdobyła Toma Riddle'a seniora eliksirem miłosnym. Gdy przestała go podawać, odszedł, a ona zmarła wkrótce po narodzinach syna.",
+    "source": "Książę Półkrwi, rozdz. 10 i 13"
+   },
+   "en": {
+    "question": "What were the names of Voldemort's parents?",
+    "answer": "Merope Gaunt and Tom Riddle Senior, a Muggle",
+    "items": [
+     {
+      "label": "Merope Gaunt",
+      "accept": [
+       "merope",
+       "gaunt"
+      ]
+     },
+     {
+      "label": "Tom Riddle Senior (a Muggle)",
+      "accept": [
+       "tom",
+       "riddle",
+       "senior",
+       "muggle"
+      ]
+     }
+    ],
+    "hint": "His mother was a witch descended from Slytherin; his father a rich Muggle from Little Hangleton.",
+    "explanation": "Merope probably won Tom Riddle Senior with a love potion. When she stopped giving it to him he left, and she died soon after her son was born.",
+    "source": "Half-Blood Prince, ch. 10 and 13"
+   }
+  },
+  {
+   "id": "m072",
+   "type": "single",
+   "category": "spells",
+   "book": 7,
+   "pl": {
+    "question": "Jakim zaklęciem Harry odpowiedział na zaklęcie uśmiercające Voldemorta w ich ostatnim pojedynku?",
+    "answer": "Expelliarmus",
+    "accept": [
+     "zaklęcie rozbrajające",
+     "rozbrajające"
+    ],
+    "hint": "To samo zaklęcie, które było jego znakiem rozpoznawczym.",
+    "explanation": "Czarna Różdżka nie chciała zabić swojego prawdziwego pana – Harry'ego – i zaklęcie Voldemorta odbiło się od jego własnego.",
+    "source": "Insygnia Śmierci, rozdz. 36"
+   },
+   "en": {
+    "question": "Which spell did Harry cast against Voldemort's Killing Curse in their final duel?",
+    "answer": "Expelliarmus",
+    "accept": [
+     "disarming charm",
+     "disarm"
+    ],
+    "hint": "The same spell that had become his signature.",
+    "explanation": "The Elder Wand wouldn't kill its true master – Harry – and Voldemort's curse rebounded on him.",
+    "source": "Deathly Hallows, ch. 36"
+   }
+  },
+  {
+   "id": "m073",
+   "type": "single",
+   "category": "characters",
+   "book": 7,
+   "pl": {
+    "question": "Który z Weasleyów zginął w bitwie o Hogwart?",
+    "answer": "Fred",
+    "accept": [
+     "Fred Weasley"
+    ],
+    "hint": "Jeden z bliźniaków.",
+    "explanation": "Fred zginął w wybuchu ściany, gdy żartował z Percym, który właśnie wrócił do rodziny.",
+    "source": "Insygnia Śmierci, rozdz. 31"
+   },
+   "en": {
+    "question": "Which Weasley died in the Battle of Hogwarts?",
+    "answer": "Fred",
+    "accept": [
+     "Fred Weasley"
+    ],
+    "hint": "One of the twins.",
+    "explanation": "Fred was killed when a wall exploded, while joking with Percy, who had just returned to the family.",
+    "source": "Deathly Hallows, ch. 31"
+   }
+  },
+  {
+   "id": "m074",
+   "type": "single",
+   "category": "places",
+   "book": 3,
+   "pl": {
+    "question": "Jak nazywa się gospoda w Hogsmeade prowadzona przez panią Rosmertę?",
+    "answer": "Trzy Miotły",
+    "accept": [
+     "Pod Trzema Miotłami",
+     "Three Broomsticks"
+    ],
+    "hint": "Ciepła, gwarna, pełna kremowego piwa.",
+    "explanation": "W Trzech Miotłach Harry, ukryty pod peleryną, podsłuchał, że Syriusz Black był podobno najlepszym przyjacielem jego ojca.",
+    "source": "Więzień Azkabanu, rozdz. 10"
+   },
+   "en": {
+    "question": "What is the Hogsmeade inn run by Madam Rosmerta called?",
+    "answer": "The Three Broomsticks",
+    "accept": [
+     "Three Broomsticks"
+    ],
+    "hint": "Warm, busy and full of Butterbeer.",
+    "explanation": "At the Three Broomsticks Harry, under the Cloak, overheard that Sirius Black had supposedly been his father's best friend.",
+    "source": "Prisoner of Azkaban, ch. 10"
+   }
   }
  ]
 }
